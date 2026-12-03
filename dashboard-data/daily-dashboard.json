@@ -5322,7 +5322,7 @@
       "id": "SIG-733",
       "title": "Land the affiliate rulings of 10 Nov in the Ambassador spec + Pricing + Decisions Log",
       "description": "Wolf ruled 10 Nov: early-bird lifetime window = 6 months (Ambassador spec v1.2.4 says 12 / Day 365 — correct it; Pricing v1.4 already says 6). Three safeguards approved: (1) no commission payable until the 30-day money-back window ends; (2) lifetime commission continues only while the affiliate stays in good standing; (3) graduates (100 active members) get 40% on new referrals for their cohort's duration. Rates unchanged (30% / 40%). Three-Step on each Final doc. ▶ 16 Nov 2026, attended stand-up — RULED (Decision 312 ①②): the early window for standard ambassadors is \"for a limited time\" (no p…",
-      "description_chars": 1229,
+      "description_chars": 2040,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Marketing",
@@ -31045,6 +31045,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 2, 2026 · 9:23 AM CET",
-  "published_at_iso": "2026-12-02T09:23:09+0100"
+  "published_at": "December 3, 2026 · 9:15 AM CET",
+  "published_at_iso": "2026-12-03T09:15:24+0100"
 }
