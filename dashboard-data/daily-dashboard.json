@@ -732,7 +732,7 @@
       "id": "SIG-771",
       "title": "Check and extend the existing HubSpot Investors pipeline…",
       "description": "⚠️ CORRECTED 17 Nov 2026 ~22:30 (Wolf caught it): an Investors deal pipeline ALREADY EXISTS — built 29 Oct with Advisors and Ambassadors & partners pipelines and Wolf's stage edits (_Transcripts/closeouts/CLOSEOUT_2026-10-29_GTM-30000FT.md). This task checks it and adds what is missing; it does not build a new one. Created 17 Nov 2026 ~21:20 Zagreb, attended (fundraising-system review chat; Wolf: \"OK, you can add the tasks\"). From the Fundraising System Review v0.1 (https://claude.ai/artifact/UwB7E6x3g15ih3s31rxb28), which reviewed the third-party seed-skill pack (not installed; ideas borrowe…",
-      "description_chars": 1369,
+      "description_chars": 2140,
       "status": "s-todo",
       "priority": "p-p0",
       "segment": "Finance",
@@ -31045,6 +31045,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 3, 2026 · 9:15 AM CET",
-  "published_at_iso": "2026-12-03T09:15:24+0100"
+  "published_at": "December 4, 2026 · 9:22 AM CET",
+  "published_at_iso": "2026-12-04T09:22:39+0100"
 }
