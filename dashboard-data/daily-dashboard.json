@@ -116,7 +116,7 @@
       "id": "SIG-381",
       "title": "Investor deck…",
       "description": "30 Nov 2026 ~05:00 Zagreb (chat 23): Status Doing → Doing. Wolf's round-1 board feedback applied. Spec v0.9 written by script (_Working/deck-build/INVESTOR-DECK_SPEC_v0_9_DRAFT_2026-11-30.md, every change marked [v0.9] with Wolf's note beside it). Deck v3 published in the same Slides artifact (https://claude.ai/artifact/FpTYTgPebDL4T18g23RGrq, version 1796010594-c639): 46 presented slides (10 marked optional) + 13 appendix (new A12 every Free vs Signal+ feature, A13 scenarios); investor format (headline, boxes with headers, bullets); 15 of Wolf's pages brought back; images shown whole. v2 arc…",
-      "description_chars": 13281,
+      "description_chars": 13986,
       "status": "s-doing",
       "priority": "p-p0",
       "segment": "Marketing",
@@ -31045,6 +31045,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 5, 2026 · 9:15 AM CET",
-  "published_at_iso": "2026-12-05T09:15:14+0100"
+  "published_at": "December 6, 2026 · 9:16 AM CET",
+  "published_at_iso": "2026-12-06T09:16:49+0100"
 }
