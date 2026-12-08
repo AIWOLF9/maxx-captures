@@ -648,7 +648,7 @@
       "id": "SIG-749",
       "title": "Financial model guide…",
       "description": "Created 12 Nov 2026 03:51, attended (finance chat 6). Wolf: once the stress test is finished, discuss and create a manual overview — TL;DR, easy to understand, with an index of all the moving parts — so an investor reviewing the deck and the Excel does not have to decipher it; it summarises the main controls and assumptions and which levers move revenue, costs and conversion most, and documents the decisions made. Inputs: Decision 297 ①–⑩, the stress-test doc (claude.ai/artifact/4rt8ugg787LD3hVcHRiQe6, updated 12 Nov with the rulings table and current numbers), tool v0.23+. Checked before cre…",
-      "description_chars": 4324,
+      "description_chars": 4560,
       "status": "s-todo",
       "priority": "p-p0",
       "segment": "Finance",
@@ -732,7 +732,7 @@
       "id": "SIG-771",
       "title": "Check and extend the existing HubSpot Investors pipeline…",
       "description": "⚠️ CORRECTED 17 Nov 2026 ~22:30 (Wolf caught it): an Investors deal pipeline ALREADY EXISTS — built 29 Oct with Advisors and Ambassadors & partners pipelines and Wolf's stage edits (_Transcripts/closeouts/CLOSEOUT_2026-10-29_GTM-30000FT.md). This task checks it and adds what is missing; it does not build a new one. Created 17 Nov 2026 ~21:20 Zagreb, attended (fundraising-system review chat; Wolf: \"OK, you can add the tasks\"). From the Fundraising System Review v0.1 (https://claude.ai/artifact/UwB7E6x3g15ih3s31rxb28), which reviewed the third-party seed-skill pack (not installed; ideas borrowe…",
-      "description_chars": 2140,
+      "description_chars": 2308,
       "status": "s-todo",
       "priority": "p-p0",
       "segment": "Finance",
@@ -5322,7 +5322,7 @@
       "id": "SIG-733",
       "title": "Land the affiliate rulings of 10 Nov in the Ambassador spec + Pricing + Decisions Log",
       "description": "Wolf ruled 10 Nov: early-bird lifetime window = 6 months (Ambassador spec v1.2.4 says 12 / Day 365 — correct it; Pricing v1.4 already says 6). Three safeguards approved: (1) no commission payable until the 30-day money-back window ends; (2) lifetime commission continues only while the affiliate stays in good standing; (3) graduates (100 active members) get 40% on new referrals for their cohort's duration. Rates unchanged (30% / 40%). Three-Step on each Final doc. ▶ 16 Nov 2026, attended stand-up — RULED (Decision 312 ①②): the early window for standard ambassadors is \"for a limited time\" (no p…",
-      "description_chars": 2040,
+      "description_chars": 2483,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Marketing",
@@ -5350,7 +5350,7 @@
       "id": "SIG-739",
       "title": "Verify the model's placeholder inputs before the investor version",
       "description": "Ad network threshold / RPM / fill; conversion rates vs category references; contractor rates (Magic, OneTree quotes); app-store signup and web-checkout shares; UGC CPM; support ratio. Each with a source and date. Added 11 Nov (Decision 297 ⑦): department-head pay ($7K–12K a month placeholders) against market. ▶ 16 Nov 2026, unattended stand-up: part 1 of 2 drafted — the inventory of the 22 placeholder inputs this task names, with model values and sheet rows (Assumptions and Team & Expenses of Financial Model v3.3): 07_Finance/Working/SIG-739_PLACEHOLDER-INPUTS_INVENTORY_DRAFT_2026-11-16.md. N…",
-      "description_chars": 2283,
+      "description_chars": 2560,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Finance",
@@ -5434,7 +5434,7 @@
       "id": "SIG-757",
       "title": "Signal Central concept…",
       "description": "Created 17 Nov 2026, chat 16 (Wolf's instruction). Signal Central = the one place where every source on a topic lives (YouTube, X, TikTok, news, the web), calm and curated, with \"Why am I seeing this?\" on every card; second half of 2027 onward, not in the model. Wolf wants a creative chat to settle how it works (e.g. a tab per platform) and make a mockup for the deck's Signal Central concept slide (tagged Concept — not built). Signal Studio stays the name of the future creation tier. 18 Nov 2026 (chat 19): Wolf wants this as its own working session with brainstorming before mockups; opener _W…",
-      "description_chars": 649,
+      "description_chars": 757,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Product",
@@ -5448,12 +5448,12 @@
       "created": null,
       "zone": "open",
       "owner": "Claude+Wolf",
-      "executor": "VULCAN",
+      "executor": "Wolf",
       "executor_list": [
-        "VULCAN"
+        "Wolf"
       ],
-      "autonomy": "Batch",
-      "autonomy_reason": "joint-owner",
+      "autonomy": "Wolf",
+      "autonomy_reason": "venture-declared",
       "department": "Products",
       "kind": "tasks",
       "first_seen": "2026-11-17"
@@ -5513,62 +5513,6 @@
       "department": "Finance",
       "kind": "tasks",
       "first_seen": "2026-11-17"
-    },
-    {
-      "id": "SIG-777",
-      "title": "Decide what closes each tranche…",
-      "description": "Created 17 Nov 2026 ~21:20 Zagreb, attended (fundraising-system review chat; Wolf: \"OK, you can add the tasks\"). From the Fundraising System Review v0.1 (https://claude.ai/artifact/UwB7E6x3g15ih3s31rxb28), which reviewed the third-party seed-skill pack (not installed; ideas borrowed). IDs taken from a gap at 770+ because the investor-deck chat is creating tasks in parallel and the number allocator (SIG-755) is not adopted yet. Investors will ask when the price goes up. Current plan: $200K at a $3M cap (month 1), $300K at $5M (month 3), $500K at $9M (month 4). One question for Wolf: does a tra…",
-      "description_chars": 675,
-      "status": "s-todo",
-      "priority": "p-p1",
-      "segment": "Finance",
-      "venture": "v-signal",
-      "deadline": null,
-      "deadline_label": "Phase Pre-Launch",
-      "deadline_class": "d-future",
-      "effort_mc": "0.25h",
-      "effort_wolf": "0.25h",
-      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
-      "created": null,
-      "zone": "open",
-      "owner": "Wolf",
-      "executor": "Wolf",
-      "executor_list": [
-        "Wolf"
-      ],
-      "autonomy": "Wolf",
-      "autonomy_reason": "venture-declared",
-      "department": "Finance",
-      "kind": "tasks",
-      "first_seen": "2026-11-17"
-    },
-    {
-      "id": "SIG-782",
-      "title": "Fix the ambassador pay wording on the website and in the outreach messages so it matches the financial model",
-      "description": "Created 28 Nov 2026, unattended stand-up (conversion rule; carried from investor-deck chats 20 and 21, whose closeouts both say \"create a board task at the next stand-up\"). Checked before creating: SIG-071 (ambassador page) and SIG-072 (affiliate set-up) are Done/To-do and don't cover this. The ambassador page and two outreach messages promise \"up to 40% … on every renewal, for as long as they stay\"; the model pays 30% for one year per member to a standard ambassador who joins after the early-bird window, and lifetime only to Founding Partners and early joiners. The FAQ line (\"up to 40%\") is…",
-      "description_chars": 991,
-      "status": "s-todo",
-      "priority": "p-p1",
-      "segment": "Marketing",
-      "venture": "v-signal",
-      "deadline": null,
-      "deadline_label": "Phase Pre-Launch",
-      "deadline_class": "d-future",
-      "effort_mc": "0.5h",
-      "effort_wolf": null,
-      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
-      "created": null,
-      "zone": "open",
-      "owner": "Claude+Wolf",
-      "executor": "Wolf",
-      "executor_list": [
-        "Wolf"
-      ],
-      "autonomy": "Wolf",
-      "autonomy_reason": "venture-declared",
-      "department": "Marketing",
-      "kind": "tasks",
-      "first_seen": "2026-11-28"
     },
     {
       "id": "CAP-0029",
@@ -11234,8 +11178,8 @@
     {
       "id": "SIG-756",
       "title": "Narrated video version of the Signal story…",
-      "description": "Created 17 Nov 2026, chat 16 (Wolf's instruction). Wolf wants a self-playing version of the story (problem, solution, join the movement) with visuals, narration and a voiceover, for anybody rather than investors only, usable on Kickstarter and the website. First step: research the best way to make it (Claude Code, NotebookLM video overviews, or other tools). Start from the TED-style keynote draft (SIG-380, 05_Marketing/Working/SIG-380_presentations/) and the website story, not the investor deck. Not started until the investor deck is done.",
-      "description_chars": 545,
+      "description": "Created 17 Nov 2026, chat 16 (Wolf's instruction). Wolf wants a self-playing version of the story (problem, solution, join the movement) with visuals, narration and a voiceover, for anybody rather than investors only, usable on Kickstarter and the website. First step: research the best way to make it (Claude Code, NotebookLM video overviews, or other tools). Start from the TED-style keynote draft (SIG-380, 05_Marketing/Working/SIG-380_presentations/) and the website story, not the investor deck. Not started until the investor deck is done. ▶ 8 Dec 2026, attended stand-up: Autonomy corrected f…",
+      "description_chars": 653,
       "status": "s-todo",
       "priority": "p-p2",
       "segment": "Marketing",
@@ -11253,8 +11197,8 @@
       "executor_list": [
         "HERMES"
       ],
-      "autonomy": "Batch",
-      "autonomy_reason": "joint-owner",
+      "autonomy": "Auto",
+      "autonomy_reason": "venture-declared",
       "department": "Marketing",
       "kind": "tasks",
       "first_seen": "2026-11-17"
@@ -11286,6 +11230,34 @@
       "department": "Operations",
       "kind": "tasks",
       "first_seen": "2026-11-17"
+    },
+    {
+      "id": "SIG-783",
+      "title": "When the ambassador early window closes, change the ambassador page and outreach line for new standard ambassadors",
+      "description": "Created 8 Dec 2026, attended stand-up (Wolf ruled SIG-782: no change now). The ambassador page (built site and THE BOARD source) and the two outreach messages say up to 40% on every renewal, for as long as they stay. That is true while the limited-time early window is open (Decision 312: everyone who joins inside it earns for as long as each member pays). When Wolf closes the window, new standard ambassadors earn 30% on each member's first year only, so the line must change the same day. Locations listed in 05_Marketing/Working/SIG-782_AMBASSADOR-COMMISSION-WORDING_DRAFT_2026-11-28.md. Trigge…",
+      "description_chars": 756,
+      "status": "s-todo",
+      "priority": "p-p2",
+      "segment": "Marketing",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Post-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": "0.25h",
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude+Wolf",
+      "executor": "Wolf",
+      "executor_list": [
+        "Wolf"
+      ],
+      "autonomy": "Wolf",
+      "autonomy_reason": "venture-declared",
+      "department": "Marketing",
+      "kind": "tasks",
+      "first_seen": "2026-12-08"
     },
     {
       "id": "CF-CLOUD-PROBE-PARKED-2027-1",
@@ -28015,6 +27987,62 @@
       "first_seen": "2026-11-13"
     },
     {
+      "id": "SIG-777",
+      "title": "Decide what closes each tranche…",
+      "description": "Created 17 Nov 2026 ~21:20 Zagreb, attended (fundraising-system review chat; Wolf: \"OK, you can add the tasks\"). From the Fundraising System Review v0.1 (https://claude.ai/artifact/UwB7E6x3g15ih3s31rxb28), which reviewed the third-party seed-skill pack (not installed; ideas borrowed). IDs taken from a gap at 770+ because the investor-deck chat is creating tasks in parallel and the number allocator (SIG-755) is not adopted yet. Investors will ask when the price goes up. Current plan: $200K at a $3M cap (month 1), $300K at $5M (month 3), $500K at $9M (month 4). One question for Wolf: does a tra…",
+      "description_chars": 1022,
+      "status": "s-done",
+      "priority": "p-p1",
+      "segment": "Finance",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": "0.25h",
+      "effort_wolf": "0.25h",
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "done",
+      "owner": "Wolf",
+      "executor": "Wolf",
+      "executor_list": [
+        "Wolf"
+      ],
+      "autonomy": "Wolf",
+      "autonomy_reason": "venture-declared",
+      "department": "Finance",
+      "kind": "tasks",
+      "first_seen": "2026-11-17"
+    },
+    {
+      "id": "SIG-782",
+      "title": "Fix the ambassador pay wording on the website and in the outreach messages so it matches the financial model",
+      "description": "Created 28 Nov 2026, unattended stand-up (conversion rule; carried from investor-deck chats 20 and 21, whose closeouts both say \"create a board task at the next stand-up\"). Checked before creating: SIG-071 (ambassador page) and SIG-072 (affiliate set-up) are Done/To-do and don't cover this. The ambassador page and two outreach messages promise \"up to 40% … on every renewal, for as long as they stay\"; the model pays 30% for one year per member to a standard ambassador who joins after the early-bird window, and lifetime only to Founding Partners and early joiners. The FAQ line (\"up to 40%\") is…",
+      "description_chars": 1513,
+      "status": "s-done",
+      "priority": "p-p1",
+      "segment": "Marketing",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": "0.5h",
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "done",
+      "owner": "Claude+Wolf",
+      "executor": "Wolf",
+      "executor_list": [
+        "Wolf"
+      ],
+      "autonomy": "Wolf",
+      "autonomy_reason": "venture-declared",
+      "department": "Marketing",
+      "kind": "tasks",
+      "first_seen": "2026-11-28"
+    },
+    {
       "id": "CAP-0062",
       "title": "Mobbin MCP…",
       "description": "Mobbin MCP — the design-reference connector (621,500 shipped product screens, searchable in-chat and inside Claude Design). Official server https://api.mobbin.com/mcp — streamable HTTP, OAuth, no stored key (so no §6.1.1 credentials carve-out), 60 req/60s, paid Mobbin plan (founder-held, pre-existing; $0.00 spend this pass, no SPEND_LOG row owed). Three tools: search_screens · search_flows · search_sections — all three invoked live before this row was written. Delivery class tools → MCP connector per §10.1; nothing retired alongside it — the prior state was manual copy-paste, which is the *ab…",
@@ -31045,6 +31073,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 8, 2026 · 9:16 AM CET",
-  "published_at_iso": "2026-12-08T09:16:34+0100"
+  "published_at": "December 8, 2026 · 12:50 PM CET",
+  "published_at_iso": "2026-12-08T12:50:23+0100"
 }
