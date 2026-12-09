@@ -115,8 +115,8 @@
     {
       "id": "SIG-381",
       "title": "Investor deck…",
-      "description": "30 Nov 2026 ~05:00 Zagreb (chat 23): Status Doing → Doing. Wolf's round-1 board feedback applied. Spec v0.9 written by script (_Working/deck-build/INVESTOR-DECK_SPEC_v0_9_DRAFT_2026-11-30.md, every change marked [v0.9] with Wolf's note beside it). Deck v3 published in the same Slides artifact (https://claude.ai/artifact/FpTYTgPebDL4T18g23RGrq, version 1796010594-c639): 46 presented slides (10 marked optional) + 13 appendix (new A12 every Free vs Signal+ feature, A13 scenarios); investor format (headline, boxes with headers, bullets); 15 of Wolf's pages brought back; images shown whole. v2 arc…",
-      "description_chars": 14590,
+      "description": "9 Dec 2026 ~22:30 Zagreb (chat 23 close): Status Doing → Doing. Wolf edited deck v3 himself over several days (order, 5 new slides, text on nearly every slide, all speaker notes); the live deck is now the source, not spec v0.9. Snapshot _Working/deck-build/archive/deck-wolf-edits_snapshot_2026-12-09.tgz; change table _Working/deck-build/DIFF_v3build_vs_wolf_2026-12-09.md. Next: chat 24, Wolf walks Claude through every slide (_Working/OPENER_INVESTOR-DECK-CHAT24_2026-11-30.md). 30 Nov 2026 ~05:00 Zagreb (chat 23): Status Doing → Doing. Wolf's round-1 board feedback applied. Spec v0.9 written b…",
+      "description_chars": 15072,
       "status": "s-doing",
       "priority": "p-p0",
       "segment": "Marketing",
@@ -844,7 +844,7 @@
       "id": "SIG-779",
       "title": "Fundraising and go-to-market A-to-Z review chat…",
       "description": "Created 17 Nov 2026 ~22:30 Zagreb, attended (Wolf's instruction at the close of the fundraising-system review chat). Wolf: go over the plan, agree on all the moving parts, make sure everything is set up appropriately, then start the process as soon as possible (could be next week). Covers: finalising the investor list and the messaging (Wolf has not finalised either), verifying HubSpot (the 29 Oct pipelines), the tracked deck link (Papermark or DocSend), the investor room, the lawyer question, tranche rules, the closing checklist, the update template, and the go-to-market side (advisors, amba…",
-      "description_chars": 739,
+      "description_chars": 1489,
       "status": "s-todo",
       "priority": "p-p0",
       "segment": "GTM",
@@ -872,7 +872,7 @@
       "id": "SIG-780",
       "title": "Replace Lemon Squeezy…",
       "description": "Created 18 Nov 2026, attended stand-up (Wolf). Lemon Squeezy wrote on 16 Nov that it is winding down and not accepting new stores. Wolf: replace it with the solution found; his separate research and Lemon Squeezy point to Stripe Managed Payments, and Dub for the ambassador program. Checked before creating: SIG-049 is the Lemon Squeezy set-up itself; no task covered a replacement. Review v0.1 (Claude, done): 09_Operations/Working/SIGNAL_PAYMENTS-REPLACEMENT-REVIEW_v0_1_2026-11-18.html — recommends Stripe Managed Payments + Dub with three checks: (1) a NEW direct Stripe account in the name of W…",
-      "description_chars": 6586,
+      "description_chars": 6835,
       "status": "s-todo",
       "priority": "p-p0",
       "segment": "Ops",
@@ -1676,7 +1676,7 @@
       "id": "MOS-T-083",
       "title": "Relay each night's Signal research into Signal's own folder automatically, and count what Signal never cited",
       "description": "Approved by Wolf 2026-11-10 attended (D-MC-2026-11-10-YF36BBKQYG-03; synthesis 2026-11-08 N5 option A). Why: the overnight job files Signal findings (TIER2-FINDING_*SIG-*) only under _MAXX_OS/Research/nightly-batch/, outside Signal's reach; 24 since 19 Oct, none cited on Signal's board, and Signal redid the SIG-657 sizing without the overnight correction. Done by hand today: all 25 copied to SIGNAL/_Inbox/overnight-findings_2026-10-19_to_2026-11-10/ with an index README. Build: extend the Mac-side pull (github-mirror/maxx-mirror-pull-findings.sh, additive-only) or the manifest mirror so each…",
-      "description_chars": 987,
+      "description_chars": 1732,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Substrate",
@@ -28051,7 +28051,7 @@
       "id": "SIG-782",
       "title": "Fix the ambassador pay wording on the website and in the outreach messages so it matches the financial model",
       "description": "Created 28 Nov 2026, unattended stand-up (conversion rule; carried from investor-deck chats 20 and 21, whose closeouts both say \"create a board task at the next stand-up\"). Checked before creating: SIG-071 (ambassador page) and SIG-072 (affiliate set-up) are Done/To-do and don't cover this. The ambassador page and two outreach messages promise \"up to 40% … on every renewal, for as long as they stay\"; the model pays 30% for one year per member to a standard ambassador who joins after the early-bird window, and lifetime only to Founding Partners and early joiners. The FAQ line (\"up to 40%\") is…",
-      "description_chars": 2149,
+      "description_chars": 2497,
       "status": "s-done",
       "priority": "p-p1",
       "segment": "Marketing",
@@ -31134,6 +31134,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 9, 2026 · 1:44 PM CET",
-  "published_at_iso": "2026-12-09T13:44:09+0100"
+  "published_at": "December 9, 2026 · 10:31 PM CET",
+  "published_at_iso": "2026-12-09T22:31:58+0100"
 }
