@@ -115,8 +115,8 @@
     {
       "id": "SIG-381",
       "title": "Investor deck…",
-      "description": "10 Dec 2026 04:05 Zagreb (chat 24 close): Status Doing → Doing. Wolf's per-slide animation notes applied and approved on every slide except 28–29 (product tour, next chat, with Wolf). Evidence: _Working/deck-build/WALKTHROUGH_ROUND2_2026-12-09.md; closeout _Transcripts/closeouts/CLOSEOUT_2026-12-10_INVESTOR-DECK-CHAT24_ANIMATION-PASS.md; next opener _Working/OPENER_INVESTOR-DECK-CHAT25_2026-12-10.md. Elapsed ~5.5h (elapsed, not effort). 9 Dec 2026 ~22:30 Zagreb (chat 23 close): Status Doing → Doing. Wolf edited deck v3 himself over several days (order, 5 new slides, text on nearly every slide…",
-      "description_chars": 15513,
+      "description": "10 Dec 2026 18:50 Zagreb (chat 25 close): Status Doing → Doing. Product tour rebuilt as slides 28 (overview) · 29 Create your Signal (new, 13 phone screens) · 30 Consume mindfully (23 phone screens + Access box) · 31 Share (moved up, tabs follow clicks) · 32 Outcome; slides after 31 renumbered. Wolf clicked through, no issues; every slide now approved. Evidence: _Transcripts/closeouts/CLOSEOUT_2026-12-10_INVESTOR-DECK-CHAT25_PRODUCT-TOUR.md; _Working/deck-build/WALKTHROUGH_ROUND2_2026-12-09.md (chat 25 section). Next: chat 26 — full review, investor-agent panel, presented (≤30 min) and short…",
+      "description_chars": 16248,
       "status": "s-doing",
       "priority": "p-p0",
       "segment": "Marketing",
@@ -31134,6 +31134,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 10, 2026 · 6:24 PM CET",
-  "published_at_iso": "2026-12-10T18:24:18+0100"
+  "published_at": "December 10, 2026 · 6:58 PM CET",
+  "published_at_iso": "2026-12-10T18:58:11+0100"
 }
