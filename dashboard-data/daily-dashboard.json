@@ -115,8 +115,8 @@
     {
       "id": "SIG-381",
       "title": "Investor deck…",
-      "description": "9 Dec 2026 ~22:30 Zagreb (chat 23 close): Status Doing → Doing. Wolf edited deck v3 himself over several days (order, 5 new slides, text on nearly every slide, all speaker notes); the live deck is now the source, not spec v0.9. Snapshot _Working/deck-build/archive/deck-wolf-edits_snapshot_2026-12-09.tgz; change table _Working/deck-build/DIFF_v3build_vs_wolf_2026-12-09.md. Next: chat 24, Wolf walks Claude through every slide (_Working/OPENER_INVESTOR-DECK-CHAT24_2026-11-30.md). 30 Nov 2026 ~05:00 Zagreb (chat 23): Status Doing → Doing. Wolf's round-1 board feedback applied. Spec v0.9 written b…",
-      "description_chars": 15072,
+      "description": "10 Dec 2026 04:05 Zagreb (chat 24 close): Status Doing → Doing. Wolf's per-slide animation notes applied and approved on every slide except 28–29 (product tour, next chat, with Wolf). Evidence: _Working/deck-build/WALKTHROUGH_ROUND2_2026-12-09.md; closeout _Transcripts/closeouts/CLOSEOUT_2026-12-10_INVESTOR-DECK-CHAT24_ANIMATION-PASS.md; next opener _Working/OPENER_INVESTOR-DECK-CHAT25_2026-12-10.md. Elapsed ~5.5h (elapsed, not effort). 9 Dec 2026 ~22:30 Zagreb (chat 23 close): Status Doing → Doing. Wolf edited deck v3 himself over several days (order, 5 new slides, text on nearly every slide…",
+      "description_chars": 15513,
       "status": "s-doing",
       "priority": "p-p0",
       "segment": "Marketing",
@@ -31134,6 +31134,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 9, 2026 · 10:31 PM CET",
-  "published_at_iso": "2026-12-09T22:31:58+0100"
+  "published_at": "December 10, 2026 · 4:18 AM CET",
+  "published_at_iso": "2026-12-10T04:18:59+0100"
 }
