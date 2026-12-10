@@ -340,7 +340,7 @@
       "id": "SIG-640",
       "title": "Investor list + investor messaging…",
       "description": "Created 28 Oct 2026, attended stand-up (Wolf's organising message). Checked before creating: no task held an investor list or investor messages (the deck is SIG-381; outreach tooling is SIG-635). Wolf: an investor list, investor emails, and messages he can send individually and in the groups he belongs to — framed as asking for help with a big problem, built on the mission (people nourishing their minds, not letting algorithms control how they think, believe and feel). Wolf, 28 Oct (correcting Claude): the group and friends messages offer nothing for sale. They announce that he is launching M…",
-      "description_chars": 2454,
+      "description_chars": 2760,
       "status": "s-todo",
       "priority": "p-p0",
       "segment": "GTM",
@@ -424,7 +424,7 @@
       "id": "SIG-651",
       "title": "Message library…",
       "description": "Created 29 Oct 2026, attended (Decision 261, GTM 30,000-foot chat). The shared machine had no task for the messages themselves. Claude drafts the per-segment ladder from the settled spine; Wolf edits; drafts feed HubSpot templates and sequences. ▶ 29 Oct 2026: Autonomy changed from the invalid value \"Claude\" to Batch; Wolf 29 Oct (attended stand-up): yes, Claude drafts and Wolf approves. ▶ 7 Nov 2026 (Decision 291): the source for the message library now exists — the power-lines library v0.1 (05_Marketing/Working/positioning_2026-10-29/SIGNAL_POWER-LINES-LIBRARY_v0_1_2026-10-30.json, 477 line…",
-      "description_chars": 2201,
+      "description_chars": 2369,
       "status": "s-todo",
       "priority": "p-p0",
       "segment": "Marketing",
@@ -844,7 +844,7 @@
       "id": "SIG-779",
       "title": "Fundraising and go-to-market A-to-Z review chat…",
       "description": "Created 17 Nov 2026 ~22:30 Zagreb, attended (Wolf's instruction at the close of the fundraising-system review chat). Wolf: go over the plan, agree on all the moving parts, make sure everything is set up appropriately, then start the process as soon as possible (could be next week). Covers: finalising the investor list and the messaging (Wolf has not finalised either), verifying HubSpot (the 29 Oct pipelines), the tracked deck link (Papermark or DocSend), the investor room, the lawyer question, tranche rules, the closing checklist, the update template, and the go-to-market side (advisors, amba…",
-      "description_chars": 2058,
+      "description_chars": 2602,
       "status": "s-todo",
       "priority": "p-p0",
       "segment": "GTM",
@@ -872,7 +872,7 @@
       "id": "SIG-780",
       "title": "Replace Lemon Squeezy…",
       "description": "Created 18 Nov 2026, attended stand-up (Wolf). Lemon Squeezy wrote on 16 Nov that it is winding down and not accepting new stores. Wolf: replace it with the solution found; his separate research and Lemon Squeezy point to Stripe Managed Payments, and Dub for the ambassador program. Checked before creating: SIG-049 is the Lemon Squeezy set-up itself; no task covered a replacement. Review v0.1 (Claude, done): 09_Operations/Working/SIGNAL_PAYMENTS-REPLACEMENT-REVIEW_v0_1_2026-11-18.html — recommends Stripe Managed Payments + Dub with three checks: (1) a NEW direct Stripe account in the name of W…",
-      "description_chars": 6835,
+      "description_chars": 7009,
       "status": "s-todo",
       "priority": "p-p0",
       "segment": "Ops",
@@ -5378,7 +5378,7 @@
       "id": "SIG-754",
       "title": "Next platforms after YouTube…",
       "description": "Created 16 Nov 2026, attended stand-up (Wolf). A planning, strategy and brainstorming session using first principles and best practices: which platforms MAXX Signal brings on after YouTube and in what order (X, Instagram, TikTok, Facebook, the open web), what we can bring in from each and how it would work, and what the user experience should ideally look like. Output: a recommended platform order with reasons, and a mockup of a dashboard that pulls from multiple sources beyond YouTube. Feeds the investor deck's concept slide (multi-platform topic dashboard, tagged Concept — not built, SIG-38…",
-      "description_chars": 3206,
+      "description_chars": 3840,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Product",
@@ -31134,6 +31134,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 10, 2026 · 9:20 AM CET",
-  "published_at_iso": "2026-12-10T09:20:38+0100"
+  "published_at": "December 10, 2026 · 3:52 PM CET",
+  "published_at_iso": "2026-12-10T15:52:42+0100"
 }
