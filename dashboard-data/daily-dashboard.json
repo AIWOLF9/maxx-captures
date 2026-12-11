@@ -365,34 +365,6 @@
       "first_seen": "2026-10-28"
     },
     {
-      "id": "SIG-645",
-      "title": "Join confirmation email…",
-      "description": "Created 28 Oct 2026, attended (go-live tests). The email a person gets after joining (\"One click to lock in your early access\") is still the June template in lib/resend.ts: no logo, \"the feed you control\" as its main line, and \"One email when your Signal is ready\", which is no longer true now that invitations and thank-yous exist. It is not among the 15 approved form emails (Decision 251, 05_Marketing/Working/email_2026-10-19/hubspot/), so it was never redesigned. Claude drafts it in the same style as the approved set; Wolf approves the words; Claude ships it to the repo. Before the public an…",
-      "description_chars": 6241,
-      "status": "s-todo",
-      "priority": "p-p0",
-      "segment": "GTM",
-      "venture": "v-signal",
-      "deadline": null,
-      "deadline_label": "Phase Pre-Launch",
-      "deadline_class": "d-future",
-      "effort_mc": "1.5h",
-      "effort_wolf": "0.25h",
-      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
-      "created": null,
-      "zone": "open",
-      "owner": "Claude+Wolf",
-      "executor": "HERMES",
-      "executor_list": [
-        "HERMES"
-      ],
-      "autonomy": "Batch",
-      "autonomy_reason": "venture-declared",
-      "department": "Marketing",
-      "kind": "tasks",
-      "first_seen": "2026-10-28"
-    },
-    {
       "id": "SIG-647",
       "title": "Five-year financial projections…",
       "description": "Created 28 Oct 2026, attended (Wolf, board clean-up chat). Wolf: 5-year financial projections. Checked before creating: the model exists (07_Finance/Final/MAXX_Signal_Financial_Model_v2_1.xlsx, one-pager v1.0), but no task produces investor-ready five-year projections; open inputs are SIG-631 (rename Expected to Stretch and build a new Expected) and SIG-384 (three Year-1 revenue figures). Claude reads the model, lays out the five-year view (members, revenue, costs, cash need, scenarios), flags every assumption that conflicts with locked pricing, and prepares the version the investor deck uses…",
@@ -503,34 +475,6 @@
       "department": "Operations",
       "kind": "tasks",
       "first_seen": "2026-10-18"
-    },
-    {
-      "id": "SIG-653",
-      "title": "Email preferences link unsubscribes people instantly…",
-      "description": "Created 29 Oct 2026, attended stand-up — Wolf found it. In the invitation reminder sent by the site (from hello@mail.maxxsignal.com via Resend), the footer link Email preferences goes to the same /api/unsubscribe address as Unsubscribe, and opening it unsubscribes at once (\"You're unsubscribed\"). Wolf clicked it only to see his preferences and was unsubscribed (his test address vivoveritas+invitetest@gmail.com; harmless). Two defects: (1) a link labelled preferences that unsubscribes; (2) unsubscribing on a plain page visit, with no button, so a company email link-scanner can unsubscribe peop…",
-      "description_chars": 3410,
-      "status": "s-todo",
-      "priority": "p-p0",
-      "segment": "Build",
-      "venture": "v-signal",
-      "deadline": null,
-      "deadline_label": "Phase Pre-Launch",
-      "deadline_class": "d-future",
-      "effort_mc": "2h",
-      "effort_wolf": null,
-      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
-      "created": null,
-      "zone": "open",
-      "owner": "Claude+Wolf",
-      "executor": "VULCAN",
-      "executor_list": [
-        "VULCAN"
-      ],
-      "autonomy": "Batch",
-      "autonomy_reason": "venture-declared",
-      "department": "Engineering",
-      "kind": "tasks",
-      "first_seen": "2026-10-29"
     },
     {
       "id": "SIG-654",
@@ -3362,7 +3306,7 @@
       "id": "SIG-348",
       "title": "Self-host Space Grotesk…",
       "description": "Added 2026-08-07 (SIG-306 feasibility lane; found by measurement, not requested). maxxsignal.com currently loads Space Grotesk from Google's CDN as a render-blocking third-party <link>. Two costs: real font-swap CLS against the Core Web Vitals thresholds, and the visitor's IP reaches Google before first paint — on a site whose entire positioning is that it does not leak you to anyone. Fix is next/font/local with the subset self-hosted and display: swap handled at build. Do this before any design work lands, so every later screenshot is measured against the corrected baseline. 📏 Measured 24 Oc…",
-      "description_chars": 2467,
+      "description_chars": 2635,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -21684,6 +21628,34 @@
       "first_seen": "2026-10-28"
     },
     {
+      "id": "SIG-645",
+      "title": "Join confirmation email…",
+      "description": "Created 28 Oct 2026, attended (go-live tests). The email a person gets after joining (\"One click to lock in your early access\") is still the June template in lib/resend.ts: no logo, \"the feed you control\" as its main line, and \"One email when your Signal is ready\", which is no longer true now that invitations and thank-yous exist. It is not among the 15 approved form emails (Decision 251, 05_Marketing/Working/email_2026-10-19/hubspot/), so it was never redesigned. Claude drafts it in the same style as the approved set; Wolf approves the words; Claude ships it to the repo. Before the public an…",
+      "description_chars": 6691,
+      "status": "s-done",
+      "priority": "p-p0",
+      "segment": "GTM",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": "1.5h",
+      "effort_wolf": "0.25h",
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "done",
+      "owner": "Claude+Wolf",
+      "executor": "HERMES",
+      "executor_list": [
+        "HERMES"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Marketing",
+      "kind": "tasks",
+      "first_seen": "2026-10-28"
+    },
+    {
       "id": "SIG-646",
       "title": "Strategy chat…",
       "description": "Created 28 Oct 2026, attended (Wolf, board clean-up chat). Wolf: a task and a strategy chat for the platform and tools that generate social content automatically and post it automatically to the social accounts and other sites. Checked before creating: tools are touched in SIG-633 (GTM chat, tools item), SIG-429 (content engine), SIG-165 (social content ops, scheduler) and SIG-075 (SEO engine), but no task owns choosing and setting up the tool stack. Claude prepares: the candidates (schedulers and auto-posting platforms, AI content generation, what each platform allows to be automated, cost p…",
@@ -21934,6 +21906,34 @@
       "department": "Engineering",
       "kind": "tasks",
       "first_seen": "2026-10-18"
+    },
+    {
+      "id": "SIG-653",
+      "title": "Email preferences link unsubscribes people instantly…",
+      "description": "Created 29 Oct 2026, attended stand-up — Wolf found it. In the invitation reminder sent by the site (from hello@mail.maxxsignal.com via Resend), the footer link Email preferences goes to the same /api/unsubscribe address as Unsubscribe, and opening it unsubscribes at once (\"You're unsubscribed\"). Wolf clicked it only to see his preferences and was unsubscribed (his test address vivoveritas+invitetest@gmail.com; harmless). Two defects: (1) a link labelled preferences that unsubscribes; (2) unsubscribing on a plain page visit, with no button, so a company email link-scanner can unsubscribe peop…",
+      "description_chars": 5169,
+      "status": "s-done",
+      "priority": "p-p0",
+      "segment": "Build",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": "2h",
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "done",
+      "owner": "Claude+Wolf",
+      "executor": "VULCAN",
+      "executor_list": [
+        "VULCAN"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Engineering",
+      "kind": "tasks",
+      "first_seen": "2026-10-29"
     },
     {
       "id": "SIG-659",
@@ -31134,6 +31134,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 11, 2026 · 1:15 AM CET",
-  "published_at_iso": "2026-12-11T01:15:26+0100"
+  "published_at": "December 11, 2026 · 1:45 AM CET",
+  "published_at_iso": "2026-12-11T01:45:49+0100"
 }
