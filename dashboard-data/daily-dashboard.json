@@ -116,7 +116,7 @@
       "id": "SIG-381",
       "title": "Investor deck…",
       "description": "11 Dec 2026 01:05 Zagreb (chat 26 close): Status Doing → Doing. Technical pass applied live to v3 (typos, slide 40 notes, slide 44 stray box emptied, hand-offs). Five-agent investor panel reviewed slides 1–51 (_Working/deck-build/chat26-review/); synthesis https://claude.ai/artifact/UVmP7XftAVHkrJUxfMieVx. v4 30-minute outline approved with Wolf's 11 Dec rulings: https://claude.ai/artifact/W92WzGi1kmhxzuN4YEVFQV. Next: build v4 as a new deck (v3 kept as reference), then the 14-minute cut. Evidence: _Transcripts/closeouts/CLOSEOUT_2026-12-11_INVESTOR-DECK-CHAT26_PANEL-REVIEW-AND-V4-OUTLINE.md.…",
-      "description_chars": 16888,
+      "description_chars": 17272,
       "status": "s-doing",
       "priority": "p-p0",
       "segment": "Marketing",
@@ -816,7 +816,7 @@
       "id": "SIG-780",
       "title": "Replace Lemon Squeezy…",
       "description": "Created 18 Nov 2026, attended stand-up (Wolf). Lemon Squeezy wrote on 16 Nov that it is winding down and not accepting new stores. Wolf: replace it with the solution found; his separate research and Lemon Squeezy point to Stripe Managed Payments, and Dub for the ambassador program. Checked before creating: SIG-049 is the Lemon Squeezy set-up itself; no task covered a replacement. Review v0.1 (Claude, done): 09_Operations/Working/SIGNAL_PAYMENTS-REPLACEMENT-REVIEW_v0_1_2026-11-18.html — recommends Stripe Managed Payments + Dub with three checks: (1) a NEW direct Stripe account in the name of W…",
-      "description_chars": 7165,
+      "description_chars": 7787,
       "status": "s-todo",
       "priority": "p-p0",
       "segment": "Ops",
@@ -31134,6 +31134,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 11, 2026 · 2:01 AM CET",
-  "published_at_iso": "2026-12-11T02:01:07+0100"
+  "published_at": "December 11, 2026 · 9:18 AM CET",
+  "published_at_iso": "2026-12-11T09:18:14+0100"
 }
