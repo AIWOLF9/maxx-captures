@@ -21911,7 +21911,7 @@
       "id": "SIG-653",
       "title": "Email preferences link unsubscribes people instantly…",
       "description": "Created 29 Oct 2026, attended stand-up — Wolf found it. In the invitation reminder sent by the site (from hello@mail.maxxsignal.com via Resend), the footer link Email preferences goes to the same /api/unsubscribe address as Unsubscribe, and opening it unsubscribes at once (\"You're unsubscribed\"). Wolf clicked it only to see his preferences and was unsubscribed (his test address vivoveritas+invitetest@gmail.com; harmless). Two defects: (1) a link labelled preferences that unsubscribes; (2) unsubscribing on a plain page visit, with no button, so a company email link-scanner can unsubscribe peop…",
-      "description_chars": 5169,
+      "description_chars": 6031,
       "status": "s-done",
       "priority": "p-p0",
       "segment": "Build",
@@ -31134,6 +31134,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 11, 2026 · 1:45 AM CET",
-  "published_at_iso": "2026-12-11T01:45:49+0100"
+  "published_at": "December 11, 2026 · 2:01 AM CET",
+  "published_at_iso": "2026-12-11T02:01:07+0100"
 }
