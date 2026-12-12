@@ -7793,6 +7793,39 @@
       "first_seen": "2026-12-08"
     },
     {
+      "id": "MOS-T-085",
+      "title": "Slim Mission Control's three oversized log files so every session and lane can read them whole",
+      "description": "Approved in principle by Wolf 2026-12-12 attended (D-MC-2026-12-12-JCFFNRYB3R-07), own chat. Why: measured 2026-12-12 — carry-forward inbox 1.13 MB, agent inbox 1.46 MB, capabilities backlog 379 KB; none can be read in one session, so every reader works from slices. What: move older entries into dated archive files, keep the live files small, nothing lost; archive-then-replace procedure. Done when: each live file is under ~100 KB and every reader (renderer, stand-up, nightly checks) still passes.",
+      "description_chars": 501,
+      "status": "s-todo",
+      "priority": "p-p2",
+      "segment": "Substrate",
+      "venture": "v-mos",
+      "ventures": [
+        "v-mos"
+      ],
+      "deadline": null,
+      "deadline_label": null,
+      "deadline_class": "d-future",
+      "effort_mc": "M",
+      "effort_wolf": null,
+      "source": "~/MAXX/_index/MOS_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude",
+      "executor": "MC",
+      "executor_list": [
+        "MC"
+      ],
+      "autonomy": "Wolf",
+      "department": "Operations",
+      "prov": null,
+      "review": "r-none",
+      "review_label": null,
+      "kind": "tasks",
+      "first_seen": "2026-12-12"
+    },
+    {
       "id": "SIG-034",
       "title": "Pre-Build Checklist v1.0 → v1.1 re-eval",
       "description": "Paired with SIG-033: re-evaluate whether the planned operational-checklist v1.1 patch is required. RE-EVAL MEMO done 2026-06-26 (autonomous) → recommends v1.1 PATCH NEEDED (the gating decisions have since landed): OQ-OPS-01 (entity = Wolf Ventures LLC) + OQ-OPS-03 (Apple kept on critical path; web launch = no App Store review) both resolved 06-24; §9 timeline ~6 wks stale. One genuine content correction: §4 email topology — v1.0 specs Cloudflare Email Routing but Google Workspace email is now live; Wolf to confirm canonical for @maxxsignal.com before the patch. Memo: _Working/SIG-034_PreBuild…",
@@ -19684,6 +19717,39 @@
       "first_seen": "2026-10-28"
     },
     {
+      "id": "MOS-T-086",
+      "title": "Decide whether and where to trial the new Claude Projects (coordinator plus parallel threads)",
+      "description": "Wolf 2026-12-12 attended (D-MC-2026-12-12-JCFFNRYB3R-06): not on Signal now — he does not want to interrupt current Signal work; possibly trial on something that does not touch Signal, later. Background in the session transcript: projects are beta, cloud threads see only uploads / Google Drive folders / GitHub repos, upload limit 1,000 files and 2 GB per upload, 480 MB per file, 10 folders per project, uploads are copies. Trigger to become owed work: Wolf names a work stream and a slot.",
+      "description_chars": 491,
+      "status": "s-noticed",
+      "priority": "p-p3",
+      "segment": "Substrate",
+      "venture": "v-mos",
+      "ventures": [
+        "v-mos"
+      ],
+      "deadline": null,
+      "deadline_label": null,
+      "deadline_class": "d-future",
+      "effort_mc": "S",
+      "effort_wolf": null,
+      "source": "~/MAXX/_index/MOS_TASKS.md",
+      "created": null,
+      "zone": "info",
+      "owner": "Claude",
+      "executor": "Wolf",
+      "executor_list": [
+        "Wolf"
+      ],
+      "autonomy": "Wolf",
+      "department": "Operations",
+      "prov": null,
+      "review": "r-none",
+      "review_label": null,
+      "kind": "tasks",
+      "first_seen": "2026-12-12"
+    },
+    {
       "id": "SIG-526",
       "title": "The CHT Ledger of Harms…",
       "description": "Created 2026-09-29, attended stand-up, on Wolf's ruling (Decision 164 ③). Split out of SIG-438, which closed on 3 Sept only on condition that this half got its own task. Scope: enumerate and mine the Center for Humane Technology Ledger of Harms the same way the 886 socialmediaharms.org entries were mined — method, defect register and extractor in Research/curated-aggregators/MSIG-RESEARCH-CURATED-AGGREGATOR-SEAM_v0_1_2026-09-01.md. Every line is a POINTER until verified against the primary source (the SIG-422 standard). Decision 102 applies: concealment is always usable, cite the concealment…",
@@ -31134,6 +31200,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 12, 2026 · 9:24 AM CET",
-  "published_at_iso": "2026-12-12T09:24:21+0100"
+  "published_at": "December 12, 2026 · 11:43 PM CET",
+  "published_at_iso": "2026-12-12T23:43:59+0100"
 }
