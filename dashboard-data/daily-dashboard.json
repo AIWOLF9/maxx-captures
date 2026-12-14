@@ -115,8 +115,8 @@
     {
       "id": "SIG-381",
       "title": "Investor deck…",
-      "description": "11 Dec 2026 12:55 Zagreb (chat 27 close): Status Doing → Doing. Investor Deck v4 (30-minute version) built as a new deck, v3 untouched: https://claude.ai/artifact/Jhn42gZpPPnJfiA127Achy — 34 presented slides + grouped appendix, notes on every slide, Wolf's 11 Dec rulings applied, overnight fact fixes applied (market 268M/125.2M/393M; payments line removed). Checked in the deck viewer and click by click; Wolf to do a Present pass and review. Evidence: _Transcripts/closeouts/CLOSEOUT_2026-12-11_INVESTOR-DECK-CHAT27_V4-BUILD.md. Next: _Working/OPENER_INVESTOR-DECK-CHAT28_2026-12-11.md. Elapsed ~…",
-      "description_chars": 17948,
+      "description": "14 Dec 2026 04:20 Zagreb (chat 27 close, v5): Status Doing. Wolf edited v4 in the page (added Built to Keep You and YouTube Was Great slides, opioid line, firehose line, tour link, Gen 3 headline, lotus thank-you). Claude reviewed in the real viewer, fixed animation order, removed the duplicate thank-you, renumbered 1–36, retitled v5 — https://claude.ai/artifact/Jhn42gZpPPnJfiA127Achy (version 1797210919-739e), 36 slides, ~28½ min. Next: Wolf review → investor panel → outline doc → 14-min cut → speaker-notes doc → send version. Opener: _Working/OPENER_INVESTOR-DECK-CHAT28_2026-12-14.md. Close…",
+      "description_chars": 18668,
       "status": "s-doing",
       "priority": "p-p0",
       "segment": "Marketing",
@@ -31228,6 +31228,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 13, 2026 · 9:19 AM CET",
-  "published_at_iso": "2026-12-13T09:19:32+0100"
+  "published_at": "December 14, 2026 · 4:26 AM CET",
+  "published_at_iso": "2026-12-14T04:26:58+0100"
 }
