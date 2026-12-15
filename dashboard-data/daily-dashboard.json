@@ -505,6 +505,34 @@
       "first_seen": "2026-11-18"
     },
     {
+      "id": "SIG-787",
+      "title": "Kickstarter working prototype…",
+      "description": "Created 15 Dec 2026, attended stand-up (Wolf: \"Lets do a Kickstarter prototype plan... make as much reusable as possible for full build... I can do the chat this week, maybe in parallel\"). Checked the board first: SIG-216 holds the campaign research and plan, SIG-636 the old pre-order and demo planning, SIG-050/053/054 the build; no task held the working-prototype plan itself. Plan, then build, the Kickstarter working prototype as the first slice of the real build: built onboarding -> real YouTube feed -> why-am-I-seeing-this -> play -> change a setting -> end of feed, on live data; everythin…",
+      "description_chars": 1101,
+      "status": "s-todo",
+      "priority": "p-p0",
+      "segment": "Build",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude+Wolf",
+      "executor": "VULCAN",
+      "executor_list": [
+        "VULCAN"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Engineering",
+      "kind": "tasks",
+      "first_seen": "2026-12-15"
+    },
+    {
       "id": "CF-RELEVANCE-IS-CORRECTNESS-1",
       "title": "A finding that is true, well-sourced and well-researched but is not relevant to the question actually asked i…",
       "description": "A finding that is true, well-sourced and well-researched but is not relevant to the question actually asked is a *defect*, not a bonus — and that rule exists nowhere in the rulebook. Originated MC-ENTITY-SETUP-2026-09-04 (2026-09-04, attended, session VP7M4GYP0Y), filed there as decision candidate D-MC-2026-09-04-VP7M4GYP0Y-01, and never ratified, never routed and never written to any register — homeless for five days until this row. Wolf, attended, verbatim: *\"Please don't get us off the path with minutia details about affiliate commissions or commissions or blended rates. That has nothing t…",
@@ -5149,34 +5177,6 @@
       "department": "Finance",
       "kind": "tasks",
       "first_seen": "2026-11-17"
-    },
-    {
-      "id": "SIG-786",
-      "title": "One-Pager v2.0 and Reader's Guide v2.0 for Financial Model v3.3…",
-      "description": "Created 15 Dec 2026 ~22:10 Zagreb, investor-deck chat 29 (attended). Wolf: *\"without the one-pager, I think it's hard for people to follow what's going on in the Excel. Ideally, we should have something.\"* → *\"Yes-agree- create an updated One pager- V2 and readers guide.\"* Checked before creating: 07_Finance/Final/MAXX_Signal_Financial_Model_OnePager_v1_0.html is from Excel v2.1 (old Year-1 figure, $149 lifetime, 25% affiliate, $29.99 pre-order) and 07_Finance/Final/MAXX_Signal_Financial_Model_Readers_Guide_v1_0.docx is the companion to Excel v2.0; no task rebuilds either (SIG-384 only owed p…",
-      "description_chars": 1135,
-      "status": "s-todo",
-      "priority": "p-p1",
-      "segment": "Finance",
-      "venture": "v-signal",
-      "deadline": null,
-      "deadline_label": "Phase Pre-Launch",
-      "deadline_class": "d-future",
-      "effort_mc": "3h",
-      "effort_wolf": null,
-      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
-      "created": null,
-      "zone": "open",
-      "owner": "Claude+Wolf",
-      "executor": "PLUTUS",
-      "executor_list": [
-        "PLUTUS"
-      ],
-      "autonomy": "Batch",
-      "autonomy_reason": "venture-declared",
-      "department": "Finance",
-      "kind": "tasks",
-      "first_seen": "2026-12-15"
     },
     {
       "id": "CAP-0029",
@@ -28219,6 +28219,34 @@
       "first_seen": "2026-12-09"
     },
     {
+      "id": "SIG-786",
+      "title": "One-Pager v2.0 and Reader's Guide v2.0 for Financial Model v3.3…",
+      "description": "Created 15 Dec 2026 ~22:10 Zagreb, investor-deck chat 29 (attended). Wolf: *\"without the one-pager, I think it's hard for people to follow what's going on in the Excel. Ideally, we should have something.\"* → *\"Yes-agree- create an updated One pager- V2 and readers guide.\"* Checked before creating: 07_Finance/Final/MAXX_Signal_Financial_Model_OnePager_v1_0.html is from Excel v2.1 (old Year-1 figure, $149 lifetime, 25% affiliate, $29.99 pre-order) and 07_Finance/Final/MAXX_Signal_Financial_Model_Readers_Guide_v1_0.docx is the companion to Excel v2.0; no task rebuilds either (SIG-384 only owed p…",
+      "description_chars": 2440,
+      "status": "s-done",
+      "priority": "p-p1",
+      "segment": "Finance",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": "3h",
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "done",
+      "owner": "Claude+Wolf",
+      "executor": "PLUTUS",
+      "executor_list": [
+        "PLUTUS"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Finance",
+      "kind": "tasks",
+      "first_seen": "2026-12-15"
+    },
+    {
       "id": "CAP-0062",
       "title": "Mobbin MCP…",
       "description": "Mobbin MCP — the design-reference connector (621,500 shipped product screens, searchable in-chat and inside Claude Design). Official server https://api.mobbin.com/mcp — streamable HTTP, OAuth, no stored key (so no §6.1.1 credentials carve-out), 60 req/60s, paid Mobbin plan (founder-held, pre-existing; $0.00 spend this pass, no SPEND_LOG row owed). Three tools: search_screens · search_flows · search_sections — all three invoked live before this row was written. Delivery class tools → MCP connector per §10.1; nothing retired alongside it — the prior state was manual copy-paste, which is the *ab…",
@@ -31277,6 +31305,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 15, 2026 · 10:34 PM CET",
-  "published_at_iso": "2026-12-15T22:34:55+0100"
+  "published_at": "December 15, 2026 · 10:50 PM CET",
+  "published_at_iso": "2026-12-15T22:50:18+0100"
 }
