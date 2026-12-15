@@ -115,8 +115,8 @@
     {
       "id": "SIG-381",
       "title": "Investor deck…",
-      "description": "14 Dec 2026 stand-up (unattended): claims check of the two lines added in v5 — MIT 6x/70% numbers correct but measured on Twitter 2006-2017, not YouTube or an algorithm, and now sit under a YouTube headline; recommend widening the source line and pairing the YouTube recommendations figure. Opioid line is an analogy, fine. Draft: _Working/deck-build/SIG-381_V5_NEW-CLAIMS-CHECK_DRAFT_2026-12-14.md. Status unchanged. 14 Dec 2026 04:20 Zagreb (chat 27 close, v5): Status Doing. Wolf edited v4 in the page (added Built to Keep You and YouTube Was Great slides, opioid line, firehose line, tour link,…",
-      "description_chars": 19690,
+      "description": "15 Dec 2026 ~19:50 Zagreb (chat 28 close): Status Doing → Doing. Six-reviewer investor panel ran on v5 (_Working/deck-build/chat28-review/); all six would take a second meeting. Wolf-approved fixes applied to v5 (slide 7 animation back, slide 31 header highlight, slide 29 Year 5 ambassadors 1,500, LUMEN capitals, payback \"starting in 2028\", slide 12 notes date, reference section). Wolf ruled: no shorter deck; Investor Deck v6 = all slides with short speaking points as notes (~17½ min): https://claude.ai/artifact/H8GgU4QtyKuGXdE5AuTkcY (version 1797360379-28c8, slide 7 header fixed); v5 kept a…",
+      "description_chars": 21050,
       "status": "s-doing",
       "priority": "p-p0",
       "segment": "Marketing",
@@ -31228,6 +31228,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 15, 2026 · 4:44 PM CET",
-  "published_at_iso": "2026-12-15T16:44:00+0100"
+  "published_at": "December 15, 2026 · 8:02 PM CET",
+  "published_at_iso": "2026-12-15T20:02:11+0100"
 }
