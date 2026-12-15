@@ -60,7 +60,7 @@
       "id": "SIG-050",
       "title": "Stand up Claude Code build harness (repo, env, workflow, guardrails)",
       "description": "Set up the engineering execution environment for Claude Code: repo, branch/PR workflow, environments, secrets, test/CI guardrails. (Reframed: build is Claude Code, not a human hire.) ▶ 28 Oct 2026, board clean-up (SIG-644, Wolf approved): Depends on: no longer waits on design hand-off specs (SIG-040); repo set-up does not need finished designs. ▶ 28 Oct 2026, SIG-644 (Wolf approved): Workstream set to Build. ▶ 1 Nov 2026, attended — explained to Wolf in plain words; he asked whether it is later. It is the set-up of the place the app's code lives and is built and tested (code repository, test…",
-      "description_chars": 1224,
+      "description_chars": 1484,
       "status": "s-todo",
       "priority": "p-p0",
       "segment": "Build",
@@ -31228,6 +31228,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 15, 2026 · 3:11 PM CET",
-  "published_at_iso": "2026-12-15T15:11:37+0100"
+  "published_at": "December 15, 2026 · 3:58 PM CET",
+  "published_at_iso": "2026-12-15T15:58:01+0100"
 }
