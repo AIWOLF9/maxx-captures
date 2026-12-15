@@ -337,34 +337,6 @@
       "first_seen": "2026-11-12"
     },
     {
-      "id": "SIG-750",
-      "title": "Founder employment (consulting) agreement for Wolf…",
-      "description": "Created 12 Nov 2026 21:50, attended (finance chat 7). Checked before creating: no task held an employment or consulting agreement (grep 'employment agreement' / 'consulting agreement', 12 Nov). Wolf: the Shared Earnings SAFE refers to a founder employment agreement that sets his pay; it must be done before fundraising. Model: his executed Wolf Ventures LLC consulting agreement of 17 Jun 2014 (07_Finance/Reference/raise-templates/, scanned PDF — needs reading as images). Terms so far: salary $9,000 a month Year 1, $12,000 a month Year 2, then $150K / $180K / $200K a year (Wolf confirmed 12 Nov…",
-      "description_chars": 4847,
-      "status": "s-doing",
-      "priority": "p-p0",
-      "segment": "Finance",
-      "venture": "v-signal",
-      "deadline": null,
-      "deadline_label": "Phase Pre-Launch",
-      "deadline_class": "d-future",
-      "effort_mc": "2h",
-      "effort_wolf": null,
-      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
-      "created": null,
-      "zone": "open",
-      "owner": "Claude+Wolf",
-      "executor": "PLUTUS",
-      "executor_list": [
-        "PLUTUS"
-      ],
-      "autonomy": "Batch",
-      "autonomy_reason": "venture-declared",
-      "department": "Finance",
-      "kind": "tasks",
-      "first_seen": "2026-11-12"
-    },
-    {
       "id": "SIG-770",
       "title": "Private-raise compliance…",
       "description": "Created 17 Nov 2026 ~21:20 Zagreb, attended (fundraising-system review chat; Wolf: \"OK, you can add the tasks\"). From the Fundraising System Review v0.1 (https://claude.ai/artifact/UwB7E6x3g15ih3s31rxb28), which reviewed the third-party seed-skill pack (not installed; ideas borrowed). IDs taken from a gap at 770+ because the investor-deck chat is creating tasks in parallel and the number allocator (SIG-755) is not adopted yet. Wolf ruled 17 Nov 2026: the round is open to accredited AND non-accredited investors; if non-accredited investors need additional documents, we send them. What this nee…",
@@ -22135,6 +22107,34 @@
       "first_seen": "2026-11-11"
     },
     {
+      "id": "SIG-750",
+      "title": "Founder employment (consulting) agreement for Wolf…",
+      "description": "Created 12 Nov 2026 21:50, attended (finance chat 7). Checked before creating: no task held an employment or consulting agreement (grep 'employment agreement' / 'consulting agreement', 12 Nov). Wolf: the Shared Earnings SAFE refers to a founder employment agreement that sets his pay; it must be done before fundraising. Model: his executed Wolf Ventures LLC consulting agreement of 17 Jun 2014 (07_Finance/Reference/raise-templates/, scanned PDF — needs reading as images). Terms so far: salary $9,000 a month Year 1, $12,000 a month Year 2, then $150K / $180K / $200K a year (Wolf confirmed 12 Nov…",
+      "description_chars": 5128,
+      "status": "s-done",
+      "priority": "p-p0",
+      "segment": "Finance",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": "2h",
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "done",
+      "owner": "Claude+Wolf",
+      "executor": "PLUTUS",
+      "executor_list": [
+        "PLUTUS"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Finance",
+      "kind": "tasks",
+      "first_seen": "2026-11-12"
+    },
+    {
       "id": "SIG-751",
       "title": "Raise documents v2…",
       "description": "Created 13 Nov 2026 ~21:45, attended (finance chat 11). Checked before creating: SIG-641 (the SAFE) and SIG-750 (the consulting agreement) hold the documents but not this change (grep \"dividend\", \"Option C\", 13 Nov). Exact wording proposed to Wolf in chat 21:30: SAFE — Founder Bonus definition (add \", until the Payback Cap has been paid to all Round Investors.\"), §6(h) (bonus ends at payback), §6(i) (intends a dividend of 30% of each qualifying quarter's Operating Profit, pro rata to all stockholders, founder only as a stockholder; still intent, no obligation); Subscription Agreement Exhibit…",
@@ -31249,6 +31249,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 15, 2026 · 9:18 PM CET",
-  "published_at_iso": "2026-12-15T21:18:13+0100"
+  "published_at": "December 15, 2026 · 9:33 PM CET",
+  "published_at_iso": "2026-12-15T21:33:58+0100"
 }
