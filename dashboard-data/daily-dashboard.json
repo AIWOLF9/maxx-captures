@@ -116,7 +116,7 @@
       "id": "SIG-381",
       "title": "Investor deck…",
       "description": "14 Dec 2026 stand-up (unattended): claims check of the two lines added in v5 — MIT 6x/70% numbers correct but measured on Twitter 2006-2017, not YouTube or an algorithm, and now sit under a YouTube headline; recommend widening the source line and pairing the YouTube recommendations figure. Opioid line is an analogy, fine. Draft: _Working/deck-build/SIG-381_V5_NEW-CLAIMS-CHECK_DRAFT_2026-12-14.md. Status unchanged. 14 Dec 2026 04:20 Zagreb (chat 27 close, v5): Status Doing. Wolf edited v4 in the page (added Built to Keep You and YouTube Was Great slides, opioid line, firehose line, tour link,…",
-      "description_chars": 19086,
+      "description_chars": 19690,
       "status": "s-doing",
       "priority": "p-p0",
       "segment": "Marketing",
@@ -31228,6 +31228,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 14, 2026 · 9:15 AM CET",
-  "published_at_iso": "2026-12-14T09:15:14+0100"
+  "published_at": "December 15, 2026 · 9:23 AM CET",
+  "published_at_iso": "2026-12-15T09:23:07+0100"
 }
