@@ -59,8 +59,8 @@
     {
       "id": "SIG-381",
       "title": "Investor deck…",
-      "description": "15 Dec 2026 ~19:50 Zagreb (chat 28 close): Status Doing → Doing. Six-reviewer investor panel ran on v5 (_Working/deck-build/chat28-review/); all six would take a second meeting. Wolf-approved fixes applied to v5 (slide 7 animation back, slide 31 header highlight, slide 29 Year 5 ambassadors 1,500, LUMEN capitals, payback \"starting in 2028\", slide 12 notes date, reference section). Wolf ruled: no shorter deck; Investor Deck v6 = all slides with short speaking points as notes (~17½ min): https://claude.ai/artifact/H8GgU4QtyKuGXdE5AuTkcY (version 1797360379-28c8, slide 7 header fixed); v5 kept a…",
-      "description_chars": 21217,
+      "description": "15 Dec 2026 ~22:20 Zagreb (chat 29 close): Status Doing → Doing. Wolf's Present pass on v6: clean, no fixes. Send version built as its own deck, \"MAXX Signal — Investor Deck (send)\": https://claude.ai/artifact/MtUc4Rq83Zp7fTM62NGXum (slug a926b7a2-c189-46ee-a34e-3b3cc3635db4, version 1797366723-65a2) — v6 slides 1–36 only, no divider, appendix, reference slides or speaker notes; all 82 pictures and videos copied in and confirmed on the server; every slide checked in the deck viewer. Wolf presented the send deck himself: no issues. Ruled (Decision 322): send the live deck link, shared \"Anyone…",
+      "description_chars": 22594,
       "status": "s-doing",
       "priority": "p-p0",
       "segment": "Marketing",
@@ -3135,34 +3135,6 @@
       "first_seen": "2026-08-11"
     },
     {
-      "id": "SIG-384",
-      "title": "Reconcile the three Year-1 revenue figures before the investor deck circulates",
-      "description": "Added 2026-08-13 in SIG-381 (surfaced by the SIG-380 verification pass). Three different Year-1 numbers are on file and none is reconciled: $0.3M gross / 9.9K paying / 100K members (Financial Model One-Pager v1.0), $30-50K revenue / 10-50K MAU (MVP Plan §19 SOM), and $50-150K ARR target (MVP Plan §19 revenue projection — a second figure inside the same section). An investor will find this. Related but separate: the market build gives ~$30M Y5 central ARR while the financial model reaches $48.4M — also unreconciled, also now disclosed on the deck rather than hidden. Also stale in the One-Pager…",
-      "description_chars": 2255,
-      "status": "s-todo",
-      "priority": "p-p1",
-      "segment": "Finance",
-      "venture": "v-signal",
-      "deadline": null,
-      "deadline_label": "Phase Pre-Launch",
-      "deadline_class": "d-future",
-      "effort_mc": null,
-      "effort_wolf": "1h",
-      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
-      "created": null,
-      "zone": "open",
-      "owner": "Wolf",
-      "executor": "Wolf",
-      "executor_list": [
-        "Wolf"
-      ],
-      "autonomy": "Wolf",
-      "autonomy_reason": "venture-declared",
-      "department": "Finance",
-      "kind": "tasks",
-      "first_seen": "2026-08-13"
-    },
-    {
       "id": "SIG-395",
       "title": "Archetype assignment…",
       "description": "Added 2026-08-18 (SIG-360, attended; W-51). Screen 20 Archetype [idx 27] promises *\"We've suggested one based on your choices\"* and *\"the badges you earn stack on it.\"* The suggestion is hardcoded — suggested: key==='architect' — so every user is suggested The Architect, and nothing maps any onboarding answer to any archetype. Wolf ruled the copy STAYS and the mapping gets built (rather than softening the sentence now and re-hardening it later). The model already exists — do not reinvent it. Wolf copied all four archetype docs into Reference/archetypes/ on 2026-08-18, so no Mission Control mi…",
@@ -5177,6 +5149,34 @@
       "department": "Finance",
       "kind": "tasks",
       "first_seen": "2026-11-17"
+    },
+    {
+      "id": "SIG-786",
+      "title": "One-Pager v2.0 and Reader's Guide v2.0 for Financial Model v3.3…",
+      "description": "Created 15 Dec 2026 ~22:10 Zagreb, investor-deck chat 29 (attended). Wolf: *\"without the one-pager, I think it's hard for people to follow what's going on in the Excel. Ideally, we should have something.\"* → *\"Yes-agree- create an updated One pager- V2 and readers guide.\"* Checked before creating: 07_Finance/Final/MAXX_Signal_Financial_Model_OnePager_v1_0.html is from Excel v2.1 (old Year-1 figure, $149 lifetime, 25% affiliate, $29.99 pre-order) and 07_Finance/Final/MAXX_Signal_Financial_Model_Readers_Guide_v1_0.docx is the companion to Excel v2.0; no task rebuilds either (SIG-384 only owed p…",
+      "description_chars": 1135,
+      "status": "s-todo",
+      "priority": "p-p1",
+      "segment": "Finance",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": "3h",
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude+Wolf",
+      "executor": "PLUTUS",
+      "executor_list": [
+        "PLUTUS"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Finance",
+      "kind": "tasks",
+      "first_seen": "2026-12-15"
     },
     {
       "id": "CAP-0029",
@@ -26091,6 +26091,34 @@
       "first_seen": "2026-08-12"
     },
     {
+      "id": "SIG-384",
+      "title": "Reconcile the three Year-1 revenue figures before the investor deck circulates",
+      "description": "Added 2026-08-13 in SIG-381 (surfaced by the SIG-380 verification pass). Three different Year-1 numbers are on file and none is reconciled: $0.3M gross / 9.9K paying / 100K members (Financial Model One-Pager v1.0), $30-50K revenue / 10-50K MAU (MVP Plan §19 SOM), and $50-150K ARR target (MVP Plan §19 revenue projection — a second figure inside the same section). An investor will find this. Related but separate: the market build gives ~$30M Y5 central ARR while the financial model reaches $48.4M — also unreconciled, also now disclosed on the deck rather than hidden. Also stale in the One-Pager…",
+      "description_chars": 3085,
+      "status": "s-done",
+      "priority": "p-p1",
+      "segment": "Finance",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": "1h",
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "done",
+      "owner": "Wolf",
+      "executor": "Wolf",
+      "executor_list": [
+        "Wolf"
+      ],
+      "autonomy": "Wolf",
+      "autonomy_reason": "venture-declared",
+      "department": "Finance",
+      "kind": "tasks",
+      "first_seen": "2026-08-13"
+    },
+    {
       "id": "SIG-426",
       "title": "GTM audit + staleness pass…",
       "description": "Added 2026-08-31 (attended, GTM reboot session). Wolf asked whether the launch-mechanics and go-to-market research had already been done. It has — far more than he remembered — and the finding is that the spine was never locked. SIG28 (2026-06-07) shipped nine artifacts including the 7-phase funnel spine, the tiered traffic-channel map, the mission-driven Kickstarter playbook and the launch PR list, plus SIG27 partner GTM, the v1.2 Ambassador spec locked at P0, the freemium-conversion playbook and the keyword strategy. SIG28_Launch_Mechanics_Plan is still v0.1 DRAFT in _Working/ — SIG28 route…",
@@ -31249,6 +31277,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 15, 2026 · 9:49 PM CET",
-  "published_at_iso": "2026-12-15T21:49:13+0100"
+  "published_at": "December 15, 2026 · 10:19 PM CET",
+  "published_at_iso": "2026-12-15T22:19:38+0100"
 }
