@@ -816,7 +816,7 @@
       "id": "SIG-780",
       "title": "Replace Lemon Squeezy…",
       "description": "Created 18 Nov 2026, attended stand-up (Wolf). Lemon Squeezy wrote on 16 Nov that it is winding down and not accepting new stores. Wolf: replace it with the solution found; his separate research and Lemon Squeezy point to Stripe Managed Payments, and Dub for the ambassador program. Checked before creating: SIG-049 is the Lemon Squeezy set-up itself; no task covered a replacement. Review v0.1 (Claude, done): 09_Operations/Working/SIGNAL_PAYMENTS-REPLACEMENT-REVIEW_v0_1_2026-11-18.html — recommends Stripe Managed Payments + Dub with three checks: (1) a NEW direct Stripe account in the name of W…",
-      "description_chars": 7787,
+      "description_chars": 8004,
       "status": "s-todo",
       "priority": "p-p0",
       "segment": "Ops",
@@ -31228,6 +31228,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 15, 2026 · 3:58 PM CET",
-  "published_at_iso": "2026-12-15T15:58:01+0100"
+  "published_at": "December 15, 2026 · 4:44 PM CET",
+  "published_at_iso": "2026-12-15T16:44:00+0100"
 }
