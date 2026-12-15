@@ -533,62 +533,6 @@
       "first_seen": "2026-12-15"
     },
     {
-      "id": "SIG-788",
-      "title": "Fix five mismatches in model tool v0.29 so it agrees with the deck and Excel (becomes v0.30)",
-      "description": "Created 15 Dec 2026 ~23:55 Zagreb, SIG-786 chat (attended; Wolf: \"i agree with your recommendations. But lets finish all tasks related to the projections and then we do the messaging chat after\"; Decision 323). Found from Wolf's 27 screenshots (07_Finance/Working/SIG-786/WOLF_model-tool-v0.29_screenshots_2026-12-15.pdf): ① Revenue by Stream Year 5 total $74.38M leaves out Signal for Work (Excel/deck $75.84M); ② \"Margin\" 53%→67% is revenue after acquisition, not gross margin (deck 84%→82%) — rename; ③ founder ownership 74.8% on the card vs 83.9% \"before any option pool\" in the table; ④ acquisi…",
-      "description_chars": 1048,
-      "status": "s-todo",
-      "priority": "p-p0",
-      "segment": "Finance",
-      "venture": "v-signal",
-      "deadline": null,
-      "deadline_label": "Phase Pre-Launch",
-      "deadline_class": "d-future",
-      "effort_mc": "1h",
-      "effort_wolf": null,
-      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
-      "created": null,
-      "zone": "open",
-      "owner": "Claude+Wolf",
-      "executor": "PLUTUS",
-      "executor_list": [
-        "PLUTUS"
-      ],
-      "autonomy": "Batch",
-      "autonomy_reason": "venture-declared",
-      "department": "Finance",
-      "kind": "tasks",
-      "first_seen": "2026-12-16"
-    },
-    {
-      "id": "SIG-789",
-      "title": "Financial Model Excel v3.4…",
-      "description": "Created 15 Dec 2026 ~23:55 Zagreb, SIG-786 chat (attended; Wolf: \"i agree with your recommendations. But lets finish all tasks related to the projections and then we do the messaging chat after\"; Decision 323). Searched all 19 tabs of v3.3 on 15 Dec: none of these four is in the Excel; the tool computes them itself. Decision 298 ① keeps the Excel the only source of figures, so they are added as formulas before any document uses them, with tie-out to tool v0.30. Three-Step: v3.3 to Archive when v3.4 lands; any number already published (deck, One-Pager v2.0) must not change — if one does, stop…",
-      "description_chars": 613,
-      "status": "s-todo",
-      "priority": "p-p0",
-      "segment": "Finance",
-      "venture": "v-signal",
-      "deadline": null,
-      "deadline_label": "Phase Pre-Launch",
-      "deadline_class": "d-future",
-      "effort_mc": "1h30m",
-      "effort_wolf": null,
-      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
-      "created": null,
-      "zone": "open",
-      "owner": "Claude+Wolf",
-      "executor": "PLUTUS",
-      "executor_list": [
-        "PLUTUS"
-      ],
-      "autonomy": "Batch",
-      "autonomy_reason": "venture-declared",
-      "department": "Finance",
-      "kind": "tasks",
-      "first_seen": "2026-12-16"
-    },
-    {
       "id": "SIG-790",
       "title": "Financial Summary (2–3 pages, replaces One-Pager v2.0) and Reader's Guide v2.1…",
       "description": "Created 15 Dec 2026 ~23:55 Zagreb, SIG-786 chat (attended; Wolf: \"i agree with your recommendations. But lets finish all tasks related to the projections and then we do the messaging chat after\"; Decision 323). Wolf: one page was too tight, small text; 2 or 3 pages is fine. Executive summary leads with Year 1 → Year 5 revenue, paying members, gross margin, net income; says three scenarios exist and all projections are Expected; lowest bank balance not in the headline. Reuse from the tool: scenario comparison chart, revenue by stream (incl. Signal for Work), raise cash chart with/without the r…",
@@ -22359,6 +22303,62 @@
       "first_seen": "2026-11-18"
     },
     {
+      "id": "SIG-788",
+      "title": "Fix five mismatches in model tool v0.29 so it agrees with the deck and Excel (becomes v0.30)",
+      "description": "Created 15 Dec 2026 ~23:55 Zagreb, SIG-786 chat (attended; Wolf: \"i agree with your recommendations. But lets finish all tasks related to the projections and then we do the messaging chat after\"; Decision 323). Found from Wolf's 27 screenshots (07_Finance/Working/SIG-786/WOLF_model-tool-v0.29_screenshots_2026-12-15.pdf): ① Revenue by Stream Year 5 total $74.38M leaves out Signal for Work (Excel/deck $75.84M); ② \"Margin\" 53%→67% is revenue after acquisition, not gross margin (deck 84%→82%) — rename; ③ founder ownership 74.8% on the card vs 83.9% \"before any option pool\" in the table; ④ acquisi…",
+      "description_chars": 2580,
+      "status": "s-done",
+      "priority": "p-p0",
+      "segment": "Finance",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": "1h",
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "done",
+      "owner": "Claude+Wolf",
+      "executor": "PLUTUS",
+      "executor_list": [
+        "PLUTUS"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Finance",
+      "kind": "tasks",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "SIG-789",
+      "title": "Financial Model Excel v3.4…",
+      "description": "Created 15 Dec 2026 ~23:55 Zagreb, SIG-786 chat (attended; Wolf: \"i agree with your recommendations. But lets finish all tasks related to the projections and then we do the messaging chat after\"; Decision 323). Searched all 19 tabs of v3.3 on 15 Dec: none of these four is in the Excel; the tool computes them itself. Decision 298 ① keeps the Excel the only source of figures, so they are added as formulas before any document uses them, with tie-out to tool v0.30. Three-Step: v3.3 to Archive when v3.4 lands; any number already published (deck, One-Pager v2.0) must not change — if one does, stop…",
+      "description_chars": 1921,
+      "status": "s-done",
+      "priority": "p-p0",
+      "segment": "Finance",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": "1h30m",
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "done",
+      "owner": "Claude+Wolf",
+      "executor": "PLUTUS",
+      "executor_list": [
+        "PLUTUS"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Finance",
+      "kind": "tasks",
+      "first_seen": "2026-12-16"
+    },
+    {
       "id": "CF-SIGNAL-INC-FORMED-1",
       "title": "MAXX Signal Inc…",
       "description": "MAXX Signal Inc. is now officially formed as a Florida C Corporation, and the 15,000,000 authorised-share count was confirmed with the registered agent before the filing was submitted. Wolf confirmed both in the Mission Control stand-up of 2026-09-09. This closes the one item from MC-ENTITY-SETUP-2026-09-04 that carried a closing window — confirming the share count was free before submission and would have cost a fee plus delay afterwards. It had been recorded under 'what Wolf does next' and never reached a register, which is why it went five days without a status; that routing gap is the sam…",
@@ -31417,6 +31417,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 16, 2026 · 12:06 AM CET",
-  "published_at_iso": "2026-12-16T00:06:12+0100"
+  "published_at": "December 16, 2026 · 12:21 AM CET",
+  "published_at_iso": "2026-12-16T00:21:26+0100"
 }
