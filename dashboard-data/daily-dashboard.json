@@ -60,7 +60,7 @@
       "id": "SIG-050",
       "title": "Stand up Claude Code build harness (repo, env, workflow, guardrails)",
       "description": "Set up the engineering execution environment for Claude Code: repo, branch/PR workflow, environments, secrets, test/CI guardrails. (Reframed: build is Claude Code, not a human hire.) ▶ 28 Oct 2026, board clean-up (SIG-644, Wolf approved): Depends on: no longer waits on design hand-off specs (SIG-040); repo set-up does not need finished designs. ▶ 28 Oct 2026, SIG-644 (Wolf approved): Workstream set to Build. ▶ 1 Nov 2026, attended — explained to Wolf in plain words; he asked whether it is later. It is the set-up of the place the app's code lives and is built and tested (code repository, test…",
-      "description_chars": 986,
+      "description_chars": 1224,
       "status": "s-todo",
       "priority": "p-p0",
       "segment": "Build",
@@ -312,7 +312,7 @@
       "id": "SIG-636",
       "title": "Pre-order, Kickstarter, a working demo, Lemon Squeezy payments and starting the build…",
       "description": "Created 22 Oct 2026 21:52, attended — Wolf's request in the preview-review chat. What has to be finished for pre-order on ~1 Dec and for a Kickstarter later: the demo Kickstarter's rules require, hooking up Lemon Squeezy payments (SIG-049, SIG-056), the service-screens overview, and starting the build by ~9 Nov (SIG-050). ▶ 28 Oct 2026, SIG-644 (Wolf approved): Workstream set to Pre-Order. ▶ 29 Oct 2026 — Decision 262: Wolf told Lemon Squeezy that pre-orders open before the end of 2026 and launch is planned for early Q1 2027. Settle here which date pre-order customers are shown: Terms §9.2 le…",
-      "description_chars": 681,
+      "description_chars": 955,
       "status": "s-todo",
       "priority": "p-p0",
       "segment": "Product",
@@ -536,7 +536,7 @@
       "id": "SIG-722",
       "title": "Wolf's go…",
       "description": "Created 29 Oct 2026 ~21:40, attended (Decision 290 ③). Wolf, 29 Oct: stealth holds until he says go, expected within about a week. Until then nothing is scheduled to any account, and the checklist fails any post from his personal accounts that promotes Signal. Decision 258 ① planned the announcement for Mon 2 Nov; it now happens on this go. One word from Wolf; Claude flips this task and records the date. ▶ 29 Oct 2026 ~21:30, Wolf (attended, Decision 290 addendum): no date. Mon 2 Nov is not a target or a deadline: \"we'll play it by ear based upon what we've got accomplished and what things ne…",
-      "description_chars": 1448,
+      "description_chars": 1576,
       "status": "s-todo",
       "priority": "p-p0",
       "segment": "GTM",
@@ -788,7 +788,7 @@
       "id": "SIG-779",
       "title": "Fundraising and go-to-market A-to-Z review chat…",
       "description": "Created 17 Nov 2026 ~22:30 Zagreb, attended (Wolf's instruction at the close of the fundraising-system review chat). Wolf: go over the plan, agree on all the moving parts, make sure everything is set up appropriately, then start the process as soon as possible (could be next week). Covers: finalising the investor list and the messaging (Wolf has not finalised either), verifying HubSpot (the 29 Oct pipelines), the tracked deck link (Papermark or DocSend), the investor room, the lawyer question, tranche rules, the closing checklist, the update template, and the go-to-market side (advisors, amba…",
-      "description_chars": 2847,
+      "description_chars": 3117,
       "status": "s-todo",
       "priority": "p-p0",
       "segment": "GTM",
@@ -2577,8 +2577,8 @@
     {
       "id": "SIG-080",
       "title": "Launch (App Store submission + public go-live)",
-      "description": "App Store submission + review, maxxsignal.com go-live, ambassador activation. Final ship. ▶ 28 Oct 2026, board clean-up (SIG-644, Wolf approved): Priority lowered to P1 until the build starts (~9 Nov); returns to P0 then. ▶ 28 Oct 2026, SIG-644 (Wolf approved): Workstream set to Standard Launch. ▶ 29 Oct 2026 — Decision 262: working launch target early Q1 2027 (Wolf, attended; stated to Lemon Squeezy). A working target, not a public commitment; launch stays quality-driven.",
-      "description_chars": 477,
+      "description": "App Store submission + review, maxxsignal.com go-live, ambassador activation. Final ship. ▶ 28 Oct 2026, board clean-up (SIG-644, Wolf approved): Priority lowered to P1 until the build starts (~9 Nov); returns to P0 then. ▶ 28 Oct 2026, SIG-644 (Wolf approved): Workstream set to Standard Launch. ▶ 29 Oct 2026 — Decision 262: working launch target early Q1 2027 (Wolf, attended; stated to Lemon Squeezy). A working target, not a public commitment; launch stays quality-driven. ▶ 15 Dec 2026, attended — Decision 320: working launch target now END OF MARCH 2027 (about 30 days after pre-order); repl…",
+      "description_chars": 671,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Launch",
@@ -31228,6 +31228,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 15, 2026 · 2:25 PM CET",
-  "published_at_iso": "2026-12-15T14:25:45+0100"
+  "published_at": "December 15, 2026 · 3:11 PM CET",
+  "published_at_iso": "2026-12-15T15:11:37+0100"
 }
