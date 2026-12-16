@@ -144,7 +144,7 @@
       "id": "SIG-640",
       "title": "Investor list + investor messaging…",
       "description": "Created 28 Oct 2026, attended stand-up (Wolf's organising message). Checked before creating: no task held an investor list or investor messages (the deck is SIG-381; outreach tooling is SIG-635). Wolf: an investor list, investor emails, and messages he can send individually and in the groups he belongs to — framed as asking for help with a big problem, built on the mission (people nourishing their minds, not letting algorithms control how they think, believe and feel). Wolf, 28 Oct (correcting Claude): the group and friends messages offer nothing for sale. They announce that he is launching M…",
-      "description_chars": 3394,
+      "description_chars": 4202,
       "status": "s-todo",
       "priority": "p-p0",
       "segment": "GTM",
@@ -424,7 +424,7 @@
       "id": "SIG-773",
       "title": "Investor question-and-answer bank…",
       "description": "Created 17 Nov 2026 ~21:20 Zagreb, attended (fundraising-system review chat; Wolf: \"OK, you can add the tasks\"). From the Fundraising System Review v0.1 (https://claude.ai/artifact/UwB7E6x3g15ih3s31rxb28), which reviewed the third-party seed-skill pack (not installed; ideas borrowed). IDs taken from a gap at 770+ because the investor-deck chat is creating tasks in parallel and the number allocator (SIG-755) is not adopted yet. 25 to 30 questions friends-and-family investors ask (YouTube dependency, why people pay, when the 2x payback arrives, what if the round does not fill, can I sell, the d…",
-      "description_chars": 1617,
+      "description_chars": 2340,
       "status": "s-todo",
       "priority": "p-p0",
       "segment": "Finance",
@@ -11009,6 +11009,34 @@
       "department": "Marketing",
       "kind": "tasks",
       "first_seen": "2026-12-08"
+    },
+    {
+      "id": "SIG-792",
+      "title": "Attended chats still write dated board copies…",
+      "description": "Created 16 Dec 2026, unattended stand-up (conversion rule; checked the board first: SIG-785 is Done and only the lane spec names the script). SIG-785 (Wolf yes, 15 Dec) replaced dated board copies with three rotating backups made by _index/scheduler/board_backup.py rotate. Since then four attended chats wrote five dated copies anyway, about 9.5 MB: _index/SIGNAL_TASKS_pre-SIG-791-close_2026-12-16T0101.md, _index/_archive/SIGNAL_TASKS_pre-SIG788-789_2026-12-16.md, …pre-SIG790-close_2026-12-16.md, …pre-projection-tasks_2026-12-15T2355.md, …pre-SIG-786-close_2026-12-15T2300.md (plus _Working/dec…",
+      "description_chars": 983,
+      "status": "s-todo",
+      "priority": "p-p2",
+      "segment": "Ops",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase —",
+      "deadline_class": "d-future",
+      "effort_mc": "20m",
+      "effort_wolf": "2m",
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude",
+      "executor": "MC",
+      "executor_list": [
+        "MC"
+      ],
+      "autonomy": "Auto",
+      "autonomy_reason": "venture-declared",
+      "department": "Operations",
+      "kind": "tasks",
+      "first_seen": "2026-12-16"
     },
     {
       "id": "CF-CLOUD-PROBE-PARKED-2027-1",
@@ -31417,6 +31445,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 16, 2026 · 1:07 AM CET",
-  "published_at_iso": "2026-12-16T01:07:10+0100"
+  "published_at": "December 16, 2026 · 9:11 AM CET",
+  "published_at_iso": "2026-12-16T09:11:46+0100"
 }
