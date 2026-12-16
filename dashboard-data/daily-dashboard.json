@@ -533,34 +533,6 @@
       "first_seen": "2026-12-15"
     },
     {
-      "id": "SIG-791",
-      "title": "Investor View of the model tool…",
-      "description": "Created 15 Dec 2026 ~23:55 Zagreb, SIG-786 chat (attended; Wolf: \"i agree with your recommendations. But lets finish all tasks related to the projections and then we do the messaging chat after\"; Decision 323). Wolf: the tool is what investors should get, with a tour on top. Read-only copy (the live tool auto-saves to Wolf's settings — visitors must not change them), shared \"Anyone with the link\" like the deck. Tour of about 8–10 stops: headline, scenario switch, P&L, cash, profit pool, the raise and what investors get, hiring calendar. Long sections (P&L, profit pool, hiring calendar) shown…",
-      "description_chars": 1426,
-      "status": "s-todo",
-      "priority": "p-p0",
-      "segment": "Finance",
-      "venture": "v-signal",
-      "deadline": null,
-      "deadline_label": "Phase Pre-Launch",
-      "deadline_class": "d-future",
-      "effort_mc": "3h",
-      "effort_wolf": null,
-      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
-      "created": null,
-      "zone": "open",
-      "owner": "Claude+Wolf",
-      "executor": "PLUTUS",
-      "executor_list": [
-        "PLUTUS"
-      ],
-      "autonomy": "Batch",
-      "autonomy_reason": "venture-declared",
-      "department": "Finance",
-      "kind": "tasks",
-      "first_seen": "2026-12-16"
-    },
-    {
       "id": "CF-RELEVANCE-IS-CORRECTNESS-1",
       "title": "A finding that is true, well-sourced and well-researched but is not relevant to the question actually asked i…",
       "description": "A finding that is true, well-sourced and well-researched but is not relevant to the question actually asked is a *defect*, not a bonus — and that rule exists nowhere in the rulebook. Originated MC-ENTITY-SETUP-2026-09-04 (2026-09-04, attended, session VP7M4GYP0Y), filed there as decision candidate D-MC-2026-09-04-VP7M4GYP0Y-01, and never ratified, never routed and never written to any register — homeless for five days until this row. Wolf, attended, verbatim: *\"Please don't get us off the path with minutia details about affiliate commissions or commissions or blended rates. That has nothing t…",
@@ -22359,6 +22331,34 @@
       "first_seen": "2026-12-16"
     },
     {
+      "id": "SIG-791",
+      "title": "Investor View of the model tool…",
+      "description": "Created 15 Dec 2026 ~23:55 Zagreb, SIG-786 chat (attended; Wolf: \"i agree with your recommendations. But lets finish all tasks related to the projections and then we do the messaging chat after\"; Decision 323). Wolf: the tool is what investors should get, with a tour on top. Read-only copy (the live tool auto-saves to Wolf's settings — visitors must not change them), shared \"Anyone with the link\" like the deck. Tour of about 8–10 stops: headline, scenario switch, P&L, cash, profit pool, the raise and what investors get, hiring calendar. Long sections (P&L, profit pool, hiring calendar) shown…",
+      "description_chars": 2699,
+      "status": "s-done",
+      "priority": "p-p0",
+      "segment": "Finance",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": "3h",
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "done",
+      "owner": "Claude+Wolf",
+      "executor": "PLUTUS",
+      "executor_list": [
+        "PLUTUS"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Finance",
+      "kind": "tasks",
+      "first_seen": "2026-12-16"
+    },
+    {
       "id": "CF-SIGNAL-INC-FORMED-1",
       "title": "MAXX Signal Inc…",
       "description": "MAXX Signal Inc. is now officially formed as a Florida C Corporation, and the 15,000,000 authorised-share count was confirmed with the registered agent before the filing was submitted. Wolf confirmed both in the Mission Control stand-up of 2026-09-09. This closes the one item from MC-ENTITY-SETUP-2026-09-04 that carried a closing window — confirming the share count was free before submission and would have cost a fee plus delay afterwards. It had been recorded under 'what Wolf does next' and never reached a register, which is why it went five days without a status; that routing gap is the sam…",
@@ -31417,6 +31417,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 16, 2026 · 12:36 AM CET",
-  "published_at_iso": "2026-12-16T00:36:40+0100"
+  "published_at": "December 16, 2026 · 1:07 AM CET",
+  "published_at_iso": "2026-12-16T01:07:10+0100"
 }
