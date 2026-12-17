@@ -424,7 +424,7 @@
       "id": "SIG-773",
       "title": "Investor question-and-answer bank…",
       "description": "Created 17 Nov 2026 ~21:20 Zagreb, attended (fundraising-system review chat; Wolf: \"OK, you can add the tasks\"). From the Fundraising System Review v0.1 (https://claude.ai/artifact/UwB7E6x3g15ih3s31rxb28), which reviewed the third-party seed-skill pack (not installed; ideas borrowed). IDs taken from a gap at 770+ because the investor-deck chat is creating tasks in parallel and the number allocator (SIG-755) is not adopted yet. 25 to 30 questions friends-and-family investors ask (YouTube dependency, why people pay, when the 2x payback arrives, what if the round does not fill, can I sell, the d…",
-      "description_chars": 2340,
+      "description_chars": 2702,
       "status": "s-todo",
       "priority": "p-p0",
       "segment": "Finance",
@@ -508,7 +508,7 @@
       "id": "SIG-787",
       "title": "Kickstarter working prototype…",
       "description": "Created 15 Dec 2026, attended stand-up (Wolf: \"Lets do a Kickstarter prototype plan... make as much reusable as possible for full build... I can do the chat this week, maybe in parallel\"). Checked the board first: SIG-216 holds the campaign research and plan, SIG-636 the old pre-order and demo planning, SIG-050/053/054 the build; no task held the working-prototype plan itself. Plan, then build, the Kickstarter working prototype as the first slice of the real build: built onboarding -> real YouTube feed -> why-am-I-seeing-this -> play -> change a setting -> end of feed, on live data; everythin…",
-      "description_chars": 1101,
+      "description_chars": 1730,
       "status": "s-todo",
       "priority": "p-p0",
       "segment": "Build",
@@ -5154,7 +5154,7 @@
       "id": "SIG-776",
       "title": "Investor update template…",
       "description": "Created 17 Nov 2026 ~21:20 Zagreb, attended (fundraising-system review chat; Wolf: \"OK, you can add the tasks\"). From the Fundraising System Review v0.1 (https://claude.ai/artifact/UwB7E6x3g15ih3s31rxb28), which reviewed the third-party seed-skill pack (not installed; ideas borrowed). IDs taken from a gap at 770+ because the investor-deck chat is creating tasks in parallel and the number allocator (SIG-755) is not adopted yet. Progress, highlights, lowlights, asks, tranche status. The not-now version leaves out cash and runway. Wolf approves each send; nothing sends without his yes. The hones…",
-      "description_chars": 1343,
+      "description_chars": 1958,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Finance",
@@ -31445,6 +31445,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 16, 2026 · 2:45 PM CET",
-  "published_at_iso": "2026-12-16T14:45:01+0100"
+  "published_at": "December 17, 2026 · 9:25 AM CET",
+  "published_at_iso": "2026-12-17T09:25:43+0100"
 }
