@@ -57,34 +57,6 @@
       "first_seen": null
     },
     {
-      "id": "SIG-381",
-      "title": "Investor deck…",
-      "description": "15 Dec 2026 ~22:20 Zagreb (chat 29 close): Status Doing → Doing. Wolf's Present pass on v6: clean, no fixes. Send version built as its own deck, \"MAXX Signal — Investor Deck (send)\": https://claude.ai/artifact/MtUc4Rq83Zp7fTM62NGXum (slug a926b7a2-c189-46ee-a34e-3b3cc3635db4, version 1797366723-65a2) — v6 slides 1–36 only, no divider, appendix, reference slides or speaker notes; all 82 pictures and videos copied in and confirmed on the server; every slide checked in the deck viewer. Wolf presented the send deck himself: no issues. Ruled (Decision 322): send the live deck link, shared \"Anyone…",
-      "description_chars": 22594,
-      "status": "s-doing",
-      "priority": "p-p0",
-      "segment": "Marketing",
-      "venture": "v-signal",
-      "deadline": null,
-      "deadline_label": "Phase Pre-Launch",
-      "deadline_class": "d-future",
-      "effort_mc": "0.5h",
-      "effort_wolf": "2h",
-      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
-      "created": null,
-      "zone": "open",
-      "owner": "Claude+Wolf",
-      "executor": "Wolf",
-      "executor_list": [
-        "Wolf"
-      ],
-      "autonomy": "Wolf",
-      "autonomy_reason": "venture-declared",
-      "department": "Marketing",
-      "kind": "tasks",
-      "first_seen": "2026-08-13"
-    },
-    {
       "id": "SIG-633",
       "title": "Go-to-market strategy chat…",
       "description": "Created 22 Oct 2026 21:52, attended — Wolf's request in the preview-review chat. First of the go-to-market chats, Fri 23 Oct. Reviews the research pack in 05_Marketing/Working/gtm/research_2026-10-23/ (positioning options, avatars ranked by opportunity, ranked ways to go viral with case studies, a master list of where to post, cadence per platform, scheduler re-check). Rulings land in the Launch Plan doc and feed SIG-626 (day-one profiles and first posts), SIG-442 (waitlist campaign), SIG-429 (content engine) and SIG-428 (acquisition model). ▶ 28 Oct 2026, SIG-644 (Wolf approved): Workstream…",
@@ -144,7 +116,7 @@
       "id": "SIG-640",
       "title": "Investor list + investor messaging…",
       "description": "Created 28 Oct 2026, attended stand-up (Wolf's organising message). Checked before creating: no task held an investor list or investor messages (the deck is SIG-381; outreach tooling is SIG-635). Wolf: an investor list, investor emails, and messages he can send individually and in the groups he belongs to — framed as asking for help with a big problem, built on the mission (people nourishing their minds, not letting algorithms control how they think, believe and feel). Wolf, 28 Oct (correcting Claude): the group and friends messages offer nothing for sale. They announce that he is launching M…",
-      "description_chars": 4454,
+      "description_chars": 4607,
       "status": "s-todo",
       "priority": "p-p0",
       "segment": "GTM",
@@ -508,7 +480,7 @@
       "id": "SIG-787",
       "title": "Kickstarter working prototype…",
       "description": "Created 15 Dec 2026, attended stand-up (Wolf: \"Lets do a Kickstarter prototype plan... make as much reusable as possible for full build... I can do the chat this week, maybe in parallel\"). Checked the board first: SIG-216 holds the campaign research and plan, SIG-636 the old pre-order and demo planning, SIG-050/053/054 the build; no task held the working-prototype plan itself. Plan, then build, the Kickstarter working prototype as the first slice of the real build: built onboarding -> real YouTube feed -> why-am-I-seeing-this -> play -> change a setting -> end of feed, on live data; everythin…",
-      "description_chars": 1982,
+      "description_chars": 2204,
       "status": "s-todo",
       "priority": "p-p0",
       "segment": "Build",
@@ -21323,6 +21295,34 @@
       "first_seen": "2026-08-12"
     },
     {
+      "id": "SIG-381",
+      "title": "Investor deck…",
+      "description": "15 Dec 2026 ~22:20 Zagreb (chat 29 close): Status Doing → Doing. Wolf's Present pass on v6: clean, no fixes. Send version built as its own deck, \"MAXX Signal — Investor Deck (send)\": https://claude.ai/artifact/MtUc4Rq83Zp7fTM62NGXum (slug a926b7a2-c189-46ee-a34e-3b3cc3635db4, version 1797366723-65a2) — v6 slides 1–36 only, no divider, appendix, reference slides or speaker notes; all 82 pictures and videos copied in and confirmed on the server; every slide checked in the deck viewer. Wolf presented the send deck himself: no issues. Ruled (Decision 322): send the live deck link, shared \"Anyone…",
+      "description_chars": 22955,
+      "status": "s-done",
+      "priority": "p-p0",
+      "segment": "Marketing",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": "0.5h",
+      "effort_wolf": "2h",
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "done",
+      "owner": "Claude+Wolf",
+      "executor": "Wolf",
+      "executor_list": [
+        "Wolf"
+      ],
+      "autonomy": "Wolf",
+      "autonomy_reason": "venture-declared",
+      "department": "Marketing",
+      "kind": "tasks",
+      "first_seen": "2026-08-13"
+    },
+    {
       "id": "SIG-382",
       "title": "Legal review gate…",
       "description": "Added 2026-08-13 in SIG-380 (anti-slip rule). The keynote's Movement 1 deploys 10 receipt beats carrying verdicts, amounts, named parties and sealed-document claims — A.1.2 A.1.3 A.1.4 A.1.5 A.2.2 A.2.5 A.2.6 A.2.7 A.6.1-3 and, highest priority, beat 27's five-item court wall (A.5.1 A.5.2 A.5.4 A.5.5 A.5.6). None has cleared the 08_Legal pass that CF-SIG15-2 opened at SIG15 and that has never run. Receipts-set §E.4.1 requires attorney verification before public use. Also in scope: (a) the SIG287B_03c_same-pathways asset carries a baked caption — *\"Stanford researchers found social media activ…",
@@ -31445,6 +31445,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 18, 2026 · 9:24 AM CET",
-  "published_at_iso": "2026-12-18T09:24:23+0100"
+  "published_at": "December 18, 2026 · 3:07 PM CET",
+  "published_at_iso": "2026-12-18T15:07:45+0100"
 }
