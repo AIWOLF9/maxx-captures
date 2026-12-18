@@ -481,7 +481,7 @@
       "title": "Kickstarter deep dive…",
       "description": "Created 18 Dec 2026, attended Kickstarter planning chat (Wolf: \"maybe a separate chat- doing the deep dive- with a full review and report of all its findings\"). Checked the board first: SIG-216 holds the earlier research; none reviewed the campaign videos or full pages. Priority is Claude's pick because the page, video and rewards wait on it. Needed by 23 Dec for a 1 Feb campaign. Opener: _Working/OPENER_KICKSTARTER-DEEP-DIVE_SIG-795_2026-12-18.md.",
       "description_chars": 452,
-      "status": "s-todo",
+      "status": "s-doing",
       "priority": "p-p0",
       "segment": "Research",
       "venture": "v-signal",
@@ -31529,6 +31529,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 18, 2026 · 5:54 PM CET",
-  "published_at_iso": "2026-12-18T17:54:46+0100"
+  "published_at": "December 18, 2026 · 6:25 PM CET",
+  "published_at_iso": "2026-12-18T18:25:14+0100"
 }
