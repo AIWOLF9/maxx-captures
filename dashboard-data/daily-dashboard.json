@@ -452,7 +452,7 @@
       "id": "SIG-787",
       "title": "Kickstarter working prototype…",
       "description": "Created 15 Dec 2026, attended stand-up (Wolf: \"Lets do a Kickstarter prototype plan... make as much reusable as possible for full build... I can do the chat this week, maybe in parallel\"). Checked the board first: SIG-216 holds the campaign research and plan, SIG-636 the old pre-order and demo planning, SIG-050/053/054 the build; no task held the working-prototype plan itself. Plan, then build, the Kickstarter working prototype as the first slice of the real build: built onboarding -> real YouTube feed -> why-am-I-seeing-this -> play -> change a setting -> end of feed, on live data; everythin…",
-      "description_chars": 2837,
+      "description_chars": 3031,
       "status": "s-todo",
       "priority": "p-p0",
       "segment": "Build",
@@ -1697,8 +1697,8 @@
     {
       "id": "SIG-205",
       "title": "Storyboard…",
-      "description": "Added 2026-06-26 (anti-slip capture). Storyboard for the Kickstarter campaign page (hero, story, reward tiers, FAQ, social proof). Runs the reusable storyboard process; honors the E10 real-deadline exception (the one honest time-scarcity surface) + anti-copycat guardrail CF-SIG35-4. Reuses HERMES KS email set (E7–E11), Receipts Set, Hormozi/Cialdini offer structure. Chat 3 of the storyboard program. ▶ 28 Oct 2026, SIG-644 (Wolf approved): Workstream set to Kickstarter.",
-      "description_chars": 473,
+      "description": "Added 2026-06-26 (anti-slip capture). Storyboard for the Kickstarter campaign page (hero, story, reward tiers, FAQ, social proof). Runs the reusable storyboard process; honors the E10 real-deadline exception (the one honest time-scarcity surface) + anti-copycat guardrail CF-SIG35-4. Reuses HERMES KS email set (E7–E11), Receipts Set, Hormozi/Cialdini offer structure. Chat 3 of the storyboard program. ▶ 28 Oct 2026, SIG-644 (Wolf approved): Workstream set to Kickstarter. ▶ 18 Dec 2026, close of the Kickstarter planning chat: Working Kickstarter title and subtitle chosen by Wolf (\"fine for now\",…",
+      "description_chars": 616,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Design",
@@ -5086,7 +5086,7 @@
       "id": "SIG-793",
       "title": "Apply to Kickstarter…",
       "description": "Created 18 Dec 2026, attended stand-up (Wolf: \"we need to get everything organized for applying to kickstarter- so please include that as part of the kisckstarter campaign\"). Checked the board first: SIG-216 is the research and campaign plan, SIG-787 the prototype, SIG-205 the page storyboard, SIG-170 the campaign itself; none held the application. Claude prepares one checklist (item, who, ready or missing, by when) and the project draft; Wolf creates the account and enters ID, bank and tax details himself. The account, the entity choice (likely Wolf Ventures LLC, under the SIG-504 management…",
-      "description_chars": 1057,
+      "description_chars": 1380,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Launch",
@@ -31529,6 +31529,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 18, 2026 · 5:39 PM CET",
-  "published_at_iso": "2026-12-18T17:39:31+0100"
+  "published_at": "December 18, 2026 · 5:54 PM CET",
+  "published_at_iso": "2026-12-18T17:54:46+0100"
 }
