@@ -477,34 +477,6 @@
       "first_seen": "2026-12-15"
     },
     {
-      "id": "SIG-795",
-      "title": "Kickstarter deep dive…",
-      "description": "Created 18 Dec 2026, attended Kickstarter planning chat (Wolf: \"maybe a separate chat- doing the deep dive- with a full review and report of all its findings\"). Checked the board first: SIG-216 holds the earlier research; none reviewed the campaign videos or full pages. Priority is Claude's pick because the page, video and rewards wait on it. Needed by 23 Dec for a 1 Feb campaign. Opener: _Working/OPENER_KICKSTARTER-DEEP-DIVE_SIG-795_2026-12-18.md.",
-      "description_chars": 452,
-      "status": "s-doing",
-      "priority": "p-p0",
-      "segment": "Research",
-      "venture": "v-signal",
-      "deadline": null,
-      "deadline_label": "Phase Pre-Launch",
-      "deadline_class": "d-future",
-      "effort_mc": null,
-      "effort_wolf": null,
-      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
-      "created": null,
-      "zone": "open",
-      "owner": "Claude+Wolf",
-      "executor": "APOLLO",
-      "executor_list": [
-        "APOLLO"
-      ],
-      "autonomy": "Batch",
-      "autonomy_reason": "venture-declared",
-      "department": "Research",
-      "kind": "tasks",
-      "first_seen": "2026-12-18"
-    },
-    {
       "id": "CF-RELEVANCE-IS-CORRECTNESS-1",
       "title": "A finding that is true, well-sourced and well-researched but is not relevant to the question actually asked i…",
       "description": "A finding that is true, well-sourced and well-researched but is not relevant to the question actually asked is a *defect*, not a bonus — and that rule exists nowhere in the rulebook. Originated MC-ENTITY-SETUP-2026-09-04 (2026-09-04, attended, session VP7M4GYP0Y), filed there as decision candidate D-MC-2026-09-04-VP7M4GYP0Y-01, and never ratified, never routed and never written to any register — homeless for five days until this row. Wolf, attended, verbatim: *\"Please don't get us off the path with minutia details about affiliate commissions or commissions or blended rates. That has nothing t…",
@@ -5114,7 +5086,7 @@
       "id": "SIG-794",
       "title": "Kickstarter marketing…",
       "description": "Created 18 Dec 2026, attended Kickstarter planning chat (Wolf: \"we have to have a chat to get the marketing ready as well- no? Research, planing, execution for marketing the kickstarter campaign- so it can be as successful as possible\"). Checked the board first (every task naming Kickstarter): SIG-216 is the campaign research and plan, SIG-205 the page storyboard, SIG-201 the June email set (done), SIG-633 the general go-to-market chat; none holds the marketing that drives people to the campaign. Own chat, three parts: ① research what drove traffic and pledges for comparable campaigns; ② plan…",
-      "description_chars": 1232,
+      "description_chars": 1664,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Marketing",
@@ -22403,6 +22375,34 @@
       "first_seen": "2026-12-16"
     },
     {
+      "id": "SIG-795",
+      "title": "Kickstarter deep dive…",
+      "description": "Created 18 Dec 2026, attended Kickstarter planning chat (Wolf: \"maybe a separate chat- doing the deep dive- with a full review and report of all its findings\"). Checked the board first: SIG-216 holds the earlier research; none reviewed the campaign videos or full pages. Priority is Claude's pick because the page, video and rewards wait on it. Needed by 23 Dec for a 1 Feb campaign. Opener: _Working/OPENER_KICKSTARTER-DEEP-DIVE_SIG-795_2026-12-18.md. ▶ 18 Dec 2026, DONE (attended): 18 funded campaigns and 4 failed ones reviewed in full, 16 videos reviewed from frames plus transcripts or caption…",
+      "description_chars": 901,
+      "status": "s-done",
+      "priority": "p-p0",
+      "segment": "Research",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "done",
+      "owner": "Claude+Wolf",
+      "executor": "APOLLO",
+      "executor_list": [
+        "APOLLO"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Research",
+      "kind": "tasks",
+      "first_seen": "2026-12-18"
+    },
+    {
       "id": "CF-SIGNAL-INC-FORMED-1",
       "title": "MAXX Signal Inc…",
       "description": "MAXX Signal Inc. is now officially formed as a Florida C Corporation, and the 15,000,000 authorised-share count was confirmed with the registered agent before the filing was submitted. Wolf confirmed both in the Mission Control stand-up of 2026-09-09. This closes the one item from MC-ENTITY-SETUP-2026-09-04 that carried a closing window — confirming the share count was free before submission and would have cost a fee plus delay afterwards. It had been recorded under 'what Wolf does next' and never reached a register, which is why it went five days without a status; that routing gap is the sam…",
@@ -31529,6 +31529,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 18, 2026 · 6:25 PM CET",
-  "published_at_iso": "2026-12-18T18:25:14+0100"
+  "published_at": "December 18, 2026 · 7:10 PM CET",
+  "published_at_iso": "2026-12-18T19:10:53+0100"
 }
