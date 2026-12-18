@@ -32,7 +32,7 @@
       "id": "SIG-050",
       "title": "Stand up Claude Code build harness (repo, env, workflow, guardrails)",
       "description": "Set up the engineering execution environment for Claude Code: repo, branch/PR workflow, environments, secrets, test/CI guardrails. (Reframed: build is Claude Code, not a human hire.) ▶ 28 Oct 2026, board clean-up (SIG-644, Wolf approved): Depends on: no longer waits on design hand-off specs (SIG-040); repo set-up does not need finished designs. ▶ 28 Oct 2026, SIG-644 (Wolf approved): Workstream set to Build. ▶ 1 Nov 2026, attended — explained to Wolf in plain words; he asked whether it is later. It is the set-up of the place the app's code lives and is built and tested (code repository, test…",
-      "description_chars": 1484,
+      "description_chars": 1703,
       "status": "s-todo",
       "priority": "p-p0",
       "segment": "Build",
@@ -88,7 +88,7 @@
       "id": "SIG-636",
       "title": "Pre-order, Kickstarter, a working demo, Lemon Squeezy payments and starting the build…",
       "description": "Created 22 Oct 2026 21:52, attended — Wolf's request in the preview-review chat. What has to be finished for pre-order on ~1 Dec and for a Kickstarter later: the demo Kickstarter's rules require, hooking up Lemon Squeezy payments (SIG-049, SIG-056), the service-screens overview, and starting the build by ~9 Nov (SIG-050). ▶ 28 Oct 2026, SIG-644 (Wolf approved): Workstream set to Pre-Order. ▶ 29 Oct 2026 — Decision 262: Wolf told Lemon Squeezy that pre-orders open before the end of 2026 and launch is planned for early Q1 2027. Settle here which date pre-order customers are shown: Terms §9.2 le…",
-      "description_chars": 955,
+      "description_chars": 1108,
       "status": "s-todo",
       "priority": "p-p0",
       "segment": "Product",
@@ -452,7 +452,7 @@
       "id": "SIG-787",
       "title": "Kickstarter working prototype…",
       "description": "Created 15 Dec 2026, attended stand-up (Wolf: \"Lets do a Kickstarter prototype plan... make as much reusable as possible for full build... I can do the chat this week, maybe in parallel\"). Checked the board first: SIG-216 holds the campaign research and plan, SIG-636 the old pre-order and demo planning, SIG-050/053/054 the build; no task held the working-prototype plan itself. Plan, then build, the Kickstarter working prototype as the first slice of the real build: built onboarding -> real YouTube feed -> why-am-I-seeing-this -> play -> change a setting -> end of feed, on live data; everythin…",
-      "description_chars": 2609,
+      "description_chars": 2837,
       "status": "s-todo",
       "priority": "p-p0",
       "segment": "Build",
@@ -31529,6 +31529,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 18, 2026 · 5:24 PM CET",
-  "published_at_iso": "2026-12-18T17:24:17+0100"
+  "published_at": "December 18, 2026 · 5:39 PM CET",
+  "published_at_iso": "2026-12-18T17:39:31+0100"
 }
