@@ -281,34 +281,6 @@
       "first_seen": "2026-10-29"
     },
     {
-      "id": "SIG-749",
-      "title": "Financial model guide…",
-      "description": "Created 12 Nov 2026 03:51, attended (finance chat 6). Wolf: once the stress test is finished, discuss and create a manual overview — TL;DR, easy to understand, with an index of all the moving parts — so an investor reviewing the deck and the Excel does not have to decipher it; it summarises the main controls and assumptions and which levers move revenue, costs and conversion most, and documents the decisions made. Inputs: Decision 297 ①–⑩, the stress-test doc (claude.ai/artifact/4rt8ugg787LD3hVcHRiQe6, updated 12 Nov with the rulings table and current numbers), tool v0.23+. Checked before cre…",
-      "description_chars": 4560,
-      "status": "s-todo",
-      "priority": "p-p0",
-      "segment": "Finance",
-      "venture": "v-signal",
-      "deadline": null,
-      "deadline_label": "Phase Pre-Launch",
-      "deadline_class": "d-future",
-      "effort_mc": "4h",
-      "effort_wolf": null,
-      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
-      "created": null,
-      "zone": "open",
-      "owner": "Claude+Wolf",
-      "executor": "PLUTUS",
-      "executor_list": [
-        "PLUTUS"
-      ],
-      "autonomy": "Auto",
-      "autonomy_reason": "venture-declared",
-      "department": "Finance",
-      "kind": "tasks",
-      "first_seen": "2026-11-12"
-    },
-    {
       "id": "SIG-770",
       "title": "Private-raise compliance…",
       "description": "Created 17 Nov 2026 ~21:20 Zagreb, attended (fundraising-system review chat; Wolf: \"OK, you can add the tasks\"). From the Fundraising System Review v0.1 (https://claude.ai/artifact/UwB7E6x3g15ih3s31rxb28), which reviewed the third-party seed-skill pack (not installed; ideas borrowed). IDs taken from a gap at 770+ because the investor-deck chat is creating tasks in parallel and the number allocator (SIG-755) is not adopted yet. Wolf ruled 17 Nov 2026: the round is open to accredited AND non-accredited investors; if non-accredited investors need additional documents, we send them. What this nee…",
@@ -368,7 +340,7 @@
       "id": "SIG-772",
       "title": "Investor list v1 and scoring…",
       "description": "Created 17 Nov 2026 ~21:20 Zagreb, attended (fundraising-system review chat; Wolf: \"OK, you can add the tasks\"). From the Fundraising System Review v0.1 (https://claude.ai/artifact/UwB7E6x3g15ih3s31rxb28), which reviewed the third-party seed-skill pack (not installed; ideas borrowed). IDs taken from a gap at 770+ because the investor-deck chat is creating tasks in parallel and the number allocator (SIG-755) is not adopted yet. Absorbs the list half of SIG-640 (its messages are drafted). Sources: Wolf's network, past backers from the Care Angel cap tables in _Inbox/corp documents/, LinkedIn co…",
-      "description_chars": 1854,
+      "description_chars": 2066,
       "status": "s-todo",
       "priority": "p-p0",
       "segment": "Finance",
@@ -480,7 +452,7 @@
       "id": "SIG-787",
       "title": "Kickstarter working prototype…",
       "description": "Created 15 Dec 2026, attended stand-up (Wolf: \"Lets do a Kickstarter prototype plan... make as much reusable as possible for full build... I can do the chat this week, maybe in parallel\"). Checked the board first: SIG-216 holds the campaign research and plan, SIG-636 the old pre-order and demo planning, SIG-050/053/054 the build; no task held the working-prototype plan itself. Plan, then build, the Kickstarter working prototype as the first slice of the real build: built onboarding -> real YouTube feed -> why-am-I-seeing-this -> play -> change a setting -> end of feed, on live data; everythin…",
-      "description_chars": 2204,
+      "description_chars": 2331,
       "status": "s-todo",
       "priority": "p-p0",
       "segment": "Build",
@@ -1185,40 +1157,6 @@
       "first_seen": "2026-08-04"
     },
     {
-      "id": "MOS-T-077",
-      "title": "MC handed Signal a two-cell correction on SIG-454 and a hand-off file is not tracking…",
-      "description": "Hand-off written 2026-09-15 to SIGNAL/_Inbox/MC-TO-SIGNAL_HANDOFF_2026-09-15_sig454-column-transposition.md, derived from SIGNAL/_index/SIGNAL_TASKS.md@fc6e89a (930,263 B, mtime 2026-09-15T11:40:32Z). Closeout-protocol §5.4.1 item 6: an MC→venture inbox hand-off is authoritative in tone and tracked by nothing — the maxxsignal.com deployment ruling was re-opened four times for exactly this reason. This row is MC's side; Signal owns the edit. Measured, and it corrects the 2026-09-15 overnight board: Phase alone drives the board's track field (Pre-Launch→launch on 53/53 rows, B*→post on 86/86),…",
-      "description_chars": 815,
-      "status": "s-todo",
-      "priority": "p-p1",
-      "segment": "Governance",
-      "venture": "v-mos",
-      "ventures": [
-        "v-mos",
-        "v-signal"
-      ],
-      "deadline": null,
-      "deadline_label": null,
-      "deadline_class": "d-future",
-      "effort_mc": "XS",
-      "effort_wolf": null,
-      "source": "~/MAXX/_index/MOS_TASKS.md",
-      "created": null,
-      "zone": "open",
-      "owner": "Claude",
-      "executor": "MC",
-      "executor_list": [
-        "MC"
-      ],
-      "autonomy": "Auto",
-      "department": "Operations",
-      "prov": null,
-      "review": "r-none",
-      "review_label": null,
-      "kind": "tasks",
-      "first_seen": "2026-09-15"
-    },
-    {
       "id": "MOS-T-080",
       "title": "Finish the Zernio go-live after Signal's profiles chat…",
       "description": "Session QRM02E7VMW ran the Zernio security check: passed with conditions (_MAXX_OS/Capabilities/third-party-security-audit/AUDIT_ZERNIO-MCP_2026-10-29.md). Wolf ruled 2026-10-29 20:36 that Zernio connects inside Signal's day-one profiles chat (SIG-626), not in Mission Control; the click path and conditions went to SIGNAL/_Inbox/FROM-MC_zernio-security-check_2026-10-29.md. Trigger: Signal's closeout for the profiles chat exists and reports the permission screen, the tool list and the per-post fields. Done means: audit file updated to GREEN (or REJECT), the fields written into MOS-CONTENT-ENGIN…",
@@ -1251,40 +1189,6 @@
       "review_label": null,
       "kind": "tasks",
       "first_seen": "2026-10-29"
-    },
-    {
-      "id": "MOS-T-083",
-      "title": "Relay each night's Signal research into Signal's own folder automatically, and count what Signal never cited",
-      "description": "Approved by Wolf 2026-11-10 attended (D-MC-2026-11-10-YF36BBKQYG-03; synthesis 2026-11-08 N5 option A). Why: the overnight job files Signal findings (TIER2-FINDING_*SIG-*) only under _MAXX_OS/Research/nightly-batch/, outside Signal's reach; 24 since 19 Oct, none cited on Signal's board, and Signal redid the SIG-657 sizing without the overnight correction. Done by hand today: all 25 copied to SIGNAL/_Inbox/overnight-findings_2026-10-19_to_2026-11-10/ with an index README. Build: extend the Mac-side pull (github-mirror/maxx-mirror-pull-findings.sh, additive-only) or the manifest mirror so each…",
-      "description_chars": 2290,
-      "status": "s-doing",
-      "priority": "p-p1",
-      "segment": "Substrate",
-      "venture": "v-mos",
-      "ventures": [
-        "v-mos",
-        "v-signal"
-      ],
-      "deadline": null,
-      "deadline_label": null,
-      "deadline_class": "d-future",
-      "effort_mc": "S",
-      "effort_wolf": null,
-      "source": "~/MAXX/_index/MOS_TASKS.md",
-      "created": null,
-      "zone": "open",
-      "owner": "Claude",
-      "executor": "MC",
-      "executor_list": [
-        "MC"
-      ],
-      "autonomy": "Wolf",
-      "department": "Operations",
-      "prov": null,
-      "review": "r-none",
-      "review_label": null,
-      "kind": "tasks",
-      "first_seen": "2026-11-10"
     },
     {
       "id": "SIG-040",
@@ -1850,7 +1754,7 @@
       "id": "SIG-216",
       "title": "Kickstarter A-Z research + campaign plan",
       "description": "Added 2026-07-08 (anti-slip capture — Wolf). Proper KS research + plan. v0.1 DONE 2026-07-08 → Research/kickstarter/Working/MSIG-KICKSTARTER-A-Z-RESEARCH_v0_1_2026-07-08.md: mechanics/registration/fees/tax, page anatomy, teardowns (memoryOS = subscription-app template; FinalStraw $12.5k→$1.9M; Fidget/Exploding Kittens/Pebble), pre-launch VIP-deposit playbook, tiered no-counter pricing ladder, A-Z action plan. Two decision surfaces: (1) ⚠ prototype-demonstration rule = KS requires a working curation-engine demo in the video (can't fake) → engine build on KS critical path; (2) strategic fork =…",
-      "description_chars": 4285,
+      "description_chars": 4467,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Research",
@@ -5149,6 +5053,34 @@
       "department": "Finance",
       "kind": "tasks",
       "first_seen": "2026-11-17"
+    },
+    {
+      "id": "SIG-793",
+      "title": "Apply to Kickstarter…",
+      "description": "Created 18 Dec 2026, attended stand-up (Wolf: \"we need to get everything organized for applying to kickstarter- so please include that as part of the kisckstarter campaign\"). Checked the board first: SIG-216 is the research and campaign plan, SIG-787 the prototype, SIG-205 the page storyboard, SIG-170 the campaign itself; none held the application. Claude prepares one checklist (item, who, ready or missing, by when) and the project draft; Wolf creates the account and enters ID, bank and tax details himself. The account, the entity choice (likely Wolf Ventures LLC, under the SIG-504 management…",
+      "description_chars": 814,
+      "status": "s-todo",
+      "priority": "p-p1",
+      "segment": "Launch",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude+Wolf",
+      "executor": "HERMES",
+      "executor_list": [
+        "HERMES"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Marketing",
+      "kind": "tasks",
+      "first_seen": "2026-12-18"
     },
     {
       "id": "CAP-0029",
@@ -16867,6 +16799,34 @@
       "first_seen": "2026-11-11"
     },
     {
+      "id": "SIG-749",
+      "title": "Financial model guide…",
+      "description": "Created 12 Nov 2026 03:51, attended (finance chat 6). Wolf: once the stress test is finished, discuss and create a manual overview — TL;DR, easy to understand, with an index of all the moving parts — so an investor reviewing the deck and the Excel does not have to decipher it; it summarises the main controls and assumptions and which levers move revenue, costs and conversion most, and documents the decisions made. Inputs: Decision 297 ①–⑩, the stress-test doc (claude.ai/artifact/4rt8ugg787LD3hVcHRiQe6, updated 12 Nov with the rulings table and current numbers), tool v0.23+. Checked before cre…",
+      "description_chars": 4761,
+      "status": "s-blocked",
+      "priority": "p-p0",
+      "segment": "Finance",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": "4h",
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "info",
+      "owner": "Claude+Wolf",
+      "executor": "PLUTUS",
+      "executor_list": [
+        "PLUTUS"
+      ],
+      "autonomy": "Auto",
+      "autonomy_reason": "venture-declared",
+      "department": "Finance",
+      "kind": "tasks",
+      "first_seen": "2026-11-12"
+    },
+    {
       "id": "CF-ALERT-TWICE-NO-OWNER-1",
       "title": "An alert that fires twice acquires no owner, so a correct detector produces zero response indefinitely…",
       "description": "An alert that fires twice acquires no owner, so a correct detector produces zero response indefinitely. Measured 2026-08-30: maxx-canonical-views-render wrote a canonical-views-drift alert on 2026-08-28, 08-29 and 08-30 — all three correct, all three drained by the launchd job exactly as designed, all three unanswered, because detection has an owner and response does not. This substrate now has more detectors than responders (five synthesis claims retracted, one headline retracted 08-30b, three items corrected 08-30c) and adding another detector is the lower-value move. Proposed rule, NOT rul…",
@@ -24311,6 +24271,40 @@
       "first_seen": "2026-07-11"
     },
     {
+      "id": "MOS-T-077",
+      "title": "MC handed Signal a two-cell correction on SIG-454 and a hand-off file is not tracking…",
+      "description": "Hand-off written 2026-09-15 to SIGNAL/_Inbox/MC-TO-SIGNAL_HANDOFF_2026-09-15_sig454-column-transposition.md, derived from SIGNAL/_index/SIGNAL_TASKS.md@fc6e89a (930,263 B, mtime 2026-09-15T11:40:32Z). Closeout-protocol §5.4.1 item 6: an MC→venture inbox hand-off is authoritative in tone and tracked by nothing — the maxxsignal.com deployment ruling was re-opened four times for exactly this reason. This row is MC's side; Signal owns the edit. Measured, and it corrects the 2026-09-15 overnight board: Phase alone drives the board's track field (Pre-Launch→launch on 53/53 rows, B*→post on 86/86),…",
+      "description_chars": 1051,
+      "status": "s-done",
+      "priority": "p-p1",
+      "segment": "Governance",
+      "venture": "v-mos",
+      "ventures": [
+        "v-mos",
+        "v-signal"
+      ],
+      "deadline": null,
+      "deadline_label": null,
+      "deadline_class": "d-future",
+      "effort_mc": "XS",
+      "effort_wolf": null,
+      "source": "~/MAXX/_index/MOS_TASKS.md",
+      "created": null,
+      "zone": "done",
+      "owner": "Claude",
+      "executor": "MC",
+      "executor_list": [
+        "MC"
+      ],
+      "autonomy": "Wolf",
+      "department": "Operations",
+      "prov": null,
+      "review": "r-none",
+      "review_label": null,
+      "kind": "tasks",
+      "first_seen": "2026-09-15"
+    },
+    {
       "id": "MOS-T-078",
       "title": "Missed-slot check for Cowork scheduled lanes…",
       "description": "DONE 2026-11-16 (D-MC-2026-11-16-PCS6V7H5H2-05/-08, attended): installed substrate-hygiene/scripts/check_missed_slots.py (from reviewed draft v0.3, unchanged) and wired into agent-inbox/lane_health_alert.py v1.1 (hourly) — one page per MISSED/RESCUED lane per day, key missed-slot-<lane>. Also covers synthesis 2026-11-15 N5(1), a weekly job left switched off. Red test: graded as of 2026-11-23T02:00Z → MISSED 11, exit 1; live: CLEAR. Backup lane_health_alert.py.bak-pre-missed-slots-2026-11-16. Approved for the board by Wolf 2026-10-27 attended (D-MC-2026-10-27-GZ8EE457TC-02). Why: from 2026-10-…",
@@ -24409,6 +24403,40 @@
       "review_label": null,
       "kind": "tasks",
       "first_seen": "2026-10-30"
+    },
+    {
+      "id": "MOS-T-083",
+      "title": "Relay each night's Signal research into Signal's own folder automatically, and count what Signal never cited",
+      "description": "Approved by Wolf 2026-11-10 attended (D-MC-2026-11-10-YF36BBKQYG-03; synthesis 2026-11-08 N5 option A). Why: the overnight job files Signal findings (TIER2-FINDING_*SIG-*) only under _MAXX_OS/Research/nightly-batch/, outside Signal's reach; 24 since 19 Oct, none cited on Signal's board, and Signal redid the SIG-657 sizing without the overnight correction. Done by hand today: all 25 copied to SIGNAL/_Inbox/overnight-findings_2026-10-19_to_2026-11-10/ with an index README. Build: extend the Mac-side pull (github-mirror/maxx-mirror-pull-findings.sh, additive-only) or the manifest mirror so each…",
+      "description_chars": 2557,
+      "status": "s-done",
+      "priority": "p-p1",
+      "segment": "Substrate",
+      "venture": "v-mos",
+      "ventures": [
+        "v-mos",
+        "v-signal"
+      ],
+      "deadline": null,
+      "deadline_label": null,
+      "deadline_class": "d-future",
+      "effort_mc": "S",
+      "effort_wolf": null,
+      "source": "~/MAXX/_index/MOS_TASKS.md",
+      "created": null,
+      "zone": "done",
+      "owner": "Claude",
+      "executor": "MC",
+      "executor_list": [
+        "MC"
+      ],
+      "autonomy": "Wolf",
+      "department": "Operations",
+      "prov": null,
+      "review": "r-none",
+      "review_label": null,
+      "kind": "tasks",
+      "first_seen": "2026-11-10"
     },
     {
       "id": "SIG-010",
@@ -31445,6 +31473,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 18, 2026 · 3:07 PM CET",
-  "published_at_iso": "2026-12-18T15:07:45+0100"
+  "published_at": "December 18, 2026 · 3:22 PM CET",
+  "published_at_iso": "2026-12-18T15:22:58+0100"
 }
