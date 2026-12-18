@@ -5083,6 +5083,34 @@
       "first_seen": "2026-12-18"
     },
     {
+      "id": "SIG-794",
+      "title": "Kickstarter marketing…",
+      "description": "Created 18 Dec 2026, attended Kickstarter planning chat (Wolf: \"we have to have a chat to get the marketing ready as well- no? Research, planing, execution for marketing the kickstarter campaign- so it can be as successful as possible\"). Checked the board first (every task naming Kickstarter): SIG-216 is the campaign research and plan, SIG-205 the page storyboard, SIG-201 the June email set (done), SIG-633 the general go-to-market chat; none holds the marketing that drives people to the campaign. Own chat, three parts: ① research what drove traffic and pledges for comparable campaigns; ② plan…",
+      "description_chars": 1232,
+      "status": "s-todo",
+      "priority": "p-p1",
+      "segment": "Marketing",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude+Wolf",
+      "executor": "HERMES",
+      "executor_list": [
+        "HERMES"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Marketing",
+      "kind": "tasks",
+      "first_seen": "2026-12-18"
+    },
+    {
       "id": "CAP-0029",
       "title": "ATLAS…",
       "description": "ATLAS — Operations / Chief of Staff (Wave 3, v0.1 spec authored 2026-06-19 — NOT Built/Live). Daily ops coordination, status hygiene, work routing between agents. Full spec: §2.1. Phase 3 · MC L (7-9h) · Wolf ~45m · depends on CAP-0014 v0.2 + 4+ agents live. See §3.",
@@ -31473,6 +31501,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 18, 2026 · 3:22 PM CET",
-  "published_at_iso": "2026-12-18T15:22:58+0100"
+  "published_at": "December 18, 2026 · 3:38 PM CET",
+  "published_at_iso": "2026-12-18T15:38:10+0100"
 }
