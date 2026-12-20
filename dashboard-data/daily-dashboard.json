@@ -2902,7 +2902,7 @@
       "id": "SIG-362",
       "title": "Claim-link system…",
       "description": "Added 2026-08-11 (attended, SIG-316 session). This replaced the email-binding design mid-session when Wolf pointed out the flaw: *\"we don't know people's email addresses.\"* Binding a reserved username to an email cannot work for creator outreach conducted by Instagram/LinkedIn DM, and breaks whenever someone signs up with a different address than the one we contacted. The fix is a secret token in a link — maxxsignal.com/claim/{token} — which works over any channel, needs no prior knowledge of the person, and deletes the \"must sign up with this exact address\" failure mode entirely. One mechani…",
-      "description_chars": 5691,
+      "description_chars": 5978,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -2930,7 +2930,7 @@
       "id": "SIG-363",
       "title": "Kickstarter backer claim flow…",
       "description": "Added 2026-08-11 (attended). Wolf's design, and it beat the one on the table. Claude proposed sending backers their links shortly before public signup opened; Wolf's version — email them immediately after they back, so they onboard within days of paying — is strictly better and was adopted. Three reasons: it catches them at peak excitement; the username fairness problem disappears (they onboard weeks before a public exists, so no reservation machinery is needed for backers at all); and it collapses Kickstarter into the pre-order flow — onboard early, land on *Signal coming soon*, log in at la…",
-      "description_chars": 1797,
+      "description_chars": 2463,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Product",
@@ -5058,7 +5058,7 @@
       "id": "SIG-793",
       "title": "Apply to Kickstarter…",
       "description": "Created 18 Dec 2026, attended stand-up (Wolf: \"we need to get everything organized for applying to kickstarter- so please include that as part of the kisckstarter campaign\"). Checked the board first: SIG-216 is the research and campaign plan, SIG-787 the prototype, SIG-205 the page storyboard, SIG-170 the campaign itself; none held the application. Claude prepares one checklist (item, who, ready or missing, by when) and the project draft; Wolf creates the account and enters ID, bank and tax details himself. The account, the entity choice (likely Wolf Ventures LLC, under the SIG-504 management…",
-      "description_chars": 2217,
+      "description_chars": 2722,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Launch",
@@ -31529,6 +31529,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 19, 2026 · 9:19 AM CET",
-  "published_at_iso": "2026-12-19T09:19:04+0100"
+  "published_at": "December 20, 2026 · 9:17 AM CET",
+  "published_at_iso": "2026-12-20T09:17:36+0100"
 }
