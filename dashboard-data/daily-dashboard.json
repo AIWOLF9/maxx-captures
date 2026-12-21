@@ -1754,7 +1754,7 @@
       "id": "SIG-216",
       "title": "Kickstarter A-Z research + campaign plan",
       "description": "Added 2026-07-08 (anti-slip capture — Wolf). Proper KS research + plan. v0.1 DONE 2026-07-08 → Research/kickstarter/Working/MSIG-KICKSTARTER-A-Z-RESEARCH_v0_1_2026-07-08.md: mechanics/registration/fees/tax, page anatomy, teardowns (memoryOS = subscription-app template; FinalStraw $12.5k→$1.9M; Fidget/Exploding Kittens/Pebble), pre-launch VIP-deposit playbook, tiered no-counter pricing ladder, A-Z action plan. Two decision surfaces: (1) ⚠ prototype-demonstration rule = KS requires a working curation-engine demo in the video (can't fake) → engine build on KS critical path; (2) strategic fork =…",
-      "description_chars": 4467,
+      "description_chars": 5103,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Research",
@@ -4693,8 +4693,8 @@
     {
       "id": "SIG-660",
       "title": "Set up the content tool stack…",
-      "description": "Created 29 Oct 2026 ~20:30, attended (Decision 265 ⑤). From Mission Control's stack decision _index/_shared/MOS-CONTENT-ENGINE-STACK-0001.md. Wolf's part: sign in to Zernio and connect each social account himself (Claude never enters passwords); a yes on each spend item — Apify Starter $19/mo now; Zernio accounts 3–10 (~$48/mo) after the trial period; OpusClip ~$29/mo only when founder filming starts. Claude's part: add the Zernio connector (mcp.zernio.com/mcp), check the real analytics fields returned for TikTok, Reels, Shorts and LinkedIn in week one, set the UTM convention on Bitly links,…",
-      "description_chars": 1860,
+      "description": "Created 29 Oct 2026 ~20:30, attended (Decision 265 ⑤). From Mission Control's stack decision _index/_shared/MOS-CONTENT-ENGINE-STACK-0001.md. Wolf's part: sign in to Zernio and connect each social account himself (Claude never enters passwords); a yes on each spend item — Apify Starter $19/mo now; Zernio accounts 3–10 (~$48/mo) after the trial period; OpusClip ~$29/mo only when founder filming starts. Claude's part: add the Zernio connector (https://mcp.zernio.com/v2/mcp — corrected 21 Dec 2026, see note), check the real analytics fields returned for TikTok, Reels, Shorts and LinkedIn in week…",
+      "description_chars": 2442,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "GTM",
@@ -31529,6 +31529,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 20, 2026 · 7:53 PM CET",
-  "published_at_iso": "2026-12-20T19:53:47+0100"
+  "published_at": "December 21, 2026 · 9:16 AM CET",
+  "published_at_iso": "2026-12-21T09:16:20+0100"
 }
