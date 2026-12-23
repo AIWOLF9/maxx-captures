@@ -2146,7 +2146,7 @@
       "id": "SIG-084",
       "title": "R-6 Hide-already-watched filter",
       "description": "Spec hide-already-watched filter (pairs with WatchEvents collection). [2026-07-31 — PROMOTED ONTO THE LAUNCH PATH. Wolf ruling, attended capture-triage session.] Was P3 / B1.5 / depends-on SIG-080 — i.e. gated *behind* launch. Now P1 / P4, dependency re-pointed to SIG-272 (Data Model v1.5, Done 2026-07-18), which is its real substrate: the seen-ledger already ships at launch, so this is a filter over data we are already keeping, not a build from scratch. Why it moved: capture MOS-T-051 (*\"no duplicates\"*) is one of the very few Signal differentiators a user feels inside the first session — ca…",
-      "description_chars": 1187,
+      "description_chars": 2116,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -31529,6 +31529,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 22, 2026 · 9:15 AM CET",
-  "published_at_iso": "2026-12-22T09:15:31+0100"
+  "published_at": "December 23, 2026 · 9:14 AM CET",
+  "published_at_iso": "2026-12-23T09:14:19+0100"
 }
