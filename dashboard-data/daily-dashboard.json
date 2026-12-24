@@ -10946,7 +10946,7 @@
       "id": "SIG-792",
       "title": "Attended chats still write dated board copies…",
       "description": "Created 16 Dec 2026, unattended stand-up (conversion rule; checked the board first: SIG-785 is Done and only the lane spec names the script). SIG-785 (Wolf yes, 15 Dec) replaced dated board copies with three rotating backups made by _index/scheduler/board_backup.py rotate. Since then four attended chats wrote five dated copies anyway, about 9.5 MB: _index/SIGNAL_TASKS_pre-SIG-791-close_2026-12-16T0101.md, _index/_archive/SIGNAL_TASKS_pre-SIG788-789_2026-12-16.md, …pre-SIG790-close_2026-12-16.md, …pre-projection-tasks_2026-12-15T2355.md, …pre-SIG-786-close_2026-12-15T2300.md (plus _Working/dec…",
-      "description_chars": 983,
+      "description_chars": 1738,
       "status": "s-todo",
       "priority": "p-p2",
       "segment": "Ops",
@@ -31529,6 +31529,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 23, 2026 · 9:14 AM CET",
-  "published_at_iso": "2026-12-23T09:14:19+0100"
+  "published_at": "December 24, 2026 · 9:13 AM CET",
+  "published_at_iso": "2026-12-24T09:13:23+0100"
 }
