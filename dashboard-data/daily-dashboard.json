@@ -4246,7 +4246,7 @@
       "id": "SIG-580",
       "title": "Before launch: hand-check the Evidence chapter sorting and check every one of the 1,193 sources",
       "description": "Created 2026-10-09 02:25, attended (SIG-576). The library's chapters were sorted automatically by keyword; anything unmatched fell into 'How the algorithm works' (about 390, inflated), so each source needs a hand-placed chapter. Then every source is checked: the link opens, and the title, outlet and date are right; anything that fails is fixed or dropped (visitors never see a checked label, Wolf 9 Oct). Data: _Working/evidence-v2/harvest_rows.json (1,164 rows) + the library build (1,193). Rules: Decision 78 (the 36 online-sexual-exploitation sources stay out), Decision 102 (cite the concealme…",
-      "description_chars": 678,
+      "description_chars": 1621,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Marketing",
@@ -31529,6 +31529,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 25, 2026 · 9:12 AM CET",
-  "published_at_iso": "2026-12-25T09:12:32+0100"
+  "published_at": "December 26, 2026 · 9:26 AM CET",
+  "published_at_iso": "2026-12-26T09:26:41+0100"
 }
