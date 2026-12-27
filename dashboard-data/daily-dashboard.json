@@ -1754,7 +1754,7 @@
       "id": "SIG-216",
       "title": "Kickstarter A-Z research + campaign plan",
       "description": "Added 2026-07-08 (anti-slip capture — Wolf). Proper KS research + plan. v0.1 DONE 2026-07-08 → Research/kickstarter/Working/MSIG-KICKSTARTER-A-Z-RESEARCH_v0_1_2026-07-08.md: mechanics/registration/fees/tax, page anatomy, teardowns (memoryOS = subscription-app template; FinalStraw $12.5k→$1.9M; Fidget/Exploding Kittens/Pebble), pre-launch VIP-deposit playbook, tiered no-counter pricing ladder, A-Z action plan. Two decision surfaces: (1) ⚠ prototype-demonstration rule = KS requires a working curation-engine demo in the video (can't fake) → engine build on KS critical path; (2) strategic fork =…",
-      "description_chars": 5237,
+      "description_chars": 5621,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Research",
@@ -4887,34 +4887,6 @@
       "first_seen": "2026-11-07"
     },
     {
-      "id": "SIG-729",
-      "title": "Receipts check…",
-      "description": "Created 7 Nov 2026, attended stand-up (conversion rule: the positioning closeout named five receipts and no task held them; checked the board first, no task carried them). Before any of these reaches a page or a post, find the primary source or retire the line: ① the verdict wording behind 'Courts and juries found social media platforms addictive and harmful' (a settlement is not a verdict, Decision 82); ② the $270 Meta valuation figure; ③ the Tristan Harris 'Crazy Town' quote; ④ the Tim Kendall quote; ⑤ '3 in 4 teens daily'. Source: _Transcripts/closeouts/CLOSEOUT_2026-11-07_POSITIONING-AND-…",
-      "description_chars": 4444,
-      "status": "s-todo",
-      "priority": "p-p1",
-      "segment": "Marketing",
-      "venture": "v-signal",
-      "deadline": null,
-      "deadline_label": "Phase Pre-Launch",
-      "deadline_class": "d-future",
-      "effort_mc": "1.5h",
-      "effort_wolf": "0",
-      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
-      "created": null,
-      "zone": "open",
-      "owner": "Claude",
-      "executor": "HERMES",
-      "executor_list": [
-        "HERMES"
-      ],
-      "autonomy": "Auto",
-      "autonomy_reason": "venture-declared",
-      "department": "Marketing",
-      "kind": "tasks",
-      "first_seen": "2026-11-07"
-    },
-    {
       "id": "SIG-739",
       "title": "Verify the model's placeholder inputs before the investor version",
       "description": "Ad network threshold / RPM / fill; conversion rates vs category references; contractor rates (Magic, OneTree quotes); app-store signup and web-checkout shares; UGC CPM; support ratio. Each with a source and date. Added 11 Nov (Decision 297 ⑦): department-head pay ($7K–12K a month placeholders) against market. ▶ 16 Nov 2026, unattended stand-up: part 1 of 2 drafted — the inventory of the 22 placeholder inputs this task names, with model values and sheet rows (Assumptions and Team & Expenses of Financial Model v3.3): 07_Finance/Working/SIG-739_PLACEHOLDER-INPUTS_INVENTORY_DRAFT_2026-11-16.md. N…",
@@ -5086,7 +5058,7 @@
       "id": "SIG-793",
       "title": "Apply to Kickstarter…",
       "description": "Created 18 Dec 2026, attended stand-up (Wolf: \"we need to get everything organized for applying to kickstarter- so please include that as part of the kisckstarter campaign\"). Checked the board first: SIG-216 is the research and campaign plan, SIG-787 the prototype, SIG-205 the page storyboard, SIG-170 the campaign itself; none held the application. Claude prepares one checklist (item, who, ready or missing, by when) and the project draft; Wolf creates the account and enters ID, bank and tax details himself. The account, the entity choice (likely Wolf Ventures LLC, under the SIG-504 management…",
-      "description_chars": 2722,
+      "description_chars": 3468,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Launch",
@@ -5137,6 +5109,34 @@
       "department": "Marketing",
       "kind": "tasks",
       "first_seen": "2026-12-18"
+    },
+    {
+      "id": "SIG-796",
+      "title": "Non-US backers and users…",
+      "description": "Created 27 Dec 2026, attended stand-up (Decision 327 ①). Checked the board first: SIG-392 (launch geography, Done, US-only), SIG-434 (US-only country check, Done), SIG-308 (EU representative, P3), SIG-388 (GDPR processing register, P3), SIG-313 (data-protection-officer threshold, P3) each hold a piece; nothing held the whole job or a deadline. Wolf: *\"between the Kickstarter campaign being open… between now and end of March, we should do the work to be able to accept non-US users and see what the cost is… we can look at how many people we get from Kickstarter that are non-US and be able to ei…",
+      "description_chars": 1585,
+      "status": "s-todo",
+      "priority": "p-p1",
+      "segment": "Launch",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude+Wolf",
+      "executor": "HERMES",
+      "executor_list": [
+        "HERMES"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Marketing",
+      "kind": "tasks",
+      "first_seen": "2026-12-27"
     },
     {
       "id": "CAP-0029",
@@ -10941,34 +10941,6 @@
       "department": "Marketing",
       "kind": "tasks",
       "first_seen": "2026-12-08"
-    },
-    {
-      "id": "SIG-792",
-      "title": "Attended chats still write dated board copies…",
-      "description": "Created 16 Dec 2026, unattended stand-up (conversion rule; checked the board first: SIG-785 is Done and only the lane spec names the script). SIG-785 (Wolf yes, 15 Dec) replaced dated board copies with three rotating backups made by _index/scheduler/board_backup.py rotate. Since then four attended chats wrote five dated copies anyway, about 9.5 MB: _index/SIGNAL_TASKS_pre-SIG-791-close_2026-12-16T0101.md, _index/_archive/SIGNAL_TASKS_pre-SIG788-789_2026-12-16.md, …pre-SIG790-close_2026-12-16.md, …pre-projection-tasks_2026-12-15T2355.md, …pre-SIG-786-close_2026-12-15T2300.md (plus _Working/dec…",
-      "description_chars": 1738,
-      "status": "s-todo",
-      "priority": "p-p2",
-      "segment": "Ops",
-      "venture": "v-signal",
-      "deadline": null,
-      "deadline_label": "Phase —",
-      "deadline_class": "d-future",
-      "effort_mc": "20m",
-      "effort_wolf": "2m",
-      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
-      "created": null,
-      "zone": "open",
-      "owner": "Claude",
-      "executor": "MC",
-      "executor_list": [
-        "MC"
-      ],
-      "autonomy": "Auto",
-      "autonomy_reason": "venture-declared",
-      "department": "Operations",
-      "kind": "tasks",
-      "first_seen": "2026-12-16"
     },
     {
       "id": "CF-CLOUD-PROBE-PARKED-2027-1",
@@ -28275,6 +28247,34 @@
       "first_seen": "2026-10-30"
     },
     {
+      "id": "SIG-729",
+      "title": "Receipts check…",
+      "description": "Created 7 Nov 2026, attended stand-up (conversion rule: the positioning closeout named five receipts and no task held them; checked the board first, no task carried them). Before any of these reaches a page or a post, find the primary source or retire the line: ① the verdict wording behind 'Courts and juries found social media platforms addictive and harmful' (a settlement is not a verdict, Decision 82); ② the $270 Meta valuation figure; ③ the Tristan Harris 'Crazy Town' quote; ④ the Tim Kendall quote; ⑤ '3 in 4 teens daily'. Source: _Transcripts/closeouts/CLOSEOUT_2026-11-07_POSITIONING-AND-…",
+      "description_chars": 4885,
+      "status": "s-done",
+      "priority": "p-p1",
+      "segment": "Marketing",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": "1.5h",
+      "effort_wolf": "0",
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "done",
+      "owner": "Claude",
+      "executor": "HERMES",
+      "executor_list": [
+        "HERMES"
+      ],
+      "autonomy": "Auto",
+      "autonomy_reason": "venture-declared",
+      "department": "Marketing",
+      "kind": "tasks",
+      "first_seen": "2026-11-07"
+    },
+    {
       "id": "SIG-733",
       "title": "Land the affiliate rulings of 10 Nov in the Ambassador spec + Pricing + Decisions Log",
       "description": "Wolf ruled 10 Nov: early-bird lifetime window = 6 months (Ambassador spec v1.2.4 says 12 / Day 365 — correct it; Pricing v1.4 already says 6). Three safeguards approved: (1) no commission payable until the 30-day money-back window ends; (2) lifetime commission continues only while the affiliate stays in good standing; (3) graduates (100 active members) get 40% on new referrals for their cohort's duration. Rates unchanged (30% / 40%). Three-Step on each Final doc. ▶ 16 Nov 2026, attended stand-up — RULED (Decision 312 ①②): the early window for standard ambassadors is \"for a limited time\" (no p…",
@@ -31291,6 +31291,34 @@
       "first_seen": "2026-12-13"
     },
     {
+      "id": "SIG-792",
+      "title": "Attended chats still write dated board copies…",
+      "description": "Created 16 Dec 2026, unattended stand-up (conversion rule; checked the board first: SIG-785 is Done and only the lane spec names the script). SIG-785 (Wolf yes, 15 Dec) replaced dated board copies with three rotating backups made by _index/scheduler/board_backup.py rotate. Since then four attended chats wrote five dated copies anyway, about 9.5 MB: _index/SIGNAL_TASKS_pre-SIG-791-close_2026-12-16T0101.md, _index/_archive/SIGNAL_TASKS_pre-SIG788-789_2026-12-16.md, …pre-SIG790-close_2026-12-16.md, …pre-projection-tasks_2026-12-15T2355.md, …pre-SIG-786-close_2026-12-15T2300.md (plus _Working/dec…",
+      "description_chars": 2714,
+      "status": "s-done",
+      "priority": "p-p2",
+      "segment": "Ops",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase —",
+      "deadline_class": "d-future",
+      "effort_mc": "20m",
+      "effort_wolf": "2m",
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "done",
+      "owner": "Claude",
+      "executor": "MC",
+      "executor_list": [
+        "MC"
+      ],
+      "autonomy": "Auto",
+      "autonomy_reason": "venture-declared",
+      "department": "Operations",
+      "kind": "tasks",
+      "first_seen": "2026-12-16"
+    },
+    {
       "id": "CF-OPENERS-SPENT-NOT-ARCHIVED-1",
       "title": "[2026-08-11 MC-STANDUP-2026-08-11, attended] DONE…",
       "description": "[2026-08-11 MC-STANDUP-2026-08-11, attended] DONE — measured, then repaired. Was Cancelled on 2026-08-07 as merged into CF-CONF-OPENERS-UNCOUNTABLE-1; the merge target's own count was wrong, so the residue was never actually addressed — §5.4.1 item 7, *a merge onto a blocked target is parked with extra steps*, visible here in miniature. Enumerated 2026-08-11: 31 opener-named files at the top level of _MAXX_OS/Working/. 29 moved to Working/openers-archive/ (28 → 57 files), per §5.8 *\"new openers go to Working/; spent ones go to Working/openers-archive/.\"* Two deliberately left: MC-LAUNCHD-LANE…",
@@ -31529,6 +31557,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 27, 2026 · 6:35 PM CET",
-  "published_at_iso": "2026-12-27T18:35:26+0100"
+  "published_at": "December 27, 2026 · 7:06 PM CET",
+  "published_at_iso": "2026-12-27T19:06:30+0100"
 }
