@@ -5320,6 +5320,27 @@
       "first_seen": "2026-12-15"
     },
     {
+      "id": "CF-HERMES-ZERNIO-V2-RULES-1",
+      "title": "HERMES's posting rules (§2.3) still describe Zernio's version 1 connector…",
+      "description": "HERMES's posting rules (§2.3) still describe Zernio's version 1 connector. The 2026-12-27 re-check of mcp.zernio.com/v2/mcp (addendum in _MAXX_OS/Capabilities/third-party-security-audit/AUDIT_ZERNIO-MCP_2026-10-29.md) found: create_post now defaults to a draft but can still publish instantly with no Zernio confirmation; G3 (hidden instructions) INCONCLUSIVE until connected; version 1 gets no fixes after 2027-03-07 (not a shutdown). Update HERMES §2.3 with the v2 facts and the connect conditions (Custom permissions: posts, account read, analytics read; write tools set to ask; no publish-now; n…",
+      "description_chars": 703,
+      "status": "s-todo",
+      "priority": "p-p2",
+      "segment": "Agents",
+      "venture": "v-mos",
+      "deadline": null,
+      "deadline_label": "Before Signal's profiles chat c…",
+      "deadline_class": "d-future",
+      "effort_mc": "<30m",
+      "effort_wolf": null,
+      "source": "~/MAXX/_index/CARRY_FORWARD_INBOX.md",
+      "created": null,
+      "zone": "open",
+      "owner": "MC",
+      "kind": "cfi",
+      "first_seen": "2026-12-27"
+    },
+    {
       "id": "CF-LANE-EDIT-REEXPORT-NO-DETECTOR-1",
       "title": "Editing a scheduled lane's prompt now requires re-exporting that lane in the same pass…",
       "description": "Editing a scheduled lane's prompt now requires re-exporting that lane in the same pass — a standing rule that no automated check can ever enforce, because the only surface that can read a live lane prompt is an attended desktop session. Locked as D-MC-2026-09-09-KJ62W7WG7B-04 at MC-SCHEDULER-AUDIT-2026-09-09 (2026-09-09, attended, desktop) and recorded as a known weakness in TASK_REGISTRY.md §8.1 rather than papered over. The cost of not having it was measured, not assumed: twelve of the fourteen backed-up lane prompts had drifted from the 2026-08-26 snapshot, four of them changing what the l…",
@@ -31557,6 +31578,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 27, 2026 · 7:21 PM CET",
-  "published_at_iso": "2026-12-27T19:21:45+0100"
+  "published_at": "December 27, 2026 · 7:37 PM CET",
+  "published_at_iso": "2026-12-27T19:37:04+0100"
 }
