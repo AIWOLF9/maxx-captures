@@ -452,7 +452,7 @@
       "id": "SIG-787",
       "title": "Kickstarter working prototype…",
       "description": "Created 15 Dec 2026, attended stand-up (Wolf: \"Lets do a Kickstarter prototype plan... make as much reusable as possible for full build... I can do the chat this week, maybe in parallel\"). Checked the board first: SIG-216 holds the campaign research and plan, SIG-636 the old pre-order and demo planning, SIG-050/053/054 the build; no task held the working-prototype plan itself. Plan, then build, the Kickstarter working prototype as the first slice of the real build: built onboarding -> real YouTube feed -> why-am-I-seeing-this -> play -> change a setting -> end of feed, on live data; everythin…",
-      "description_chars": 6956,
+      "description_chars": 7536,
       "status": "s-doing",
       "priority": "p-p0",
       "segment": "Build",
@@ -5302,10 +5302,10 @@
       "id": "CF-BRIDGE-STAGING-DRIVE-HARDLINK-1",
       "title": "The device bridge refuses to stage any file Google Drive has re-hard-linked (nlink > 1), and Drive does this…",
       "description": "The device bridge refuses to stage any file Google Drive has re-hard-linked (nlink > 1), and Drive does this to every freshly written file in ~/MAXX/. Measured 2026-12-15: _publish.tar, a fresh cp copy, a cat > tmp && mv copy (the workaround in build_board_index.py's header) and a new 7-board tar all came back nlink 2 within seconds, and device_stage_files refused each; the same happened to that session's transcript and closeout package. Cost: the private Stand-up Boards page (https://claude.ai/artifact/3adgTvh6cNhWZmr43E5mpD) was not republished on 2026-12-15, and closeout files cannot be at…",
-      "description_chars": 1195,
+      "description_chars": 1736,
       "status": "s-todo",
       "priority": "p-p2",
-      "segment": "Marketing",
+      "segment": "Hive Mind",
       "venture": "v-mos",
       "deadline": null,
       "deadline_label": "Next attended MC stand-up (2026…",
@@ -31578,6 +31578,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 27, 2026 · 9:23 PM CET",
-  "published_at_iso": "2026-12-27T21:23:45+0100"
+  "published_at": "December 27, 2026 · 9:39 PM CET",
+  "published_at_iso": "2026-12-27T21:39:02+0100"
 }
