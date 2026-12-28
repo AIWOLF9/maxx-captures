@@ -452,7 +452,7 @@
       "id": "SIG-787",
       "title": "Kickstarter working prototype…",
       "description": "Created 15 Dec 2026, attended stand-up (Wolf: \"Lets do a Kickstarter prototype plan... make as much reusable as possible for full build... I can do the chat this week, maybe in parallel\"). Checked the board first: SIG-216 holds the campaign research and plan, SIG-636 the old pre-order and demo planning, SIG-050/053/054 the build; no task held the working-prototype plan itself. Plan, then build, the Kickstarter working prototype as the first slice of the real build: built onboarding -> real YouTube feed -> why-am-I-seeing-this -> play -> change a setting -> end of feed, on live data; everythin…",
-      "description_chars": 11052,
+      "description_chars": 11355,
       "status": "s-doing",
       "priority": "p-p0",
       "segment": "Build",
@@ -1333,9 +1333,9 @@
     {
       "id": "SIG-055",
       "title": "Auth implementation (Sign In with Apple + email)",
-      "description": "Implement OAuth/Sign In with Apple + email auth, sessions, username derivation (OQ-SUB-2). ▶ 28 Oct 2026, board clean-up (SIG-644, Wolf approved): Priority lowered to P1 until the build starts (~9 Nov); returns to P0 then. ▶ 28 Oct 2026, SIG-644 (Wolf approved): Workstream set to Build. ▶ 28 Dec 2026: Wolf asked for accounts in the prototype now (sign-in, public page, followers, shared links). Opener for its own chat: _Working/OPENER_ACCOUNTS-BUILD_SIG-055_2026-12-28.md. Nothing created yet.",
-      "description_chars": 496,
-      "status": "s-todo",
+      "description": "Implement OAuth/Sign In with Apple + email auth, sessions, username derivation (OQ-SUB-2). ▶ 28 Oct 2026, board clean-up (SIG-644, Wolf approved): Priority lowered to P1 until the build starts (~9 Nov); returns to P0 then. ▶ 28 Oct 2026, SIG-644 (Wolf approved): Workstream set to Build. ▶ 28 Dec 2026: Wolf asked for accounts in the prototype now (sign-in, public page, followers, shared links). Opener for its own chat: _Working/OPENER_ACCOUNTS-BUILD_SIG-055_2026-12-28.md. Nothing created yet. ▶ 28 Dec 2026, accounts build chat (Wolf away): accounts are built and tested, and in the live prototy…",
+      "description_chars": 1165,
+      "status": "s-doing",
       "priority": "p-p1",
       "segment": "Build",
       "venture": "v-signal",
@@ -5170,7 +5170,7 @@
       "id": "SIG-799",
       "title": "Launch feature review…",
       "description": "Created 27 Dec 2026, attended prototype build chat. Wolf: *\"I think we need to review any other features that may be missing that must be part of the launch… it has all the good features of YouTube.\"* Start from MSIG-YT-SCREEN-GAP-ANALYSIS_v0_1_2026-07-09.md, refresh it against YouTube as it is now and against the working prototype. Output: one list with keep, add before launch, add later, leave out on purpose (and why, including what YouTube's terms forbid). First candidates: resume where you left off, new-upload alerts from followed creators, a creator's playlists, sharing from a chosen tim…",
-      "description_chars": 836,
+      "description_chars": 1002,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Product",
@@ -31690,6 +31690,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 28, 2026 · 3:28 AM CET",
-  "published_at_iso": "2026-12-28T03:28:59+0100"
+  "published_at": "December 28, 2026 · 4:29 AM CET",
+  "published_at_iso": "2026-12-28T04:29:47+0100"
 }
