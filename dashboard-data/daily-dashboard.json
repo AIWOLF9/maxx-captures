@@ -452,7 +452,7 @@
       "id": "SIG-787",
       "title": "Kickstarter working prototype…",
       "description": "Created 15 Dec 2026, attended stand-up (Wolf: \"Lets do a Kickstarter prototype plan... make as much reusable as possible for full build... I can do the chat this week, maybe in parallel\"). Checked the board first: SIG-216 holds the campaign research and plan, SIG-636 the old pre-order and demo planning, SIG-050/053/054 the build; no task held the working-prototype plan itself. Plan, then build, the Kickstarter working prototype as the first slice of the real build: built onboarding -> real YouTube feed -> why-am-I-seeing-this -> play -> change a setting -> end of feed, on live data; everythin…",
-      "description_chars": 10292,
+      "description_chars": 10827,
       "status": "s-doing",
       "priority": "p-p0",
       "segment": "Build",
@@ -1333,8 +1333,8 @@
     {
       "id": "SIG-055",
       "title": "Auth implementation (Sign In with Apple + email)",
-      "description": "Implement OAuth/Sign In with Apple + email auth, sessions, username derivation (OQ-SUB-2). ▶ 28 Oct 2026, board clean-up (SIG-644, Wolf approved): Priority lowered to P1 until the build starts (~9 Nov); returns to P0 then. ▶ 28 Oct 2026, SIG-644 (Wolf approved): Workstream set to Build.",
-      "description_chars": 287,
+      "description": "Implement OAuth/Sign In with Apple + email auth, sessions, username derivation (OQ-SUB-2). ▶ 28 Oct 2026, board clean-up (SIG-644, Wolf approved): Priority lowered to P1 until the build starts (~9 Nov); returns to P0 then. ▶ 28 Oct 2026, SIG-644 (Wolf approved): Workstream set to Build. ▶ 28 Dec 2026: Wolf asked for accounts in the prototype now (sign-in, public page, followers, shared links). Opener for its own chat: _Working/OPENER_ACCOUNTS-BUILD_SIG-055_2026-12-28.md. Nothing created yet.",
+      "description_chars": 496,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -11018,34 +11018,6 @@
       "department": "Marketing",
       "kind": "tasks",
       "first_seen": "2026-12-08"
-    },
-    {
-      "id": "SIG-800",
-      "title": "Program pages inside the app…",
-      "description": "Created 28 Dec 2026, attended prototype build chat. Wolf: *\"perhaps we can add what the ambassador program is about pages. And of course, people can't join until we have all that connected… We can do that towards the end after we finish all the other features.\"* Build after the other prototype features. Reuse the approved website Ambassador wording and the locked program welcome screen.",
-      "description_chars": 389,
-      "status": "s-todo",
-      "priority": "p-p2",
-      "segment": "Build",
-      "venture": "v-signal",
-      "deadline": null,
-      "deadline_label": "Phase Pre-Launch",
-      "deadline_class": "d-future",
-      "effort_mc": null,
-      "effort_wolf": null,
-      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
-      "created": null,
-      "zone": "open",
-      "owner": "Claude+Wolf",
-      "executor": "VULCAN",
-      "executor_list": [
-        "VULCAN"
-      ],
-      "autonomy": "Batch",
-      "autonomy_reason": "venture-declared",
-      "department": "Engineering",
-      "kind": "tasks",
-      "first_seen": "2026-12-28"
     },
     {
       "id": "CF-CLOUD-PROBE-PARKED-2027-1",
@@ -31452,6 +31424,34 @@
       "first_seen": "2026-12-16"
     },
     {
+      "id": "SIG-800",
+      "title": "Program pages inside the app…",
+      "description": "Created 28 Dec 2026, attended prototype build chat. Wolf: *\"perhaps we can add what the ambassador program is about pages. And of course, people can't join until we have all that connected… We can do that towards the end after we finish all the other features.\"* Build after the other prototype features. Reuse the approved website Ambassador wording and the locked program welcome screen. ▶ 28 Dec 2026, DONE: both pages live in the prototype. The Ambassador page uses the approved website wording; the Curator page is drafted from the July concept and needs Wolf to read it.",
+      "description_chars": 576,
+      "status": "s-done",
+      "priority": "p-p2",
+      "segment": "Build",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "done",
+      "owner": "Claude+Wolf",
+      "executor": "VULCAN",
+      "executor_list": [
+        "VULCAN"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Engineering",
+      "kind": "tasks",
+      "first_seen": "2026-12-28"
+    },
+    {
       "id": "CF-OPENERS-SPENT-NOT-ARCHIVED-1",
       "title": "[2026-08-11 MC-STANDUP-2026-08-11, attended] DONE…",
       "description": "[2026-08-11 MC-STANDUP-2026-08-11, attended] DONE — measured, then repaired. Was Cancelled on 2026-08-07 as merged into CF-CONF-OPENERS-UNCOUNTABLE-1; the merge target's own count was wrong, so the residue was never actually addressed — §5.4.1 item 7, *a merge onto a blocked target is parked with extra steps*, visible here in miniature. Enumerated 2026-08-11: 31 opener-named files at the top level of _MAXX_OS/Working/. 29 moved to Working/openers-archive/ (28 → 57 files), per §5.8 *\"new openers go to Working/; spent ones go to Working/openers-archive/.\"* Two deliberately left: MC-LAUNCHD-LANE…",
@@ -31690,6 +31690,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 28, 2026 · 1:42 AM CET",
-  "published_at_iso": "2026-12-28T01:42:42+0100"
+  "published_at": "December 28, 2026 · 2:58 AM CET",
+  "published_at_iso": "2026-12-28T02:58:30+0100"
 }
