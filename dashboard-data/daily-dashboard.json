@@ -1334,7 +1334,7 @@
       "id": "SIG-055",
       "title": "Auth implementation (Sign In with Apple + email)",
       "description": "Implement OAuth/Sign In with Apple + email auth, sessions, username derivation (OQ-SUB-2). ▶ 28 Oct 2026, board clean-up (SIG-644, Wolf approved): Priority lowered to P1 until the build starts (~9 Nov); returns to P0 then. ▶ 28 Oct 2026, SIG-644 (Wolf approved): Workstream set to Build. ▶ 28 Dec 2026: Wolf asked for accounts in the prototype now (sign-in, public page, followers, shared links). Opener for its own chat: _Working/OPENER_ACCOUNTS-BUILD_SIG-055_2026-12-28.md. Nothing created yet. ▶ 28 Dec 2026, accounts build chat (Wolf away): accounts are built and tested, and in the live prototy…",
-      "description_chars": 1165,
+      "description_chars": 1351,
       "status": "s-doing",
       "priority": "p-p1",
       "segment": "Build",
@@ -1348,11 +1348,11 @@
       "created": null,
       "zone": "open",
       "owner": "Claude Code",
-      "executor": "VULCAN",
+      "executor": "Wolf",
       "executor_list": [
-        "VULCAN"
+        "Wolf"
       ],
-      "autonomy": "Auto",
+      "autonomy": "Wolf",
       "autonomy_reason": "venture-declared",
       "department": "Engineering",
       "kind": "tasks",
@@ -4302,7 +4302,7 @@
       "id": "SIG-585",
       "title": "Child Signals…",
       "description": "Created 2026-10-10 ~23:00, attended — Decision 203 ①. Wolf: *\"Yes, and that's optional… they might lock the search function out.\"* Spec the flow for adding a Signal in Signal+: who it is for → if a child, age or age range → a guided setup starting from the child's interests (done with the child if the parent wants) → more keep-outs pre-selected → optional PIN so the child can't edit → the search setting (Safe Search = searching only inside the chosen channels with the keep-outs applied). Claude's proposals for Wolf (in the strategy doc): the PIN must also lock leaving the child's Signal (swit…",
-      "description_chars": 2528,
+      "description_chars": 2934,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Product",
@@ -5170,7 +5170,7 @@
       "id": "SIG-799",
       "title": "Launch feature review…",
       "description": "Created 27 Dec 2026, attended prototype build chat. Wolf: *\"I think we need to review any other features that may be missing that must be part of the launch… it has all the good features of YouTube.\"* Start from MSIG-YT-SCREEN-GAP-ANALYSIS_v0_1_2026-07-09.md, refresh it against YouTube as it is now and against the working prototype. Output: one list with keep, add before launch, add later, leave out on purpose (and why, including what YouTube's terms forbid). First candidates: resume where you left off, new-upload alerts from followed creators, a creator's playlists, sharing from a chosen tim…",
-      "description_chars": 1434,
+      "description_chars": 1770,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Product",
@@ -31690,6 +31690,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 28, 2026 · 9:17 AM CET",
-  "published_at_iso": "2026-12-28T09:17:35+0100"
+  "published_at": "December 28, 2026 · 11:49 AM CET",
+  "published_at_iso": "2026-12-28T11:49:05+0100"
 }
