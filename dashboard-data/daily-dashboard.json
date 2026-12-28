@@ -1334,7 +1334,7 @@
       "id": "SIG-055",
       "title": "Auth implementation (Sign In with Apple + email)",
       "description": "Implement OAuth/Sign In with Apple + email auth, sessions, username derivation (OQ-SUB-2). ▶ 28 Oct 2026, board clean-up (SIG-644, Wolf approved): Priority lowered to P1 until the build starts (~9 Nov); returns to P0 then. ▶ 28 Oct 2026, SIG-644 (Wolf approved): Workstream set to Build. ▶ 28 Dec 2026: Wolf asked for accounts in the prototype now (sign-in, public page, followers, shared links). Opener for its own chat: _Working/OPENER_ACCOUNTS-BUILD_SIG-055_2026-12-28.md. Nothing created yet. ▶ 28 Dec 2026, accounts build chat (Wolf away): accounts are built and tested, and in the live prototy…",
-      "description_chars": 1351,
+      "description_chars": 1871,
       "status": "s-doing",
       "priority": "p-p1",
       "segment": "Build",
@@ -31690,6 +31690,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 28, 2026 · 11:49 AM CET",
-  "published_at_iso": "2026-12-28T11:49:05+0100"
+  "published_at": "December 28, 2026 · 12:34 PM CET",
+  "published_at_iso": "2026-12-28T12:34:42+0100"
 }
