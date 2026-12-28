@@ -4302,7 +4302,7 @@
       "id": "SIG-585",
       "title": "Child Signals…",
       "description": "Created 2026-10-10 ~23:00, attended — Decision 203 ①. Wolf: *\"Yes, and that's optional… they might lock the search function out.\"* Spec the flow for adding a Signal in Signal+: who it is for → if a child, age or age range → a guided setup starting from the child's interests (done with the child if the parent wants) → more keep-outs pre-selected → optional PIN so the child can't edit → the search setting (Safe Search = searching only inside the chosen channels with the keep-outs applied). Claude's proposals for Wolf (in the strategy doc): the PIN must also lock leaving the child's Signal (swit…",
-      "description_chars": 3245,
+      "description_chars": 3544,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Product",
@@ -5226,7 +5226,7 @@
       "id": "SIG-802",
       "title": "The whole Free experience in the prototype: real Free limits, every upgrade prompt, tested end to end with a Free accou…",
       "description": "Created 28 Dec 2026, attended. Wolf: *\"we need to have the full experience of free Signal as well, fully tested.\"* Today the prototype has a Free view with ad spaces, value cards and lower daily limits, but no upgrade screen and no limits on channels, creators or playlists. Build from the locked limits (Pricing §0.11.1) and the 17-point upgrade map (paywall limits note §8, SIG-238). Checkout stays a labelled stand-in until payments exist. First: Wolf rules what Free may curate. ▶ 28 Dec 2026, attended: Wolf: Free must not be limited compared with YouTube Free. Full review and a proposed new g…",
-      "description_chars": 713,
+      "description_chars": 1105,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -5254,7 +5254,7 @@
       "id": "SIG-803",
       "title": "What Signal adds beyond YouTube: one comparison, feature by feature, to win Google's approval and to test every screen…",
       "description": "Created 28 Dec 2026, attended. Wolf: *\"here's all these new capabilities and features that are beyond what YouTube provides that adds a lot of value.\"* YouTube's rule (developer policies III.I.1, updated 6 Nov 2026): an app may not copy its core experience unless it adds significant independent value. Output: a table of what is ours, what is YouTube's, and the evidence; screens that look too much like YouTube; whether Sparks (SIG-276) and the value cards (SIG-303) must move up; the request text for more daily searches (SIG-265). Do it together with the YouTube walk-through (SIG-799). Also her…",
-      "description_chars": 890,
+      "description_chars": 1102,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Product",
@@ -31774,6 +31774,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 28, 2026 · 2:21 PM CET",
-  "published_at_iso": "2026-12-28T14:21:18+0100"
+  "published_at": "December 28, 2026 · 2:51 PM CET",
+  "published_at_iso": "2026-12-28T14:51:42+0100"
 }
