@@ -452,7 +452,7 @@
       "id": "SIG-787",
       "title": "Kickstarter working prototype…",
       "description": "Created 15 Dec 2026, attended stand-up (Wolf: \"Lets do a Kickstarter prototype plan... make as much reusable as possible for full build... I can do the chat this week, maybe in parallel\"). Checked the board first: SIG-216 holds the campaign research and plan, SIG-636 the old pre-order and demo planning, SIG-050/053/054 the build; no task held the working-prototype plan itself. Plan, then build, the Kickstarter working prototype as the first slice of the real build: built onboarding -> real YouTube feed -> why-am-I-seeing-this -> play -> change a setting -> end of feed, on live data; everythin…",
-      "description_chars": 9708,
+      "description_chars": 10292,
       "status": "s-doing",
       "priority": "p-p0",
       "segment": "Build",
@@ -5142,7 +5142,7 @@
       "id": "SIG-797",
       "title": "Ask MAXX…",
       "description": "Created 27 Dec 2026, attended prototype build chat. Wolf: *\"just add that as a task for this kind of Ask MAXX… I think we need to do it so we don't offer a product that's less capable.\"* Checked the board first: SIG-283 (Signal Studio, Future) and the brainstorm log (17 Oct: multi-video Ask MAXX; summaries with tap-to-jump times) hold related ideas; nothing held this. Reference: YouTube's own \"Ask about this video\" panel in Wolf's ten screenshots, 27 Dec (summarise, recommend related, three questions made from the video, follow-up questions, answers with tappable times). Proposed scope: AI su…",
-      "description_chars": 1217,
+      "description_chars": 1429,
       "status": "s-doing",
       "priority": "p-p1",
       "segment": "Product",
@@ -5170,7 +5170,7 @@
       "id": "SIG-799",
       "title": "Launch feature review…",
       "description": "Created 27 Dec 2026, attended prototype build chat. Wolf: *\"I think we need to review any other features that may be missing that must be part of the launch… it has all the good features of YouTube.\"* Start from MSIG-YT-SCREEN-GAP-ANALYSIS_v0_1_2026-07-09.md, refresh it against YouTube as it is now and against the working prototype. Output: one list with keep, add before launch, add later, leave out on purpose (and why, including what YouTube's terms forbid). First candidates: resume where you left off, new-upload alerts from followed creators, a creator's playlists, sharing from a chosen tim…",
-      "description_chars": 634,
+      "description_chars": 836,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Product",
@@ -11018,6 +11018,34 @@
       "department": "Marketing",
       "kind": "tasks",
       "first_seen": "2026-12-08"
+    },
+    {
+      "id": "SIG-800",
+      "title": "Program pages inside the app…",
+      "description": "Created 28 Dec 2026, attended prototype build chat. Wolf: *\"perhaps we can add what the ambassador program is about pages. And of course, people can't join until we have all that connected… We can do that towards the end after we finish all the other features.\"* Build after the other prototype features. Reuse the approved website Ambassador wording and the locked program welcome screen.",
+      "description_chars": 389,
+      "status": "s-todo",
+      "priority": "p-p2",
+      "segment": "Build",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude+Wolf",
+      "executor": "VULCAN",
+      "executor_list": [
+        "VULCAN"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Engineering",
+      "kind": "tasks",
+      "first_seen": "2026-12-28"
     },
     {
       "id": "CF-CLOUD-PROBE-PARKED-2027-1",
@@ -31662,6 +31690,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 28, 2026 · 1:12 AM CET",
-  "published_at_iso": "2026-12-28T01:12:18+0100"
+  "published_at": "December 28, 2026 · 1:42 AM CET",
+  "published_at_iso": "2026-12-28T01:42:42+0100"
 }
