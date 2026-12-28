@@ -5226,7 +5226,7 @@
       "id": "SIG-802",
       "title": "The whole Free experience in the prototype: real Free limits, every upgrade prompt, tested end to end with a Free accou…",
       "description": "Created 28 Dec 2026, attended. Wolf: *\"we need to have the full experience of free Signal as well, fully tested.\"* Today the prototype has a Free view with ad spaces, value cards and lower daily limits, but no upgrade screen and no limits on channels, creators or playlists. Build from the locked limits (Pricing §0.11.1) and the 17-point upgrade map (paywall limits note §8, SIG-238). Checkout stays a labelled stand-in until payments exist. First: Wolf rules what Free may curate. ▶ 28 Dec 2026, attended: Wolf: Free must not be limited compared with YouTube Free. Full review and a proposed new g…",
-      "description_chars": 1592,
+      "description_chars": 1831,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -5437,27 +5437,6 @@
       "zone": "open",
       "kind": "cap",
       "first_seen": null
-    },
-    {
-      "id": "CF-BRIDGE-STAGING-DRIVE-HARDLINK-1",
-      "title": "The device bridge refuses to stage any file Google Drive has re-hard-linked (nlink > 1), and Drive does this…",
-      "description": "The device bridge refuses to stage any file Google Drive has re-hard-linked (nlink > 1), and Drive does this to every freshly written file in ~/MAXX/. Measured 2026-12-15: _publish.tar, a fresh cp copy, a cat > tmp && mv copy (the workaround in build_board_index.py's header) and a new 7-board tar all came back nlink 2 within seconds, and device_stage_files refused each; the same happened to that session's transcript and closeout package. Cost: the private Stand-up Boards page (https://claude.ai/artifact/3adgTvh6cNhWZmr43E5mpD) was not republished on 2026-12-15, and closeout files cannot be at…",
-      "description_chars": 1736,
-      "status": "s-todo",
-      "priority": "p-p2",
-      "segment": "Hive Mind",
-      "venture": "v-mos",
-      "deadline": null,
-      "deadline_label": "Next attended MC stand-up (2026…",
-      "deadline_class": "d-future",
-      "effort_mc": "30m–2h",
-      "effort_wolf": null,
-      "source": "~/MAXX/_index/CARRY_FORWARD_INBOX.md",
-      "created": null,
-      "zone": "open",
-      "owner": "MC",
-      "kind": "cfi",
-      "first_seen": "2026-12-15"
     },
     {
       "id": "CF-HERMES-ZERNIO-V2-RULES-1",
@@ -29200,6 +29179,27 @@
       "first_seen": null
     },
     {
+      "id": "CF-BRIDGE-STAGING-DRIVE-HARDLINK-1",
+      "title": "The device bridge refuses to stage any file Google Drive has re-hard-linked (nlink > 1), and Drive does this…",
+      "description": "The device bridge refuses to stage any file Google Drive has re-hard-linked (nlink > 1), and Drive does this to every freshly written file in ~/MAXX/. Measured 2026-12-15: _publish.tar, a fresh cp copy, a cat > tmp && mv copy (the workaround in build_board_index.py's header) and a new 7-board tar all came back nlink 2 within seconds, and device_stage_files refused each; the same happened to that session's transcript and closeout package. Cost: the private Stand-up Boards page (https://claude.ai/artifact/3adgTvh6cNhWZmr43E5mpD) was not republished on 2026-12-15, and closeout files cannot be at…",
+      "description_chars": 1921,
+      "status": "s-done",
+      "priority": "p-p2",
+      "segment": "Hive Mind",
+      "venture": "v-mos",
+      "deadline": null,
+      "deadline_label": "Next attended MC stand-up (2026…",
+      "deadline_class": "d-future",
+      "effort_mc": "30m–2h",
+      "effort_wolf": null,
+      "source": "~/MAXX/_index/CARRY_FORWARD_INBOX.md",
+      "created": null,
+      "zone": "done",
+      "owner": "MC",
+      "kind": "cfi",
+      "first_seen": "2026-12-15"
+    },
+    {
       "id": "CF-ID-SCHEME-CHURN-1",
       "title": "CLOSED ON DELIVERY…",
       "description": "CLOSED ON DELIVERY — the scheme is replaced, not patched again. Wolf refused a fifth increment: *\"You need to fix it once and for all.\"* He was right that he had asked for more characters and got two. Shipped and tested this session: format D-<VENTURE>-<YYYY-MM-DD>-<SESS>-<seq> with <SESS> = 10 Crockford base32 characters (260 combinations → 1.13e15); the token computed by allocate_session_token.py, never chosen — the half that closes the class, since both real incidents (DS/DS, NO1) were choosing failures not entropy failures; and check_id_collisions.py shipped in the same pass, because ever…",
@@ -31774,6 +31774,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 28, 2026 · 5:08 PM CET",
-  "published_at_iso": "2026-12-28T17:08:19+0100"
+  "published_at": "December 28, 2026 · 11:57 PM CET",
+  "published_at_iso": "2026-12-28T23:57:45+0100"
 }
