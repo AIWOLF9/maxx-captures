@@ -5226,7 +5226,7 @@
       "id": "SIG-802",
       "title": "The whole Free experience in the prototype: real Free limits, every upgrade prompt, tested end to end with a Free accou…",
       "description": "Created 28 Dec 2026, attended. Wolf: *\"we need to have the full experience of free Signal as well, fully tested.\"* Today the prototype has a Free view with ad spaces, value cards and lower daily limits, but no upgrade screen and no limits on channels, creators or playlists. Build from the locked limits (Pricing §0.11.1) and the 17-point upgrade map (paywall limits note §8, SIG-238). Checkout stays a labelled stand-in until payments exist. First: Wolf rules what Free may curate. ▶ 28 Dec 2026, attended: Wolf: Free must not be limited compared with YouTube Free. Full review and a proposed new g…",
-      "description_chars": 2945,
+      "description_chars": 3247,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -8258,7 +8258,7 @@
       "id": "SIG-250",
       "title": "Signal-page badges…",
       "description": "Added 2026-07-11 (SIG-230, Wolf). Badge treatment LOCKED at 03_Design/Working/mockups-sig230/signal-page-badges_LOCKED.html (dual-viewport, self-contained): marquee honor = avatar emblem + full earned set = shelf under the name + tap→detail sheet + full 7-badge key. 3 tiers (gold honors / cyan joinable roles / steel cohorts). Viewer-independent (owner=visitor, free=paid). Remaining: fold the exact badge markup into the two locked pages mockups-sig227/signal-page-owner_LOCKED.html + signal-page-visitor_LOCKED.html; re-lock+re-save. [2026-09-16 — RETURNED Doing -> To-do. Attended stand-up, Wolf…",
-      "description_chars": 1491,
+      "description_chars": 1821,
       "status": "s-todo",
       "priority": "p-p2",
       "segment": "Design",
@@ -11361,6 +11361,34 @@
       "department": "Marketing",
       "kind": "tasks",
       "first_seen": "2026-12-29"
+    },
+    {
+      "id": "SIG-818",
+      "title": "\"Your activity\": one page with everything someone does in Signal, to filter, use and delete",
+      "description": "Created 30 Dec 2026 on Wolf's yes (plans page comment); for after launch. Watched, finished, Signalled, Noise, Not interested, saved, notes, Ask MAXX, MAXX Synthesis, searches, shares, creators followed or removed. Filter by type, channel, creator, date; a plain total on top; select items for a playlist or MAXX Synthesis; delete anything or turn saving off. Wolf's reason: transparency about viewing habits as a major difference. It sees only what happens in Signal, not in the YouTube app. Raised with it, not agreed yet: a score like a sleep score, and a nudge when someone goes deep into heavy…",
+      "description_chars": 686,
+      "status": "s-todo",
+      "priority": "p-p2",
+      "segment": "Product",
+      "venture": "v-signal",
+      "deadline": "3-0",
+      "deadline_label": "Phase Future",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude+Wolf",
+      "executor": "VULCAN",
+      "executor_list": [
+        "VULCAN"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Products",
+      "kind": "tasks",
+      "first_seen": "2026-12-30"
     },
     {
       "id": "CF-CLOUD-PROBE-PARKED-2027-1",
@@ -15478,6 +15506,34 @@
       "department": "Products",
       "kind": "tasks",
       "first_seen": "2026-12-29"
+    },
+    {
+      "id": "SIG-817",
+      "title": "Suggest a channel from what someone watches in Signal",
+      "description": "Created 30 Dec 2026 on Wolf's yes; not for January. Wolf, 29 Dec 2026 (plans page comment): when someone keeps watching one subject, ask if they want a channel for it, the way YouTube used to show a Bitcoin button. Proposed by Claude: always ask first; one tap makes it; \"No thanks\" stops that subject; an off switch in Settings; on Free, a suggestion past 3 channels can offer Signal+. It can only learn from what is watched and searched in Signal. Still to decide: how often to ask.",
+      "description_chars": 484,
+      "status": "s-todo",
+      "priority": "p-p3",
+      "segment": "Product",
+      "venture": "v-signal",
+      "deadline": "3-0",
+      "deadline_label": "Phase Future",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude+Wolf",
+      "executor": "VULCAN",
+      "executor_list": [
+        "VULCAN"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Products",
+      "kind": "tasks",
+      "first_seen": "2026-12-30"
     },
     {
       "id": "CF-PM5h-3-H",
@@ -32138,6 +32194,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 29, 2026 · 11:58 PM CET",
-  "published_at_iso": "2026-12-29T23:58:55+0100"
+  "published_at": "December 30, 2026 · 12:14 AM CET",
+  "published_at_iso": "2026-12-30T00:14:44+0100"
 }
