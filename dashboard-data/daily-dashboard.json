@@ -5419,6 +5419,34 @@
       "first_seen": "2026-12-29"
     },
     {
+      "id": "SIG-812",
+      "title": "Put the updated Terms of Service on maxxsignal.com",
+      "description": "Created 29 Dec 2026 (Decision 338). Two approved sentences: do not share your sign-in; what \"No limit\" means (final wording: normal use by one person, including your own work). Terms v1.1 is final on disk; the live page still shows 18 October. Must be live before the paywall says \"No limit\". Publishing needs Wolf's yes. Also repeat the \"No limit\" line under the paywall table.",
+      "description_chars": 378,
+      "status": "s-todo",
+      "priority": "p-p1",
+      "segment": "Legal",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude+Wolf",
+      "executor": "THEMIS",
+      "executor_list": [
+        "THEMIS"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Legal",
+      "kind": "tasks",
+      "first_seen": "2026-12-29"
+    },
+    {
       "id": "CAP-0029",
       "title": "ATLAS…",
       "description": "ATLAS — Operations / Chief of Staff (Wave 3, v0.1 spec authored 2026-06-19 — NOT Built/Live). Daily ops coordination, status hygiene, work routing between agents. Full spec: §2.1. Phase 3 · MC L (7-9h) · Wolf ~45m · depends on CAP-0014 v0.2 + 4+ agents live. See §3.",
@@ -31998,6 +32026,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 29, 2026 · 10:42 PM CET",
-  "published_at_iso": "2026-12-29T22:42:25+0100"
+  "published_at": "December 29, 2026 · 11:43 PM CET",
+  "published_at_iso": "2026-12-29T23:43:14+0100"
 }
