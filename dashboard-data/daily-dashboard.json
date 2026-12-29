@@ -5226,7 +5226,7 @@
       "id": "SIG-802",
       "title": "The whole Free experience in the prototype: real Free limits, every upgrade prompt, tested end to end with a Free accou…",
       "description": "Created 28 Dec 2026, attended. Wolf: *\"we need to have the full experience of free Signal as well, fully tested.\"* Today the prototype has a Free view with ad spaces, value cards and lower daily limits, but no upgrade screen and no limits on channels, creators or playlists. Build from the locked limits (Pricing §0.11.1) and the 17-point upgrade map (paywall limits note §8, SIG-238). Checkout stays a labelled stand-in until payments exist. First: Wolf rules what Free may curate. ▶ 28 Dec 2026, attended: Wolf: Free must not be limited compared with YouTube Free. Full review and a proposed new g…",
-      "description_chars": 2801,
+      "description_chars": 2945,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -5443,6 +5443,34 @@
       "autonomy": "Batch",
       "autonomy_reason": "venture-declared",
       "department": "Legal",
+      "kind": "tasks",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "id": "SIG-815",
+      "title": "Mini tours for the new features, and an info button that replays them",
+      "description": "Created 29 Dec 2026 (Wolf, plans page comment): new features such as Ask MAXX need a small info button that opens a short tour; adding a child needs one too. Build on what exists: eight walk-throughs are already written (02_Product/Working/MSIG-UX-TOUR-CONTENT-0001_v0_1_2026-09-15.md: navigation, feed, Watch, My channels, channel builder, Noise, My Signal page, Reclaimed); none is in the prototype yet. Claude proposes new ones for Ask MAXX, MAXX Synthesis, Adding a child, Playlists and folders, Alerts; waits for his yes. Rules already locked: shown once on first visit, 2 to 3 steps, can be re…",
+      "description_chars": 627,
+      "status": "s-todo",
+      "priority": "p-p1",
+      "segment": "Design",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude+Wolf",
+      "executor": "ATHENA",
+      "executor_list": [
+        "ATHENA"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Design",
       "kind": "tasks",
       "first_seen": "2026-12-29"
     },
@@ -11307,6 +11335,34 @@
       "first_seen": "2026-12-29"
     },
     {
+      "id": "SIG-816",
+      "title": "New screenshots for the website tour and the investor deck once round 3 is built",
+      "description": "Created 29 Dec 2026 (Wolf, plans page comment): the new features change the pictures. Replace the images in the website tour and the investor deck, phone and computer, after the screens are final and polished. One set of pictures for the website, the deck and Kickstarter. The deck has a send version: tell Wolf before changing it.",
+      "description_chars": 331,
+      "status": "s-todo",
+      "priority": "p-p2",
+      "segment": "Marketing",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude+Wolf",
+      "executor": "HERMES",
+      "executor_list": [
+        "HERMES"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Marketing",
+      "kind": "tasks",
+      "first_seen": "2026-12-29"
+    },
+    {
       "id": "CF-CLOUD-PROBE-PARKED-2027-1",
       "title": "A one-off cloud diagnostic routine that was spent two weeks ago is still switched on in the scheduler, with i…",
       "description": "A one-off cloud diagnostic routine that was spent two weeks ago is still switched on in the scheduler, with its next fire parked at 2027-01-01. The routine is trig_019Wuy5iWcJJzoSxHDj1oaDU, Wolf's *\"can a cloud routine reach the Mac?\"* probe, created and fired 2026-08-26; surfaced at MC-CLOUDSHIFT-2026-09-09 (2026-09-09, attended, cloud, session 7DMVKQTQ4B) and now recorded under the new _pending_one_offs key in _index/STATUS_SNAPSHOTS/_cloud_lanes.json. The probe is itself the portfolio's one recorded instance of the failure it was built to detect: the scheduler records it SUCCEEDED — fired…",
@@ -15366,6 +15422,62 @@
       "department": "Products",
       "kind": "tasks",
       "first_seen": "2026-11-12"
+    },
+    {
+      "id": "SIG-813",
+      "title": "Signal+ for Work: a separate plan for people who use YouTube for their job",
+      "description": "Created 29 Dec 2026 on Wolf's yes. Wolf, 29 Dec 2026 (plans page comment): later in 2027, a plan with fewer limits and its own price. Who: marketing, competitor watching, research. What to raise: multi-video reports, Ask MAXX, search, alerts, videos on a channel's page. Research first: how many people use YouTube for work (no number yet), what they would pay, one person or a team. Checked: SIG-487 is about an organisation handing curated Signals to its people; this is the plan itself.",
+      "description_chars": 489,
+      "status": "s-todo",
+      "priority": "p-p3",
+      "segment": "Product",
+      "venture": "v-signal",
+      "deadline": "3-0",
+      "deadline_label": "Phase Future",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude+Wolf",
+      "executor": "VULCAN",
+      "executor_list": [
+        "VULCAN"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Products",
+      "kind": "tasks",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "id": "SIG-814",
+      "title": "Signal+ for School: a separate plan for students and universities",
+      "description": "Created 29 Dec 2026 on Wolf's yes. Wolf, 29 Dec 2026 (plans page comment): later in 2027, a plan with fewer limits and its own price. Decide: students alone, or licences bought by a school or university; which limits rise; study extras such as quiz and flashcards; the age rules, because Ask MAXX is off for under-18s today. Checked: SIG-487 covers schools handing curated Signals to pupils; this is the plan itself.",
+      "description_chars": 416,
+      "status": "s-todo",
+      "priority": "p-p3",
+      "segment": "Product",
+      "venture": "v-signal",
+      "deadline": "3-0",
+      "deadline_label": "Phase Future",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude+Wolf",
+      "executor": "VULCAN",
+      "executor_list": [
+        "VULCAN"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Products",
+      "kind": "tasks",
+      "first_seen": "2026-12-29"
     },
     {
       "id": "CF-PM5h-3-H",
@@ -32026,6 +32138,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 29, 2026 · 11:43 PM CET",
-  "published_at_iso": "2026-12-29T23:43:14+0100"
+  "published_at": "December 29, 2026 · 11:58 PM CET",
+  "published_at_iso": "2026-12-29T23:58:55+0100"
 }
