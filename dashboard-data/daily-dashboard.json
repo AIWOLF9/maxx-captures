@@ -4834,7 +4834,7 @@
       "id": "SIG-726",
       "title": "Review every topic's keep-outs and propose a pre-selected set for each…",
       "description": "Created 30 Oct 2026 01:08, attended — Wolf: \"we'll need to review all the keepouts by topic, just to see if there are some that we suggest for each… all people need to do is click to unselect them. We can have suggestions for each.\" Scope: all 19 topics in the onboarding (KEEPOUT_REGISTER in _Inbox/SIGNAL WAITLIST ONBOARDING 8-17-26 V8/Signal Waitlist Responsive.dc.html) and Taxonomy v1.4 §6. Global blocks (BLANKET_ON) and the seven always-protected items stay as they are. Claude's starting recommendation, for Wolf to rule per topic: pre-select noise generously; offer subjects unticked unless…",
-      "description_chars": 847,
+      "description_chars": 1009,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Product",
@@ -5473,6 +5473,34 @@
       "department": "Design",
       "kind": "tasks",
       "first_seen": "2026-12-29"
+    },
+    {
+      "id": "SIG-820",
+      "title": "A creator's page ignores the member's keep-outs",
+      "description": "Found 30 Dec 2026 by reading the code (src/app/api/creator/route.ts, b4c7dfe), after Wolf's example of opening a news channel from a search. The feed and search apply keep-outs; a creator's page shows every playable upload, including the subjects we always block. Proposed: apply them there too, with \"6 kept out\" and a Show button; the always-blocked ones stay hidden. The text on that page already says uploads are filtered. Waits for Wolf's yes. ▶ 30 Dec 2026, 00:27 (Wolf: yes, Decision 340): build with round 3. The creator page document is updated; it had said the page shows raw uploads.",
+      "description_chars": 594,
+      "status": "s-todo",
+      "priority": "p-p1",
+      "segment": "Build",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude",
+      "executor": "VULCAN",
+      "executor_list": [
+        "VULCAN"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Engineering",
+      "kind": "tasks",
+      "first_seen": "2026-12-30"
     },
     {
       "id": "CAP-0029",
@@ -8958,7 +8986,7 @@
       "id": "SIG-296",
       "title": "\"Go Deeper\" re-curation nudge…",
       "description": "Added 2026-07-23 (SIG-239 cascade; seed = SIG-284 §2, Wolf 2026-07-22). Growth/engagement feature (NOT pricing): a calm, user-pull re-curation nudge that invites users to deepen a shallow Signal over time → retention + *earned* upgrade moments (bumping into videos-per-channel / more-channels / daily-refresh levers). Principles from the seed: (1) behavior-triggered first (after N watches from one channel, heavy blocking in an area, new sub-topics on a followed channel); (2) calendar floor second (once after the 3rd session, then ≤ monthly; always dismissible, honor \"don't show again\"); (3) dis…",
-      "description_chars": 1155,
+      "description_chars": 1736,
       "status": "s-todo",
       "priority": "p-p2",
       "segment": "Product",
@@ -11309,8 +11337,8 @@
     {
       "id": "SIG-810",
       "title": "\"Why are you here?\": a small once-a-day version",
-      "description": "Created 29 Dec 2026, overnight. Wolf asked for it back. The July concept (03_Design/Working/mockups/S38_intention-doorway_CONCEPT.html) was marked after launch and has no spec. Claude's proposal in _Working/OVERNIGHT-REVIEW_SIG-802_2026-12-29.md: once a day, one tap or skip, only changes that day's order, never for a child or on a public page. Needs Wolf's yes.",
-      "description_chars": 363,
+      "description": "Created 29 Dec 2026, overnight. Wolf asked for it back. The July concept (03_Design/Working/mockups/S38_intention-doorway_CONCEPT.html) was marked after launch and has no spec. Claude's proposal in _Working/OVERNIGHT-REVIEW_SIG-802_2026-12-29.md: once a day, one tap or skip, only changes that day's order, never for a child or on a public page. Needs Wolf's yes. ▶ 30 Dec 2026, 00:23 (Wolf): yes, Signal will ask why someone came (disconnect, research, work), with a way to click past it. New use: compare the reason with what they then watched (SIG-819). Not said yet: before filming or after laun…",
+      "description_chars": 602,
       "status": "s-todo",
       "priority": "p-p2",
       "segment": "Product",
@@ -11367,6 +11395,34 @@
       "title": "\"Your activity\": one page with everything someone does in Signal, to filter, use and delete",
       "description": "Created 30 Dec 2026 on Wolf's yes (plans page comment); for after launch. Watched, finished, Signalled, Noise, Not interested, saved, notes, Ask MAXX, MAXX Synthesis, searches, shares, creators followed or removed. Filter by type, channel, creator, date; a plain total on top; select items for a playlist or MAXX Synthesis; delete anything or turn saving off. Wolf's reason: transparency about viewing habits as a major difference. It sees only what happens in Signal, not in the YouTube app. Raised with it, not agreed yet: a score like a sleep score, and a nudge when someone goes deep into heavy…",
       "description_chars": 686,
+      "status": "s-todo",
+      "priority": "p-p2",
+      "segment": "Product",
+      "venture": "v-signal",
+      "deadline": "3-0",
+      "deadline_label": "Phase Future",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude+Wolf",
+      "executor": "VULCAN",
+      "executor_list": [
+        "VULCAN"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Products",
+      "kind": "tasks",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "id": "SIG-819",
+      "title": "A score and dashboard for viewing habits, and a gentle nudge",
+      "description": "Created 30 Dec 2026 (Wolf, plans page comment): a number and details like a sleep score, a couple of months after launch, high on that list. Show positive and heavy content, and why someone came against what they watched. Nudge when someone goes deep into heavy content. Name open. Claude: measure against the person's own choices; easy to hide; off switch; no streaks. Decision 37 bans numbers made to be maximised, so record a ruling before design. Words: Wolf's promise about protecting people's minds and focus stands; do not present the score as a measure of someone's mental health. Sees only…",
+      "description_chars": 625,
       "status": "s-todo",
       "priority": "p-p2",
       "segment": "Product",
@@ -32194,6 +32250,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 30, 2026 · 12:14 AM CET",
-  "published_at_iso": "2026-12-30T00:14:44+0100"
+  "published_at": "December 30, 2026 · 12:30 AM CET",
+  "published_at_iso": "2026-12-30T00:30:33+0100"
 }
