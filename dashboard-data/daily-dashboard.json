@@ -5309,8 +5309,8 @@
     {
       "id": "SIG-805",
       "title": "YouTube, everything: features, settings and playlists against ours, with recommendations",
-      "description": "Created 29 Dec 2026. Wolf, 29 Dec: a thorough review by agents, including the settings menu and the newest features. Look only in his account. ▶ 29 Dec 2026, overnight: review written with a recommendation per feature: _Working/OVERNIGHT-REVIEW_SIG-802_2026-12-29.md. Seen on the computer, signed in; the phone app was not seen. Waits for Wolf's reading.",
-      "description_chars": 354,
+      "description": "Created 29 Dec 2026. Wolf, 29 Dec: a thorough review by agents, including the settings menu and the newest features. Look only in his account. ▶ 29 Dec 2026, overnight: review written with a recommendation per feature: _Working/OVERNIGHT-REVIEW_SIG-802_2026-12-29.md. Seen on the computer, signed in; the phone app was not seen. Waits for Wolf's reading. ▶ 29 Dec 2026, evening (Wolf): Mobbin's updated YouTube screens reviewed through its connection: 122 new (92 iPhone, 30 web), from about September. Notes: _Working/YOUTUBE-SCREENS-MOBBIN-UPDATE_SIG-805_2026-12-29.md; images: _Inbox/YouTube scre…",
+      "description_chars": 691,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Product",
@@ -5393,8 +5393,8 @@
     {
       "id": "SIG-808",
       "title": "Transcript shows wrong times in longer videos",
-      "description": "Created 29 Dec 2026, overnight. Live fault. In videos over about five minutes the transcript's times drift: one line shown at 4:40 is at 1:30 by the creator's own chapters. Tapping a line jumps to the wrong place. Ask MAXX's times are right within seconds. Likely fix: make the transcript in short parts, each with its own start time, and check against chapters. First build task after Wolf's review; must be right before filming (16 to 19 Jan).",
-      "description_chars": 445,
+      "description": "Created 29 Dec 2026, overnight. Live fault. In videos over about five minutes the transcript's times drift: one line shown at 4:40 is at 1:30 by the creator's own chapters. Tapping a line jumps to the wrong place. Ask MAXX's times are right within seconds. Likely fix: make the transcript in short parts, each with its own start time, and check against chapters. First build task after Wolf's review; must be right before filming (16 to 19 Jan). ▶ 29 Dec 2026: YouTube now splits its transcript by chapter; chapter times could anchor ours.",
+      "description_chars": 539,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -31998,6 +31998,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 29, 2026 · 9:18 AM CET",
-  "published_at_iso": "2026-12-29T09:18:03+0100"
+  "published_at": "December 29, 2026 · 6:06 PM CET",
+  "published_at_iso": "2026-12-29T18:06:44+0100"
 }
