@@ -5226,7 +5226,7 @@
       "id": "SIG-802",
       "title": "The whole Free experience in the prototype: real Free limits, every upgrade prompt, tested end to end with a Free accou…",
       "description": "Created 28 Dec 2026, attended. Wolf: *\"we need to have the full experience of free Signal as well, fully tested.\"* Today the prototype has a Free view with ad spaces, value cards and lower daily limits, but no upgrade screen and no limits on channels, creators or playlists. Build from the locked limits (Pricing §0.11.1) and the 17-point upgrade map (paywall limits note §8, SIG-238). Checkout stays a labelled stand-in until payments exist. First: Wolf rules what Free may curate. ▶ 28 Dec 2026, attended: Wolf: Free must not be limited compared with YouTube Free. Full review and a proposed new g…",
-      "description_chars": 2399,
+      "description_chars": 2801,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -5310,7 +5310,7 @@
       "id": "SIG-805",
       "title": "YouTube, everything: features, settings and playlists against ours, with recommendations",
       "description": "Created 29 Dec 2026. Wolf, 29 Dec: a thorough review by agents, including the settings menu and the newest features. Look only in his account. ▶ 29 Dec 2026, overnight: review written with a recommendation per feature: _Working/OVERNIGHT-REVIEW_SIG-802_2026-12-29.md. Seen on the computer, signed in; the phone app was not seen. Waits for Wolf's reading. ▶ 29 Dec 2026, evening (Wolf): Mobbin's updated YouTube screens reviewed through its connection: 122 new (92 iPhone, 30 web), from about September. Notes: _Working/YOUTUBE-SCREENS-MOBBIN-UPDATE_SIG-805_2026-12-29.md; images: _Inbox/YouTube scre…",
-      "description_chars": 691,
+      "description_chars": 941,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Product",
@@ -31998,6 +31998,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 29, 2026 · 7:25 PM CET",
-  "published_at_iso": "2026-12-29T19:25:43+0100"
+  "published_at": "December 29, 2026 · 10:42 PM CET",
+  "published_at_iso": "2026-12-29T22:42:25+0100"
 }
