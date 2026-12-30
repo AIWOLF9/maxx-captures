@@ -5226,7 +5226,7 @@
       "id": "SIG-802",
       "title": "The whole Free experience in the prototype: real Free limits, every upgrade prompt, tested end to end with a Free accou…",
       "description": "Created 28 Dec 2026, attended. Wolf: *\"we need to have the full experience of free Signal as well, fully tested.\"* Today the prototype has a Free view with ad spaces, value cards and lower daily limits, but no upgrade screen and no limits on channels, creators or playlists. Build from the locked limits (Pricing §0.11.1) and the 17-point upgrade map (paywall limits note §8, SIG-238). Checkout stays a labelled stand-in until payments exist. First: Wolf rules what Free may curate. ▶ 28 Dec 2026, attended: Wolf: Free must not be limited compared with YouTube Free. Full review and a proposed new g…",
-      "description_chars": 6972,
+      "description_chars": 7084,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -5366,7 +5366,7 @@
       "id": "SIG-807",
       "title": "Setup for a second Signal: a child, work, or another page",
       "description": "Created 29 Dec 2026. Wolf, 29 Dec: what is asked, what is copied from the first Signal, what starts fresh. ▶ 29 Dec 2026, overnight: all three setups are drawn in round 3; what is copied and what starts fresh is in _Working/OVERNIGHT-REVIEW_SIG-802_2026-12-29.md. ▶ 30 Dec 2026, 21:40 (Wolf): after Settings, work on creating channels for a child: easy, with suggestions by age. ▶ 21:50 (Wolf): ready-made channels by age range so parents do little work, plus more child-specific blocks. Three sample sets drawn; the full lists per age are still to be written and reviewed. ▶ 30 Dec 2026, 22:10 (Wol…",
-      "description_chars": 1156,
+      "description_chars": 1694,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Product",
@@ -5394,7 +5394,7 @@
       "id": "SIG-812",
       "title": "Put the updated Terms of Service on maxxsignal.com",
       "description": "Created 29 Dec 2026 (Decision 338). Two approved sentences: do not share your sign-in; what \"No limit\" means (final wording: normal use by one person, including your own work). Terms v1.1 is final on disk; the live page still shows 18 October. Must be live before the paywall says \"No limit\". Publishing needs Wolf's yes. Also repeat the \"No limit\" line under the paywall table. ▶ 30 Dec 2026, midday (Wolf, through Mission Control, _Inbox/FROM-MC_wolf-answers-from-MC-standup_2026-12-30.md): \"Yes, go ahead.\" Not published yet: the Signal chat asks him once before a public change. ▶ 30 Dec 2026: t…",
-      "description_chars": 838,
+      "description_chars": 920,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Legal",
@@ -6178,7 +6178,7 @@
       "id": "SIG-849",
       "title": "Parent runs a child’s Signal: Report, Channels and Rules…",
       "description": "Created 30 Dec 2026, 21:47 (Decision 353). Edit, add and remove channels; answer requests; remove a child’s Signal by typing the name, with reports offered first. Drawn in round 3, not built. ▶ 21:50 (Wolf): what is kept out must be editable. Drawn: \"What stays out for Mia\", opened from the report or Rules. ▶ 30 Dec 2026 (Decision 354): \"Look first\" shows each creator’s followers, videos and why we suggest them; a video sent by a parent pops up and stays on top until watched. ▶ 30 Dec 2026 (Wolf, Decision 354 ⑮): weekends set apart from weekdays is Signal+, for a child’s daily time and for a…",
-      "description_chars": 617,
+      "description_chars": 703,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -6317,8 +6317,8 @@
     {
       "id": "SIG-854",
       "title": "Ideas for a child on the parent’s own page, and Send to Mia first in Share",
-      "description": "Created 30 Dec 2026, 23:45 (Decision 355). A short row near the end of the page: pick one or several, preview, send. Can be hidden.",
-      "description_chars": 131,
+      "description": "Created 30 Dec 2026, 23:45 (Decision 355). A short row near the end of the page: pick one or several, preview, send. Can be hidden. ▶ 31 Dec 2026 (Decision 358): ideas sit at the top of the parent’s page, foldable, with how often; also in Alerts and on the child’s page. Share names each child, or everyone.",
+      "description_chars": 307,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -6373,8 +6373,8 @@
     {
       "id": "SIG-856",
       "title": "Changing or cancelling a plan, with the matched offer",
-      "description": "Created 30 Dec 2026, 23:45 (Decision 355). The locked July design (S22, Brand §9.7.1). Wolf sets the lower price for \"too expensive\".",
-      "description_chars": 133,
+      "description": "Created 30 Dec 2026, 23:45 (Decision 355). The locked July design (S22, Brand §9.7.1). Wolf sets the lower price for \"too expensive\". ▶ 31 Dec 2026 (Decision 358): before cancelling, four cards show everything they would lose.",
+      "description_chars": 226,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -6401,8 +6401,8 @@
     {
       "id": "SIG-857",
       "title": "A parent’s permission box in a child’s setup",
-      "description": "Created 31 Dec 2026 (Decision 356). Says what we keep, what we never do and how to delete it; one tick, kept with the date. Drawn in round 3, waiting for Wolf’s yes. Not built.",
-      "description_chars": 176,
+      "description": "Created 31 Dec 2026 (Decision 356). Says what we keep, what we never do and how to delete it; one tick, kept with the date. Drawn in round 3, waiting for Wolf’s yes. Not built. ▶ 31 Dec 2026 (Decision 358): Wolf: the permission box is fine for now. Ready to build with the child’s setup.",
+      "description_chars": 287,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -33314,6 +33314,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 31, 2026 · 12:18 AM CET",
-  "published_at_iso": "2026-12-31T00:18:16+0100"
+  "published_at": "December 31, 2026 · 12:33 AM CET",
+  "published_at_iso": "2026-12-31T00:33:31+0100"
 }
