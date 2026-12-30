@@ -5226,7 +5226,7 @@
       "id": "SIG-802",
       "title": "The whole Free experience in the prototype: real Free limits, every upgrade prompt, tested end to end with a Free accou…",
       "description": "Created 28 Dec 2026, attended. Wolf: *\"we need to have the full experience of free Signal as well, fully tested.\"* Today the prototype has a Free view with ad spaces, value cards and lower daily limits, but no upgrade screen and no limits on channels, creators or playlists. Build from the locked limits (Pricing §0.11.1) and the 17-point upgrade map (paywall limits note §8, SIG-238). Checkout stays a labelled stand-in until payments exist. First: Wolf rules what Free may curate. ▶ 28 Dec 2026, attended: Wolf: Free must not be limited compared with YouTube Free. Full review and a proposed new g…",
-      "description_chars": 4984,
+      "description_chars": 5627,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -5393,8 +5393,8 @@
     {
       "id": "SIG-812",
       "title": "Put the updated Terms of Service on maxxsignal.com",
-      "description": "Created 29 Dec 2026 (Decision 338). Two approved sentences: do not share your sign-in; what \"No limit\" means (final wording: normal use by one person, including your own work). Terms v1.1 is final on disk; the live page still shows 18 October. Must be live before the paywall says \"No limit\". Publishing needs Wolf's yes. Also repeat the \"No limit\" line under the paywall table. ▶ 30 Dec 2026, midday (Wolf, through Mission Control, _Inbox/FROM-MC_wolf-answers-from-MC-standup_2026-12-30.md): \"Yes, go ahead.\" Not published yet: the Signal chat asks him once before a public change.",
-      "description_chars": 582,
+      "description": "Created 29 Dec 2026 (Decision 338). Two approved sentences: do not share your sign-in; what \"No limit\" means (final wording: normal use by one person, including your own work). Terms v1.1 is final on disk; the live page still shows 18 October. Must be live before the paywall says \"No limit\". Publishing needs Wolf's yes. Also repeat the \"No limit\" line under the paywall table. ▶ 30 Dec 2026, midday (Wolf, through Mission Control, _Inbox/FROM-MC_wolf-answers-from-MC-standup_2026-12-30.md): \"Yes, go ahead.\" Not published yet: the Signal chat asks him once before a public change. ▶ 30 Dec 2026: t…",
+      "description_chars": 709,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Legal",
@@ -32390,6 +32390,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 30, 2026 · 3:40 PM CET",
-  "published_at_iso": "2026-12-30T15:40:45+0100"
+  "published_at": "December 30, 2026 · 3:56 PM CET",
+  "published_at_iso": "2026-12-30T15:56:31+0100"
 }
