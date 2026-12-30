@@ -5673,8 +5673,8 @@
     {
       "id": "SIG-828",
       "title": "Laughs and Music as ready-made channels on the bar",
-      "description": "Created 30 Dec 2026 (Decision 346). Choose creators and keep-outs for Laughs (clean to start) and Music (to watch, with a button to YouTube Music). Local is SIG-134.",
-      "description_chars": 165,
+      "description": "Created 30 Dec 2026 (Decision 346). Choose creators and keep-outs for Laughs (clean to start) and Music (to watch, with a button to YouTube Music). Local is SIG-134. ▶ 30 Dec 2026, 18:58 (Wolf): about laughter, not sophisticated humor: comedians, late-night highlights, memes, compilations, the ridiculous. When life was hard he put on the comedy radio channels in the car, just to laugh. Name options he raised: Funny, MAXX Funny, MAXX Laugh. Claude proposes \"Laughs\" on the bar and \"MAXX Laughs\" on the page, plus \"Just make me laugh\" (five in a row, then stops). Name waits for his yes. ▶ 30 Dec…",
+      "description_chars": 669,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -5731,6 +5731,34 @@
       "title": "Visitor views: a shared link for people who aren't members, and someone else's Signal for members",
       "description": "Created 30 Dec 2026 (Decision 346). Watching needs no account; adding asks them to join and remembers what they tapped. Compare with the public page already live before building.",
       "description_chars": 178,
+      "status": "s-todo",
+      "priority": "p-p1",
+      "segment": "Build",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude",
+      "executor": "VULCAN",
+      "executor_list": [
+        "VULCAN"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Engineering",
+      "kind": "tasks",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "id": "SIG-831",
+      "title": "Make a ready-made channel yours, collect other people's channels inside it, and filter My creators by channel",
+      "description": "Created 30 Dec 2026 (Decision 347). Starts with MAXX Laughs, works for every channel. To settle: whether a collected channel counts toward the 3 own channels on Free. For shows, use the show's own YouTube channel first.",
+      "description_chars": 219,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -9153,8 +9181,8 @@
     {
       "id": "SIG-290",
       "title": "Multi-modal channel tabs + search-the-web (Videos / News / Books / Web / Images)",
-      "description": "Added 2026-07-20 (SIG-273 walkthrough, Wolf -- the Google-tabs subject-hub vision). Channel/subject page gains tabs beyond Videos: News (headlines), Books (SIG-288), Web-search, Images (Arts/reference). Search-the-web: launch = free link-out to Google/Bing (new tab, $0); post-launch = in-app via Gemini API (metered Signal+ feature, like transcripts/summaries) or cheaper AI-search (Brave/Exa/Tavily). Social tabs (X/IG/TikTok) = search-link only (API cost/terms). The taxonomy node is the spine assembling all modalities per subject. This IS Signal+ Spaces (SIG-278) fleshed out.",
-      "description_chars": 581,
+      "description": "Added 2026-07-20 (SIG-273 walkthrough, Wolf -- the Google-tabs subject-hub vision). Channel/subject page gains tabs beyond Videos: News (headlines), Books (SIG-288), Web-search, Images (Arts/reference). Search-the-web: launch = free link-out to Google/Bing (new tab, $0); post-launch = in-app via Gemini API (metered Signal+ feature, like transcripts/summaries) or cheaper AI-search (Brave/Exa/Tavily). Social tabs (X/IG/TikTok) = search-link only (API cost/terms). The taxonomy node is the spine assembling all modalities per subject. This IS Signal+ Spaces (SIG-278) fleshed out. ▶ 30 Dec 2026, 19…",
+      "description_chars": 822,
       "status": "s-todo",
       "priority": "p-p2",
       "segment": "Product",
@@ -10246,7 +10274,7 @@
       "id": "SIG-488",
       "title": "The curation engine becomes an aggregation engine…",
       "description": "Created 2026-09-22, attended. Wolf's framing: today YouTube; the direction is one place per subject pulling from X, TikTok, Snapchat, Instagram, news, the web and books — *“one place that aggregates everything that I want to see about a subject matter.”* He notes we went down this path a couple of months ago and it was never written down. It is now. 💰 AND THE BUSINESS MODEL INSIDE IT: a curator builds a serious corpus on a subject, makes it private and charges a membership — the way YouTube and X already let creators run paid memberships — and Signal takes a small piece. That turns the curati…",
-      "description_chars": 1016,
+      "description_chars": 1161,
       "status": "s-todo",
       "priority": "p-p2",
       "segment": "Product",
@@ -32530,6 +32558,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 30, 2026 · 6:58 PM CET",
-  "published_at_iso": "2026-12-30T18:58:47+0100"
+  "published_at": "December 30, 2026 · 7:14 PM CET",
+  "published_at_iso": "2026-12-30T19:14:03+0100"
 }
