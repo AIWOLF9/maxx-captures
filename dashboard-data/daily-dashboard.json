@@ -5674,7 +5674,7 @@
       "id": "SIG-828",
       "title": "Laughs and Music as ready-made channels on the bar",
       "description": "Created 30 Dec 2026 (Decision 346). Choose creators and keep-outs for Laughs (clean to start) and Music (to watch, with a button to YouTube Music). Local is SIG-134. ▶ 30 Dec 2026, 18:58 (Wolf): about laughter, not sophisticated humor: comedians, late-night highlights, memes, compilations, the ridiculous. When life was hard he put on the comedy radio channels in the car, just to laugh. Name options he raised: Funny, MAXX Funny, MAXX Laugh. Claude proposes \"Laughs\" on the bar and \"MAXX Laughs\" on the page, plus \"Just make me laugh\" (five in a row, then stops). Name waits for his yes. ▶ 30 Dec…",
-      "description_chars": 669,
+      "description_chars": 828,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -5772,6 +5772,34 @@
       "created": null,
       "zone": "open",
       "owner": "Claude",
+      "executor": "VULCAN",
+      "executor_list": [
+        "VULCAN"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Engineering",
+      "kind": "tasks",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "id": "SIG-832",
+      "title": "Keep-outs must not silently block a creator someone chose",
+      "description": "Created 30 Dec 2026, 19:18. Wolf asked whether Jimmy Fallon would be blocked if he keeps politics out. Checked in the live code (src/lib/engine/match.ts, feed.ts, b4c7dfe): yes, following a creator gives no exception; words such as \"trump\" in the title, description or tags block the video, and nothing in the feed says so. Proposed and drawn: ask when the creator is added; the answer covers that creator in that channel only; show \"kept out today\" with a way to let the creator in; never for what is always blocked or a child's keep-outs.  ▶ 30 Dec 2026, 19:26 (Wolf, Decision 348): yes, and also…",
+      "description_chars": 795,
+      "status": "s-todo",
+      "priority": "p-p1",
+      "segment": "Build",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude+Wolf",
       "executor": "VULCAN",
       "executor_list": [
         "VULCAN"
@@ -9182,7 +9210,7 @@
       "id": "SIG-290",
       "title": "Multi-modal channel tabs + search-the-web (Videos / News / Books / Web / Images)",
       "description": "Added 2026-07-20 (SIG-273 walkthrough, Wolf -- the Google-tabs subject-hub vision). Channel/subject page gains tabs beyond Videos: News (headlines), Books (SIG-288), Web-search, Images (Arts/reference). Search-the-web: launch = free link-out to Google/Bing (new tab, $0); post-launch = in-app via Gemini API (metered Signal+ feature, like transcripts/summaries) or cheaper AI-search (Brave/Exa/Tavily). Social tabs (X/IG/TikTok) = search-link only (API cost/terms). The taxonomy node is the spine assembling all modalities per subject. This IS Signal+ Spaces (SIG-278) fleshed out. ▶ 30 Dec 2026, 19…",
-      "description_chars": 822,
+      "description_chars": 1053,
       "status": "s-todo",
       "priority": "p-p2",
       "segment": "Product",
@@ -11723,6 +11751,34 @@
       "autonomy": "Batch",
       "autonomy_reason": "venture-declared",
       "department": "Products",
+      "kind": "tasks",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "id": "SIG-833",
+      "title": "Only the story you want: the stories inside a news roundup, with times",
+      "description": "Created 30 Dec 2026, 19:18. From Wolf: a ten-minute news podcast covers three or four stories and he wants one. Drawn: stories with times, the one that fits a member's channels lit, \"Play only mine\" starts and stops there. Creator chapters first; MAXX only when there are none (AI cost). Waits for his view.",
+      "description_chars": 307,
+      "status": "s-todo",
+      "priority": "p-p2",
+      "segment": "Build",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude+Wolf",
+      "executor": "VULCAN",
+      "executor_list": [
+        "VULCAN"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Engineering",
       "kind": "tasks",
       "first_seen": "2026-12-30"
     },
@@ -32558,6 +32614,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 30, 2026 · 7:14 PM CET",
-  "published_at_iso": "2026-12-30T19:14:03+0100"
+  "published_at": "December 30, 2026 · 7:29 PM CET",
+  "published_at_iso": "2026-12-30T19:29:18+0100"
 }
