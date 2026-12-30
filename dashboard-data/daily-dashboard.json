@@ -1894,7 +1894,7 @@
       "id": "SIG-247",
       "title": "\"Connect YouTube\"…",
       "description": "Added 2026-07-11 (SIG-229, Wolf). Elevate the locked Settings→Connected accounts (#23) into a real feature: OAuth-connect YouTube → import subscriptions (→ follow those creators in Signal) + user-created playlists (→ Saved / channel seeds). VERIFIED (Data API v3): subscriptions.list?mine=true ✅ · playlists.list?mine=true user-created ✅ · liked videos = restricted/unreliable ⚠️ · watch history + watch later = deprecated ~2016, NOT available ❌. Kills the #1 switch-back reason (\"don't miss anything\"). Placement: Settings Connected accounts + onboarding import step + optional rail entry under YOU…",
-      "description_chars": 3504,
+      "description_chars": 3733,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Product",
@@ -5814,7 +5814,7 @@
       "id": "SIG-835",
       "title": "Music channel: bring YouTube Music playlists over, pick artists, search only music",
       "description": "Created 30 Dec 2026, 20:04 (Wolf). Normal channel template plus: first-visit card to choose playlists, artists row, moods as topics, music search with Add. Only you by default; private playlists stay private. Findings and limits: last section of _Working/YOUTUBE-SCREENS-MOBBIN-UPDATE_SIG-805_2026-12-29.md. No background play: YouTube forbids it. Open for Wolf: playlists inside Music on Free. ▶ 30 Dec 2026, 20:22 (Wolf): playlists towards the top. Redrawn with his real playlists: Listen again, My playlists, Playlists I follow, artists, Long plays, videos. Signal must sort music from the rest,…",
-      "description_chars": 1125,
+      "description_chars": 1219,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -5842,7 +5842,7 @@
       "id": "SIG-836",
       "title": "Go further: a button people will find, with a box to type anything",
       "description": "Created 30 Dec 2026, 20:07 (Wolf). His words in short: nobody will reach it at the bottom; put it in search and near Personalize; fixed choices limit people; let them type, with suggestions like search. Drawn in round 3: button beside Personalize on every channel, at the top of search results, and at the end of a channel. One window: type box, ideas that change as you type, then Wikipedia, News, Books or Web. Opens exactly the words in the box. My additions, not ruled: the button under every video (opens below the player, never over it), and off in a child's Signal. Name is still open. ▶ 30 D…",
-      "description_chars": 819,
+      "description_chars": 985,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -5981,8 +5981,8 @@
     {
       "id": "SIG-842",
       "title": "Suggested playlists, in Music and in every channel",
-      "description": "Created 30 Dec 2026 (Wolf). One row, with the reason (“You follow Slow Miles”), Add, and Hide. Look first at playlists made by creators the person follows, because that is cheap to read; search YouTube second. Past the keep-outs.",
-      "description_chars": 229,
+      "description": "Created 30 Dec 2026 (Wolf). One row, with the reason (“You follow Slow Miles”), Add, and Hide. Look first at playlists made by creators the person follows, because that is cheap to read; search YouTube second. Past the keep-outs. ▶ 30 Dec 2026, 21:08 (Wolf, Decision 352): also on each channel’s playlists page; select several, one folder for all.",
+      "description_chars": 347,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -6058,6 +6058,34 @@
       ],
       "autonomy": "Batch",
       "autonomy_reason": "venture-declared",
+      "department": "Engineering",
+      "kind": "tasks",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "id": "SIG-845",
+      "title": "Pick the service that finds news and web pages for Go further",
+      "description": "Created 30 Dec 2026, 21:08. Google’s closes 1 Jan 2027. Brave lists $5 per 1,000 searches with news included, and $5 free credit a month. Wikipedia and book lookups need separate free services, to be confirmed. The same service could feed written news into the News and Local channels. Needs Wolf’s yes: new account and spending. Check the terms on showing and keeping results first.",
+      "description_chars": 383,
+      "status": "s-todo",
+      "priority": "p-p1",
+      "segment": "Build",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Wolf",
+      "executor": "Wolf",
+      "executor_list": [
+        "Wolf"
+      ],
+      "autonomy": "Wolf",
+      "autonomy_reason": "sole-wolf-owner",
       "department": "Engineering",
       "kind": "tasks",
       "first_seen": "2026-12-30"
@@ -32922,6 +32950,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 30, 2026 · 9:00 PM CET",
-  "published_at_iso": "2026-12-30T21:00:36+0100"
+  "published_at": "December 30, 2026 · 9:15 PM CET",
+  "published_at_iso": "2026-12-30T21:15:50+0100"
 }
