@@ -5813,8 +5813,8 @@
     {
       "id": "SIG-835",
       "title": "Music channel: bring YouTube Music playlists over, pick artists, search only music",
-      "description": "Created 30 Dec 2026, 20:04 (Wolf). Normal channel template plus: first-visit card to choose playlists, artists row, moods as topics, music search with Add. Only you by default; private playlists stay private. Findings and limits: last section of _Working/YOUTUBE-SCREENS-MOBBIN-UPDATE_SIG-805_2026-12-29.md. No background play: YouTube forbids it. Open for Wolf: playlists inside Music on Free.",
-      "description_chars": 394,
+      "description": "Created 30 Dec 2026, 20:04 (Wolf). Normal channel template plus: first-visit card to choose playlists, artists row, moods as topics, music search with Add. Only you by default; private playlists stay private. Findings and limits: last section of _Working/YOUTUBE-SCREENS-MOBBIN-UPDATE_SIG-805_2026-12-29.md. No background play: YouTube forbids it. Open for Wolf: playlists inside Music on Free. ▶ 30 Dec 2026, 20:22 (Wolf): playlists towards the top. Redrawn with his real playlists: Listen again, My playlists, Playlists I follow, artists, Long plays, videos. Signal must sort music from the rest,…",
+      "description_chars": 691,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -5843,6 +5843,34 @@
       "title": "Go further: a button people will find, with a box to type anything",
       "description": "Created 30 Dec 2026, 20:07 (Wolf). His words in short: nobody will reach it at the bottom; put it in search and near Personalize; fixed choices limit people; let them type, with suggestions like search. Drawn in round 3: button beside Personalize on every channel, at the top of search results, and at the end of a channel. One window: type box, ideas that change as you type, then Wikipedia, News, Books or Web. Opens exactly the words in the box. My additions, not ruled: the button under every video (opens below the player, never over it), and off in a child's Signal. Name is still open.",
       "description_chars": 592,
+      "status": "s-todo",
+      "priority": "p-p1",
+      "segment": "Build",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude+Wolf",
+      "executor": "VULCAN",
+      "executor_list": [
+        "VULCAN"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Engineering",
+      "kind": "tasks",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "id": "SIG-837",
+      "title": "A playlist plays straight through, with Repeat and Shuffle",
+      "description": "Created 30 Dec 2026, 20:22 (from Wolf’s note). Today the live app stops after each video in a playlist and asks. His point: people play playlists so the music doesn’t stop. It plays only the playlist the person chose, then stops, never on into something else. Open for Wolf: every playlist, or only in Music.",
+      "description_chars": 308,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -32698,6 +32726,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 30, 2026 · 8:14 PM CET",
-  "published_at_iso": "2026-12-30T20:14:57+0100"
+  "published_at": "December 30, 2026 · 8:30 PM CET",
+  "published_at_iso": "2026-12-30T20:30:13+0100"
 }
