@@ -5226,7 +5226,7 @@
       "id": "SIG-802",
       "title": "The whole Free experience in the prototype: real Free limits, every upgrade prompt, tested end to end with a Free accou…",
       "description": "Created 28 Dec 2026, attended. Wolf: *\"we need to have the full experience of free Signal as well, fully tested.\"* Today the prototype has a Free view with ad spaces, value cards and lower daily limits, but no upgrade screen and no limits on channels, creators or playlists. Build from the locked limits (Pricing §0.11.1) and the 17-point upgrade map (paywall limits note §8, SIG-238). Checkout stays a labelled stand-in until payments exist. First: Wolf rules what Free may curate. ▶ 28 Dec 2026, attended: Wolf: Free must not be limited compared with YouTube Free. Full review and a proposed new g…",
-      "description_chars": 5956,
+      "description_chars": 6139,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -5533,8 +5533,8 @@
     {
       "id": "SIG-823",
       "title": "One story, many videos: one card in the feed instead of six",
-      "description": "Created 30 Dec 2026 (Decision 342). Groups videos on the same story, says which to start with and why, opens the rest in place. \"What’s going on?\" compares them (Signal+, first free); it needs the same reading of several videos as MAXX Synthesis, so build after or with it. Test on real news videos: facts, disputes and guesses must be sorted right. ▶ 30 Dec 2026, 17:46: \"The whole story\" view added, from Wolf's YouTube screenshots (_Working/YOUTUBE-SCREENS-MOBBIN-UPDATE_SIG-805_2026-12-29.md). It opens under the player, never over it, and it ends. Waits for his yes.",
-      "description_chars": 571,
+      "description": "Created 30 Dec 2026 (Decision 342). Groups videos on the same story, says which to start with and why, opens the rest in place. \"What’s going on?\" compares them (Signal+, first free); it needs the same reading of several videos as MAXX Synthesis, so build after or with it. Test on real news videos: facts, disputes and guesses must be sorted right. ▶ 30 Dec 2026, 17:46: \"The whole story\" view added, from Wolf's YouTube screenshots (_Working/YOUTUBE-SCREENS-MOBBIN-UPDATE_SIG-805_2026-12-29.md). It opens under the player, never over it, and it ends. Waits for his yes. ▶ 30 Dec 2026, 18:02 (Wolf,…",
+      "description_chars": 845,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -5591,6 +5591,34 @@
       "title": "Locked channels, Follow without choosing a channel, and what a child can open",
       "description": "Created 30 Dec 2026 (Decision 342). The switch for other creators, the warning when a locked channel is empty, suggestions with Follow and Not for me, follow creators while adding videos, and the parent’s choices for one video or a playlist. The child part goes with SIG-585.",
       "description_chars": 275,
+      "status": "s-todo",
+      "priority": "p-p1",
+      "segment": "Build",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude",
+      "executor": "VULCAN",
+      "executor_list": [
+        "VULCAN"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Engineering",
+      "kind": "tasks",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "id": "SIG-826",
+      "title": "Add a playlist or a channel from someone else's Signal, kept up to date",
+      "description": "Created 30 Dec 2026 (Decision 345). Shows who made it, with a link to their Signal page; updates when they change it; choose where it goes. My playlists is free; a folder or a channel is Signal+. Build with playlists and folders. To settle in the build: what the member sees if the owner deletes it or makes it private.",
+      "description_chars": 319,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -13914,8 +13942,8 @@
     {
       "id": "SIG-134",
       "title": "MAXX Signal Local (geo/contextual)",
-      "description": "Spec the MAXX Signal Local premium geo/contextual surface. ▶ 30 Dec 2026, 17:44 (Wolf, comment on the round 3 screens): wants a Local channel: local news, weather and other parts of city life, from someone's state or ZIP code, drawing on his earlier city venture. Later, not January. Claude proposes: a normal channel called Local; the person types a city or ZIP, optional, never tracked by location; begin with the YouTube channels of local TV stations and the city; weather from the National Weather Service. Not ruled.",
-      "description_chars": 521,
+      "description": "Spec the MAXX Signal Local premium geo/contextual surface. ▶ 30 Dec 2026, 17:44 (Wolf, comment on the round 3 screens): wants a Local channel: local news, weather and other parts of city life, from someone's state or ZIP code, drawing on his earlier city venture. Later, not January. Claude proposes: a normal channel called Local; the person types a city or ZIP, optional, never tracked by location; begin with the YouTube channels of local TV stations and the city; weather from the National Weather Service. Not ruled. ▶ 30 Dec 2026, 18:02 (Wolf): \"super important, easy for us to do\". To discuss…",
+      "description_chars": 739,
       "status": "s-todo",
       "priority": "p-p3",
       "segment": "Product",
@@ -32390,6 +32418,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 30, 2026 · 5:57 PM CET",
-  "published_at_iso": "2026-12-30T17:57:54+0100"
+  "published_at": "December 30, 2026 · 6:13 PM CET",
+  "published_at_iso": "2026-12-30T18:13:08+0100"
 }
