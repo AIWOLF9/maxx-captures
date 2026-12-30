@@ -1894,7 +1894,7 @@
       "id": "SIG-247",
       "title": "\"Connect YouTube\"…",
       "description": "Added 2026-07-11 (SIG-229, Wolf). Elevate the locked Settings→Connected accounts (#23) into a real feature: OAuth-connect YouTube → import subscriptions (→ follow those creators in Signal) + user-created playlists (→ Saved / channel seeds). VERIFIED (Data API v3): subscriptions.list?mine=true ✅ · playlists.list?mine=true user-created ✅ · liked videos = restricted/unreliable ⚠️ · watch history + watch later = deprecated ~2016, NOT available ❌. Kills the #1 switch-back reason (\"don't miss anything\"). Placement: Settings Connected accounts + onboarding import step + optional rail entry under YOU…",
-      "description_chars": 2799,
+      "description_chars": 3093,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Product",
@@ -5226,7 +5226,7 @@
       "id": "SIG-802",
       "title": "The whole Free experience in the prototype: real Free limits, every upgrade prompt, tested end to end with a Free accou…",
       "description": "Created 28 Dec 2026, attended. Wolf: *\"we need to have the full experience of free Signal as well, fully tested.\"* Today the prototype has a Free view with ad spaces, value cards and lower daily limits, but no upgrade screen and no limits on channels, creators or playlists. Build from the locked limits (Pricing §0.11.1) and the 17-point upgrade map (paywall limits note §8, SIG-238). Checkout stays a labelled stand-in until payments exist. First: Wolf rules what Free may curate. ▶ 28 Dec 2026, attended: Wolf: Free must not be limited compared with YouTube Free. Full review and a proposed new g…",
-      "description_chars": 3447,
+      "description_chars": 4135,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -5254,7 +5254,7 @@
       "id": "SIG-803",
       "title": "What Signal adds beyond YouTube: one comparison, feature by feature, to win Google's approval and to test every screen…",
       "description": "Created 28 Dec 2026, attended. Wolf: *\"here's all these new capabilities and features that are beyond what YouTube provides that adds a lot of value.\"* YouTube's rule (developer policies III.I.1, updated 6 Nov 2026): an app may not copy its core experience unless it adds significant independent value. Output: a table of what is ours, what is YouTube's, and the evidence; screens that look too much like YouTube; whether Sparks (SIG-276) and the value cards (SIG-303) must move up; the request text for more daily searches (SIG-265). Do it together with the YouTube walk-through (SIG-799). Also her…",
-      "description_chars": 2211,
+      "description_chars": 2873,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Product",
@@ -5393,8 +5393,8 @@
     {
       "id": "SIG-811",
       "title": "HubSpot card payment failed: pay the $10 invoice before 8 January",
-      "description": "Created 29 Dec 2026, unattended stand-up (read in Gmail; no open task held it). HubSpot emailed at 00:14 UTC that invoice 890808100 for $10.00 was declined on the card ending 5981. If it is not paid before 8 January 2027, the account is suspended that day and at risk of termination. HubSpot holds the support@ inbox, the contacts, the website forms and the booking link. Wolf only: open HubSpot directly, Account and Billing, then retry the payment or change the card. Done when HubSpot shows the invoice paid.",
-      "description_chars": 511,
+      "description": "Created 29 Dec 2026, unattended stand-up (read in Gmail; no open task held it). HubSpot emailed at 00:14 UTC that invoice 890808100 for $10.00 was declined on the card ending 5981. If it is not paid before 8 January 2027, the account is suspended that day and at risk of termination. HubSpot holds the support@ inbox, the contacts, the website forms and the booking link. Wolf only: open HubSpot directly, Account and Billing, then retry the payment or change the card. Done when HubSpot shows the invoice paid. ▶ 30 Dec 2026, unattended stand-up — looks paid: HubSpot sent a receipt on 29 Dec 09:34…",
+      "description_chars": 881,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Ops",
@@ -11337,8 +11337,8 @@
     {
       "id": "SIG-809",
       "title": "YouTube's logo size rule: check every screen that shows it",
-      "description": "Created 29 Dec 2026, overnight. YouTube's branding rules dated 15 Dec 2026 ask for a logo at least 20 pixels tall and an icon at least 12. Check the prototype and fix what is smaller.",
-      "description_chars": 183,
+      "description": "Created 29 Dec 2026, overnight. YouTube's branding rules dated 15 Dec 2026 ask for a logo at least 20 pixels tall and an icon at least 12. Check the prototype and fix what is smaller. ▶ 30 Dec 2026, unattended stand-up — overnight finding attached (_Inbox/overnight-findings/2026-12-30/, A3): the sizes are right (20 and 12 pixels, dated 15 Dec 2026), but size is not the whole rule. Also check: which mark (the finding suggests the developed-with-YouTube logo, because all our videos come from YouTube), that it shows on every screen with YouTube content, that it is clickable, that its colours are…",
+      "description_chars": 768,
       "status": "s-todo",
       "priority": "p-p2",
       "segment": "Build",
@@ -32278,6 +32278,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 30, 2026 · 1:17 AM CET",
-  "published_at_iso": "2026-12-30T01:17:38+0100"
+  "published_at": "December 30, 2026 · 9:22 AM CET",
+  "published_at_iso": "2026-12-30T09:22:01+0100"
 }
