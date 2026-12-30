@@ -1950,7 +1950,7 @@
       "id": "SIG-265",
       "title": "Google YouTube search limit…",
       "description": "Added 2026-07-15 (SIG-259). The ~100 search.list calls/day cap (separate bucket since 1 Jun 2026, no longer purchasable with units) is stated on two Google pages dated 2026-06-01 and 2026-06-24 — and contradicted by Google's own Quota Calculator (stale, 2026-04-28). Every seeding-cadence number in the new architecture rests on it. The architecture holds either way (only the re-seed cadence retunes) but the number must be confirmed before locking. Ask Google directly at audit contact; also ask whether the search bucket can be raised at all, since units no longer govern it and the docs don't sa…",
-      "description_chars": 2436,
+      "description_chars": 2643,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Product",
@@ -5226,7 +5226,7 @@
       "id": "SIG-802",
       "title": "The whole Free experience in the prototype: real Free limits, every upgrade prompt, tested end to end with a Free accou…",
       "description": "Created 28 Dec 2026, attended. Wolf: *\"we need to have the full experience of free Signal as well, fully tested.\"* Today the prototype has a Free view with ad spaces, value cards and lower daily limits, but no upgrade screen and no limits on channels, creators or playlists. Build from the locked limits (Pricing §0.11.1) and the 17-point upgrade map (paywall limits note §8, SIG-238). Checkout stays a labelled stand-in until payments exist. First: Wolf rules what Free may curate. ▶ 28 Dec 2026, attended: Wolf: Free must not be limited compared with YouTube Free. Full review and a proposed new g…",
-      "description_chars": 4745,
+      "description_chars": 4984,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -5254,7 +5254,7 @@
       "id": "SIG-803",
       "title": "What Signal adds beyond YouTube: one comparison, feature by feature, to win Google's approval and to test every screen…",
       "description": "Created 28 Dec 2026, attended. Wolf: *\"here's all these new capabilities and features that are beyond what YouTube provides that adds a lot of value.\"* YouTube's rule (developer policies III.I.1, updated 6 Nov 2026): an app may not copy its core experience unless it adds significant independent value. Output: a table of what is ours, what is YouTube's, and the evidence; screens that look too much like YouTube; whether Sparks (SIG-276) and the value cards (SIG-303) must move up; the request text for more daily searches (SIG-265). Do it together with the YouTube walk-through (SIG-799). Also her…",
-      "description_chars": 3260,
+      "description_chars": 3396,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Product",
@@ -32390,6 +32390,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 30, 2026 · 3:09 PM CET",
-  "published_at_iso": "2026-12-30T15:09:55+0100"
+  "published_at": "December 30, 2026 · 3:40 PM CET",
+  "published_at_iso": "2026-12-30T15:40:45+0100"
 }
