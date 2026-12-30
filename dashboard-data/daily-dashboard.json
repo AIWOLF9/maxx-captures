@@ -5226,7 +5226,7 @@
       "id": "SIG-802",
       "title": "The whole Free experience in the prototype: real Free limits, every upgrade prompt, tested end to end with a Free accou…",
       "description": "Created 28 Dec 2026, attended. Wolf: *\"we need to have the full experience of free Signal as well, fully tested.\"* Today the prototype has a Free view with ad spaces, value cards and lower daily limits, but no upgrade screen and no limits on channels, creators or playlists. Build from the locked limits (Pricing §0.11.1) and the 17-point upgrade map (paywall limits note §8, SIG-238). Checkout stays a labelled stand-in until payments exist. First: Wolf rules what Free may curate. ▶ 28 Dec 2026, attended: Wolf: Free must not be limited compared with YouTube Free. Full review and a proposed new g…",
-      "description_chars": 5627,
+      "description_chars": 5956,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -5533,8 +5533,8 @@
     {
       "id": "SIG-823",
       "title": "One story, many videos: one card in the feed instead of six",
-      "description": "Created 30 Dec 2026 (Decision 342). Groups videos on the same story, says which to start with and why, opens the rest in place. \"What’s going on?\" compares them (Signal+, first free); it needs the same reading of several videos as MAXX Synthesis, so build after or with it. Test on real news videos: facts, disputes and guesses must be sorted right.",
-      "description_chars": 349,
+      "description": "Created 30 Dec 2026 (Decision 342). Groups videos on the same story, says which to start with and why, opens the rest in place. \"What’s going on?\" compares them (Signal+, first free); it needs the same reading of several videos as MAXX Synthesis, so build after or with it. Test on real news videos: facts, disputes and guesses must be sorted right. ▶ 30 Dec 2026, 17:46: \"The whole story\" view added, from Wolf's YouTube screenshots (_Working/YOUTUBE-SCREENS-MOBBIN-UPDATE_SIG-805_2026-12-29.md). It opens under the player, never over it, and it ends. Waits for his yes.",
+      "description_chars": 571,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -13914,8 +13914,8 @@
     {
       "id": "SIG-134",
       "title": "MAXX Signal Local (geo/contextual)",
-      "description": "Spec the MAXX Signal Local premium geo/contextual surface.",
-      "description_chars": 58,
+      "description": "Spec the MAXX Signal Local premium geo/contextual surface. ▶ 30 Dec 2026, 17:44 (Wolf, comment on the round 3 screens): wants a Local channel: local news, weather and other parts of city life, from someone's state or ZIP code, drawing on his earlier city venture. Later, not January. Claude proposes: a normal channel called Local; the person types a city or ZIP, optional, never tracked by location; begin with the YouTube channels of local TV stations and the city; weather from the National Weather Service. Not ruled.",
+      "description_chars": 521,
       "status": "s-todo",
       "priority": "p-p3",
       "segment": "Product",
@@ -14222,8 +14222,8 @@
     {
       "id": "SIG-145",
       "title": "Hurricane / disaster local alerts",
-      "description": "Spec local disaster-alert surface (couples to MAXX Signal Local).",
-      "description_chars": 65,
+      "description": "Spec local disaster-alert surface (couples to MAXX Signal Local). ▶ 30 Dec 2026: Wolf raised hurricanes, tornadoes and disasters again. Claude: always point to official alerts; never be the only warning someone relies on.",
+      "description_chars": 221,
       "status": "s-todo",
       "priority": "p-p3",
       "segment": "Product",
@@ -32390,6 +32390,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 30, 2026 · 3:56 PM CET",
-  "published_at_iso": "2026-12-30T15:56:31+0100"
+  "published_at": "December 30, 2026 · 5:57 PM CET",
+  "published_at_iso": "2026-12-30T17:57:54+0100"
 }
