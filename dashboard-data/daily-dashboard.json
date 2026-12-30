@@ -5226,7 +5226,7 @@
       "id": "SIG-802",
       "title": "The whole Free experience in the prototype: real Free limits, every upgrade prompt, tested end to end with a Free accou…",
       "description": "Created 28 Dec 2026, attended. Wolf: *\"we need to have the full experience of free Signal as well, fully tested.\"* Today the prototype has a Free view with ad spaces, value cards and lower daily limits, but no upgrade screen and no limits on channels, creators or playlists. Build from the locked limits (Pricing §0.11.1) and the 17-point upgrade map (paywall limits note §8, SIG-238). Checkout stays a labelled stand-in until payments exist. First: Wolf rules what Free may curate. ▶ 28 Dec 2026, attended: Wolf: Free must not be limited compared with YouTube Free. Full review and a proposed new g…",
-      "description_chars": 3344,
+      "description_chars": 3447,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -5254,7 +5254,7 @@
       "id": "SIG-803",
       "title": "What Signal adds beyond YouTube: one comparison, feature by feature, to win Google's approval and to test every screen…",
       "description": "Created 28 Dec 2026, attended. Wolf: *\"here's all these new capabilities and features that are beyond what YouTube provides that adds a lot of value.\"* YouTube's rule (developer policies III.I.1, updated 6 Nov 2026): an app may not copy its core experience unless it adds significant independent value. Output: a table of what is ours, what is YouTube's, and the evidence; screens that look too much like YouTube; whether Sparks (SIG-276) and the value cards (SIG-303) must move up; the request text for more daily searches (SIG-265). Do it together with the YouTube walk-through (SIG-799). Also her…",
-      "description_chars": 1748,
+      "description_chars": 2211,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Product",
@@ -5499,6 +5499,34 @@
       "autonomy": "Batch",
       "autonomy_reason": "venture-declared",
       "department": "Engineering",
+      "kind": "tasks",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "id": "SIG-821",
+      "title": "Search suggestions: help people say what they mean before they search",
+      "description": "Created 30 Dec 2026, 01:06 (Wolf). One general word, such as Bitcoin, brings general results, like a weak question to an AI. A Suggestions button in the search box offers what people may mean, and a small explanation or demo. Wolf: also move recent searches to the top, because he uses them to get back to the same comedians. Drawn as \"Search suggestions\" in round 3. Added by Claude: kind of video (short, detailed, expert, newest), the exact words shown before searching, \"Did you mean\" on broad results, and an offer to put a creator searched often into a channel. For the build: YouTube already…",
+      "description_chars": 1346,
+      "status": "s-todo",
+      "priority": "p-p1",
+      "segment": "Product",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude+Wolf",
+      "executor": "VULCAN",
+      "executor_list": [
+        "VULCAN"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Products",
       "kind": "tasks",
       "first_seen": "2026-12-30"
     },
@@ -11365,8 +11393,8 @@
     {
       "id": "SIG-816",
       "title": "New screenshots for the website tour and the investor deck once round 3 is built",
-      "description": "Created 29 Dec 2026 (Wolf, plans page comment): the new features change the pictures. Replace the images in the website tour and the investor deck, phone and computer, after the screens are final and polished. One set of pictures for the website, the deck and Kickstarter. The deck has a send version: tell Wolf before changing it.",
-      "description_chars": 331,
+      "description": "Created 29 Dec 2026 (Wolf, plans page comment): the new features change the pictures. Replace the images in the website tour and the investor deck, phone and computer, after the screens are final and polished. One set of pictures for the website, the deck and Kickstarter. The deck has a send version: tell Wolf before changing it. ▶ 30 Dec 2026, 01:16 (Wolf): review the messages too, not only the pictures, from the ranked list in SIG-803.",
+      "description_chars": 441,
       "status": "s-todo",
       "priority": "p-p2",
       "segment": "Marketing",
@@ -32250,6 +32278,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 30, 2026 · 12:46 AM CET",
-  "published_at_iso": "2026-12-30T00:46:41+0100"
+  "published_at": "December 30, 2026 · 1:17 AM CET",
+  "published_at_iso": "2026-12-30T01:17:38+0100"
 }
