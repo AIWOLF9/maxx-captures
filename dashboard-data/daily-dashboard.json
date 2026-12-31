@@ -5226,7 +5226,7 @@
       "id": "SIG-802",
       "title": "The whole Free experience in the prototype: real Free limits, every upgrade prompt, tested end to end with a Free accou…",
       "description": "Created 28 Dec 2026, attended. Wolf: *\"we need to have the full experience of free Signal as well, fully tested.\"* Today the prototype has a Free view with ad spaces, value cards and lower daily limits, but no upgrade screen and no limits on channels, creators or playlists. Build from the locked limits (Pricing §0.11.1) and the 17-point upgrade map (paywall limits note §8, SIG-238). Checkout stays a labelled stand-in until payments exist. First: Wolf rules what Free may curate. ▶ 28 Dec 2026, attended: Wolf: Free must not be limited compared with YouTube Free. Full review and a proposed new g…",
-      "description_chars": 8503,
+      "description_chars": 8879,
       "status": "s-doing",
       "priority": "p-p1",
       "segment": "Build",
@@ -6234,7 +6234,7 @@
       "id": "SIG-874",
       "title": "Mindful media: our category, its definition, and where it appears",
       "description": "Created 31 Dec 2026 (Wolf, 15:46). His idea: not another social media platform but a mindful media platform; cross out \"social\", write \"mindful\". For the website, articles, manifesto, social posts and investors. Claude proposes: use it for the category, never as a product name; keep the tagline and the Google title; three tests (you choose, you see why, it ends); always pair it with the algorithm, so it does not read as a meditation app; \"not social\" is open to attack because we have following and Connections. The words are already used by others (Mindful Media Group; an App Store app; Though…",
-      "description_chars": 1086,
+      "description_chars": 1381,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Marketing",
@@ -33874,6 +33874,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 31, 2026 · 4:30 PM CET",
-  "published_at_iso": "2026-12-31T16:30:00+0100"
+  "published_at": "December 31, 2026 · 4:45 PM CET",
+  "published_at_iso": "2026-12-31T16:45:15+0100"
 }
