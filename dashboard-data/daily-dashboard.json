@@ -2622,8 +2622,8 @@
       "id": "SIG-276",
       "title": "Signal Sparks…",
       "description": "Added 2026-07-17. Signal's own library of positive/motivational/mindfulness (+ uplifting humor) cards; backgrounds x words composition engine -> infinite unique cards (never scraped); view/save-to-channel/like/tag; own curation adapter on the reusable spine (NOT in the video engine doc); Signal-page Motivation section w/ owner-vs-visitor display. Name LOCKED \"Signal Sparks.\" Running in a separate chat. Opener: _Working/SIGNAL-SPARKS_OPENER_2026-07-17.md. Ref: _Inbox/MOTIVATION APP- SPARKS/ (motivation.app). [2026-09-16 — RETURNED Doing -> To-do. Attended stand-up, Wolf approved: \"flip them al…",
-      "description_chars": 1601,
-      "status": "s-todo",
+      "description_chars": 2018,
+      "status": "s-doing",
       "priority": "p-p1",
       "segment": "Product",
       "venture": "v-signal",
@@ -6401,9 +6401,9 @@
     {
       "id": "SIG-881",
       "title": "Draw or write first, then build: daily email in three stages, study pack PDF, Ambassador page, what we ask people, Cura…",
-      "description": "Created 31 Dec 2026, 21:10 (his notes 3, 14, 36, 53–56). Ambassador: compare with the website page (six-step tour, Year 1/3/5 earnings, 1,000 to 25,000 new members a year), the locked S35 designs and the investor deck. Curator and Contribute: one page with everything already decided, before his review conversation; the screens stay as they are until then. Study pack: needs a report page others can open. Inventory: what we ask, why, what they get, which day. https://claude.ai/artifact/8rStNG2uDHvFGvnNUsymLd",
-      "description_chars": 511,
-      "status": "s-todo",
+      "description": "Created 31 Dec 2026, 21:10 (his notes 3, 14, 36, 53–56). Ambassador: compare with the website page (six-step tour, Year 1/3/5 earnings, 1,000 to 25,000 new members a year), the locked S35 designs and the investor deck. Curator and Contribute: one page with everything already decided, before his review conversation; the screens stay as they are until then. Study pack: needs a report page others can open. Inventory: what we ask, why, what they get, which day. https://claude.ai/artifact/8rStNG2uDHvFGvnNUsymLd ▶ 1 Jan 2027, 00:05 (Decision 369): drawings 1 to 7 approved, built and live: the email…",
+      "description_chars": 928,
+      "status": "s-doing",
       "priority": "p-p1",
       "segment": "Design",
       "venture": "v-signal",
@@ -6429,9 +6429,9 @@
     {
       "id": "SIG-882",
       "title": "Find out: Ask MAXX for children and teens, birth year at sign-up, Sign in with Apple in the prototype, who blocks their…",
-      "description": "Created 31 Dec 2026, 21:10 (his notes 16, 20, 24, 26). Google’s Gemini API terms rule out apps that under-18s are likely to use, with no exception for a parent’s permission; our Terms allow own accounts from 13, so this touches teens too. Proposal: a parent’s switch, off at first, on OpenAI or Anthropic; check how it gets a video’s words and the cost. Birth year is asked when the account is made, never in onboarding. Test the big leagues and music labels for blocked videos. https://claude.ai/artifact/8rStNG2uDHvFGvnNUsymLd",
-      "description_chars": 528,
-      "status": "s-todo",
+      "description": "Created 31 Dec 2026, 21:10 (his notes 16, 20, 24, 26). Google’s Gemini API terms rule out apps that under-18s are likely to use, with no exception for a parent’s permission; our Terms allow own accounts from 13, so this touches teens too. Proposal: a parent’s switch, off at first, on OpenAI or Anthropic; check how it gets a video’s words and the cost. Birth year is asked when the account is made, never in onboarding. Test the big leagues and music labels for blocked videos. https://claude.ai/artifact/8rStNG2uDHvFGvnNUsymLd ▶ 1 Jan 2027: all four are found out and written up, with a proposal e…",
+      "description_chars": 772,
+      "status": "s-doing",
       "priority": "p-p1",
       "segment": "Research",
       "venture": "v-signal",
@@ -12282,34 +12282,6 @@
       "first_seen": "2026-12-29"
     },
     {
-      "id": "SIG-810",
-      "title": "\"Why are you here?\": a small once-a-day version",
-      "description": "Created 29 Dec 2026, overnight. Wolf asked for it back. The July concept (03_Design/Working/mockups/S38_intention-doorway_CONCEPT.html) was marked after launch and has no spec. Claude's proposal in _Working/OVERNIGHT-REVIEW_SIG-802_2026-12-29.md: once a day, one tap or skip, only changes that day's order, never for a child or on a public page. Needs Wolf's yes. ▶ 30 Dec 2026, 00:23 (Wolf): yes, Signal will ask why someone came (disconnect, research, work), with a way to click past it. New use: compare the reason with what they then watched (SIG-819). Not said yet: before filming or after laun…",
-      "description_chars": 602,
-      "status": "s-todo",
-      "priority": "p-p2",
-      "segment": "Product",
-      "venture": "v-signal",
-      "deadline": null,
-      "deadline_label": "Phase Pre-Launch",
-      "deadline_class": "d-future",
-      "effort_mc": null,
-      "effort_wolf": null,
-      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
-      "created": null,
-      "zone": "open",
-      "owner": "Claude+Wolf",
-      "executor": "VULCAN",
-      "executor_list": [
-        "VULCAN"
-      ],
-      "autonomy": "Batch",
-      "autonomy_reason": "venture-declared",
-      "department": "Products",
-      "kind": "tasks",
-      "first_seen": "2026-12-29"
-    },
-    {
       "id": "SIG-816",
       "title": "New screenshots for the website tour and the investor deck once round 3 is built",
       "description": "Created 29 Dec 2026 (Wolf, plans page comment): the new features change the pictures. Replace the images in the website tour and the investor deck, phone and computer, after the screens are final and polished. One set of pictures for the website, the deck and Kickstarter. The deck has a send version: tell Wolf before changing it. ▶ 30 Dec 2026, 01:16 (Wolf): review the messages too, not only the pictures, from the ranked list in SIG-803. ▶ 31 Dec 2026: take these pictures once, as part of the media library (SIG-876), after the freeze of 15 Jan.",
@@ -16738,8 +16710,8 @@
       "id": "SIG-866",
       "title": "Six small ideas from FeedVault for the prototype",
       "description": "Created 31 Dec 2026 (Decision 362). Waits for his yes. ① \"Why did you save this?\" when saving. ② Your note stays when YouTube removes the video (only the person's own words; the 30-day rule). ③ How long a playlist takes, at your speed. ④ Add several channels at once. ⑤ Download your notes, playlists and creators. ⑥ Say what can still slip through. Claude: start with ① and ③, after the round 3 list. _Working/FEATURES-TO-BORROW_FEEDVAULT_2026-12-31.md. ▶ 31 Dec 2026, unattended review: a playlist’s total time is already live since the overnight build; only the time at the person’s speed is miss…",
-      "description_chars": 1121,
-      "status": "s-todo",
+      "description_chars": 1300,
+      "status": "s-doing",
       "priority": "p-p3",
       "segment": "Product",
       "venture": "v-signal",
@@ -33832,6 +33804,34 @@
       "first_seen": "2026-12-28"
     },
     {
+      "id": "SIG-810",
+      "title": "\"Why are you here?\": a small once-a-day version",
+      "description": "Created 29 Dec 2026, overnight. Wolf asked for it back. The July concept (03_Design/Working/mockups/S38_intention-doorway_CONCEPT.html) was marked after launch and has no spec. Claude's proposal in _Working/OVERNIGHT-REVIEW_SIG-802_2026-12-29.md: once a day, one tap or skip, only changes that day's order, never for a child or on a public page. Needs Wolf's yes. ▶ 30 Dec 2026, 00:23 (Wolf): yes, Signal will ask why someone came (disconnect, research, work), with a way to click past it. New use: compare the reason with what they then watched (SIG-819). Not said yet: before filming or after laun…",
+      "description_chars": 926,
+      "status": "s-done",
+      "priority": "p-p2",
+      "segment": "Product",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "done",
+      "owner": "Claude+Wolf",
+      "executor": "VULCAN",
+      "executor_list": [
+        "VULCAN"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Products",
+      "kind": "tasks",
+      "first_seen": "2026-12-29"
+    },
+    {
       "id": "CF-OPENERS-SPENT-NOT-ARCHIVED-1",
       "title": "[2026-08-11 MC-STANDUP-2026-08-11, attended] DONE…",
       "description": "[2026-08-11 MC-STANDUP-2026-08-11, attended] DONE — measured, then repaired. Was Cancelled on 2026-08-07 as merged into CF-CONF-OPENERS-UNCOUNTABLE-1; the merge target's own count was wrong, so the residue was never actually addressed — §5.4.1 item 7, *a merge onto a blocked target is parked with extra steps*, visible here in miniature. Enumerated 2026-08-11: 31 opener-named files at the top level of _MAXX_OS/Working/. 29 moved to Working/openers-archive/ (28 → 57 files), per §5.8 *\"new openers go to Working/; spent ones go to Working/openers-archive/.\"* Two deliberately left: MC-LAUNCHD-LANE…",
@@ -34070,6 +34070,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 31, 2026 · 11:05 PM CET",
-  "published_at_iso": "2026-12-31T23:05:35+0100"
+  "published_at": "January 1, 2027 · 12:06 AM CET",
+  "published_at_iso": "2027-01-01T00:06:19+0100"
 }
