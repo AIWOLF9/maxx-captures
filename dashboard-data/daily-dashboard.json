@@ -6457,8 +6457,8 @@
     {
       "id": "SIG-859",
       "title": "Study pack: guide, flashcards and quiz from a report, a video or a playlist",
-      "description": "Created 31 Dec 2026 (Decision 359). Drawn in round 3 with real videos. To decide: at launch or right after (Claude: right after), and one free pack then Signal+. Not built.",
-      "description_chars": 172,
+      "description": "Created 31 Dec 2026 (Decision 359). Drawn in round 3 with real videos. Planned for launch, built after MAXX Synthesis, and it slips if Synthesis isn’t reliable. To decide: one free pack, then Signal+. Not built.",
+      "description_chars": 211,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -6515,6 +6515,34 @@
       "title": "A child sends a video back to the parent",
       "description": "Created 31 Dec 2026 (Decision 359). Share goes only to the family, with a few ready-made words. It lands at the top of the parent’s page. Drawn, not built.",
       "description_chars": 155,
+      "status": "s-todo",
+      "priority": "p-p1",
+      "segment": "Build",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude+Wolf",
+      "executor": "VULCAN",
+      "executor_list": [
+        "VULCAN"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "joint-owner",
+      "department": "Engineering",
+      "kind": "tasks",
+      "first_seen": "2026-12-31"
+    },
+    {
+      "id": "SIG-862",
+      "title": "Shared page in the Library, and sending from Signal to Signal",
+      "description": "Created 31 Dec 2026 (Decision 360). Everything you sent and everything sent to you, by person; asks who it’s for when a link leaves by text or WhatsApp. Then sending inside Signal, with a yes the first time and no chat. Our own totals by category, never names. Drawn, not built.",
+      "description_chars": 278,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -33398,6 +33426,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 31, 2026 · 1:04 AM CET",
-  "published_at_iso": "2026-12-31T01:04:22+0100"
+  "published_at": "December 31, 2026 · 1:19 AM CET",
+  "published_at_iso": "2026-12-31T01:19:40+0100"
 }
