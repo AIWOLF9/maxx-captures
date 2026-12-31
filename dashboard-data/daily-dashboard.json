@@ -5841,8 +5841,8 @@
     {
       "id": "SIG-845",
       "title": "Pick the service that finds news and web pages for Go further",
-      "description": "Created 30 Dec 2026, 21:08. Google’s closes 1 Jan 2027. Brave lists $5 per 1,000 searches with news included, and $5 free credit a month. Wikipedia and book lookups need separate free services, to be confirmed. The same service could feed written news into the News and Local channels. Needs Wolf’s yes: new account and spending. Check the terms on showing and keeping results first. ▶ 30 Dec 2026, 21:40 (Wolf): spending approved to begin, $5 per 1,000 searches (Decision 353 ①). Before opening the account: agree how news works in full, and a monthly limit. Wolf enters the card himself.",
-      "description_chars": 589,
+      "description": "Created 30 Dec 2026, 21:08. Google’s closes 1 Jan 2027. Brave lists $5 per 1,000 searches with news included, and $5 free credit a month. Wikipedia and book lookups need separate free services, to be confirmed. The same service could feed written news into the News and Local channels. Needs Wolf’s yes: new account and spending. Check the terms on showing and keeping results first. ▶ 30 Dec 2026, 21:40 (Wolf): spending approved to begin, $5 per 1,000 searches (Decision 353 ①). Before opening the account: agree how news works in full, and a monthly limit. Wolf enters the card himself. ▶ 31 Dec…",
+      "description_chars": 860,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -6373,8 +6373,8 @@
     {
       "id": "SIG-868",
       "title": "Open the prototype to a small group Wolf picks",
-      "description": "Created 31 Dec 2026 (Wolf, 02:40): he wants some people to try it, by link only. Steps: a daily limit on the Google AI key, turn off Vercel Authentication on maxx-signal-app, check in a private window, send the link. About ten people to start, because everyone shares 100 YouTube searches a day. A brake on the server is live.",
-      "description_chars": 326,
+      "description": "Created 31 Dec 2026 (Wolf, 02:40): he wants some people to try it, by link only. Steps: a daily limit on the Google AI key, turn off Vercel Authentication on maxx-signal-app, check in a private window, send the link. About ten people to start, because everyone shares 100 YouTube searches a day. A brake on the server is live. ▶ 31 Dec 2026, unattended check, before inviting anyone: (a) the error log shows the Google AI key hitting the free allowance; Google’s terms allow only paid use for people in Europe. Turn on billing, then the daily limit. (b) The Vercel team is on Hobby, for personal or…",
+      "description_chars": 772,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -12511,6 +12511,34 @@
       "first_seen": "2026-12-31"
     },
     {
+      "id": "SIG-870",
+      "title": "Starter Signal pages for launch: made openly by MAXX, plus real people early",
+      "description": "Created 31 Dec 2026 (Wolf, 04:28). His idea: seed Signal pages for different interests, jobs and segments, maybe a few hundred, because there are none on day one. To discuss separately; nothing ruled. Claude proposes: 12 pages marked \"by MAXX\", then 24; 10 to 20 real people before launch; known creators only with their yes; no invented people, followers or Signals; never counted as members. Needs one account that can hold many pages. Plan: https://claude.ai/artifact/EHBxU9cZsvkKcnNmGvg55s.",
+      "description_chars": 494,
+      "status": "s-todo",
+      "priority": "p-p2",
+      "segment": "Marketing",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude+Wolf",
+      "executor": "HERMES",
+      "executor_list": [
+        "HERMES"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "joint-owner",
+      "department": "Marketing",
+      "kind": "tasks",
+      "first_seen": "2026-12-31"
+    },
+    {
       "id": "CF-CLOUD-PROBE-PARKED-2027-1",
       "title": "A one-off cloud diagnostic routine that was spent two weeks ago is still switched on in the scheduler, with i…",
       "description": "A one-off cloud diagnostic routine that was spent two weeks ago is still switched on in the scheduler, with its next fire parked at 2027-01-01. The routine is trig_019Wuy5iWcJJzoSxHDj1oaDU, Wolf's *\"can a cloud routine reach the Mac?\"* probe, created and fired 2026-08-26; surfaced at MC-CLOUDSHIFT-2026-09-09 (2026-09-09, attended, cloud, session 7DMVKQTQ4B) and now recorded under the new _pending_one_offs key in _index/STATUS_SNAPSHOTS/_cloud_lanes.json. The probe is itself the portfolio's one recorded instance of the failure it was built to detect: the scheduler records it SUCCEEDED — fired…",
@@ -14867,7 +14895,7 @@
       "id": "SIG-134",
       "title": "MAXX Signal Local (geo/contextual)",
       "description": "Spec the MAXX Signal Local premium geo/contextual surface. ▶ 30 Dec 2026, 17:44 (Wolf, comment on the round 3 screens): wants a Local channel: local news, weather and other parts of city life, from someone's state or ZIP code, drawing on his earlier city venture. Later, not January. Claude proposes: a normal channel called Local; the person types a city or ZIP, optional, never tracked by location; begin with the YouTube channels of local TV stations and the city; weather from the National Weather Service. Not ruled. ▶ 30 Dec 2026, 18:02 (Wolf): \"super important, easy for us to do\". To discuss…",
-      "description_chars": 851,
+      "description_chars": 1131,
       "status": "s-todo",
       "priority": "p-p3",
       "segment": "Product",
@@ -16658,8 +16686,8 @@
     {
       "id": "SIG-866",
       "title": "Six small ideas from FeedVault for the prototype",
-      "description": "Created 31 Dec 2026 (Decision 362). Waits for his yes. ① \"Why did you save this?\" when saving. ② Your note stays when YouTube removes the video (only the person's own words; the 30-day rule). ③ How long a playlist takes, at your speed. ④ Add several channels at once. ⑤ Download your notes, playlists and creators. ⑥ Say what can still slip through. Claude: start with ① and ③, after the round 3 list. _Working/FEATURES-TO-BORROW_FEEDVAULT_2026-12-31.md.",
-      "description_chars": 454,
+      "description": "Created 31 Dec 2026 (Decision 362). Waits for his yes. ① \"Why did you save this?\" when saving. ② Your note stays when YouTube removes the video (only the person's own words; the 30-day rule). ③ How long a playlist takes, at your speed. ④ Add several channels at once. ⑤ Download your notes, playlists and creators. ⑥ Say what can still slip through. Claude: start with ① and ③, after the round 3 list. _Working/FEATURES-TO-BORROW_FEEDVAULT_2026-12-31.md. ▶ 31 Dec 2026, unattended review: a playlist’s total time is already live since the overnight build; only the time at the person’s speed is miss…",
+      "description_chars": 740,
       "status": "s-todo",
       "priority": "p-p3",
       "segment": "Product",
@@ -33622,6 +33650,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 31, 2026 · 4:22 AM CET",
-  "published_at_iso": "2026-12-31T04:22:02+0100"
+  "published_at": "December 31, 2026 · 4:37 AM CET",
+  "published_at_iso": "2026-12-31T04:37:15+0100"
 }
