@@ -5226,7 +5226,7 @@
       "id": "SIG-802",
       "title": "The whole Free experience in the prototype: real Free limits, every upgrade prompt, tested end to end with a Free accou…",
       "description": "Created 28 Dec 2026, attended. Wolf: *\"we need to have the full experience of free Signal as well, fully tested.\"* Today the prototype has a Free view with ad spaces, value cards and lower daily limits, but no upgrade screen and no limits on channels, creators or playlists. Build from the locked limits (Pricing §0.11.1) and the 17-point upgrade map (paywall limits note §8, SIG-238). Checkout stays a labelled stand-in until payments exist. First: Wolf rules what Free may curate. ▶ 28 Dec 2026, attended: Wolf: Free must not be limited compared with YouTube Free. Full review and a proposed new g…",
-      "description_chars": 8126,
+      "description_chars": 8318,
       "status": "s-doing",
       "priority": "p-p1",
       "segment": "Build",
@@ -6150,7 +6150,7 @@
       "id": "SIG-865",
       "title": "Update the plan limits shown on the live website",
       "description": "Found 31 Dec 2026 while checking the articles. How It Works, FAQ, Families and For Business still say Free refreshes weekly with 3 searches a day and no summaries, and that a child's Signal is part of Signal+. Decision 344 (Pricing §0.12): Free is daily, 5 searches, 5 Ask MAXX, 5 transcripts, one child's Signal. Also there: hidden pre-order answers are readable in the FAQ page's code, and the site uses 2 h 21 min a day where the newest number, with video, is 2 h 45 min. Wolf sees the words before they go live. Do it with SIG-852. Then run tools/search_fixes.py. ▶ 31 Dec 2026, 15:05 (Decision…",
-      "description_chars": 722,
+      "description_chars": 836,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Marketing",
@@ -14755,7 +14755,7 @@
       "id": "SIG-134",
       "title": "MAXX Signal Local (geo/contextual)",
       "description": "Spec the MAXX Signal Local premium geo/contextual surface. ▶ 30 Dec 2026, 17:44 (Wolf, comment on the round 3 screens): wants a Local channel: local news, weather and other parts of city life, from someone's state or ZIP code, drawing on his earlier city venture. Later, not January. Claude proposes: a normal channel called Local; the person types a city or ZIP, optional, never tracked by location; begin with the YouTube channels of local TV stations and the city; weather from the National Weather Service. Not ruled. ▶ 30 Dec 2026, 18:02 (Wolf): \"super important, easy for us to do\". To discuss…",
-      "description_chars": 1131,
+      "description_chars": 1288,
       "status": "s-todo",
       "priority": "p-p3",
       "segment": "Product",
@@ -33734,6 +33734,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 31, 2026 · 3:13 PM CET",
-  "published_at_iso": "2026-12-31T15:13:54+0100"
+  "published_at": "December 31, 2026 · 3:29 PM CET",
+  "published_at_iso": "2026-12-31T15:29:10+0100"
 }
