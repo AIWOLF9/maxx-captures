@@ -5226,7 +5226,7 @@
       "id": "SIG-802",
       "title": "The whole Free experience in the prototype: real Free limits, every upgrade prompt, tested end to end with a Free accou…",
       "description": "Created 28 Dec 2026, attended. Wolf: *\"we need to have the full experience of free Signal as well, fully tested.\"* Today the prototype has a Free view with ad spaces, value cards and lower daily limits, but no upgrade screen and no limits on channels, creators or playlists. Build from the locked limits (Pricing §0.11.1) and the 17-point upgrade map (paywall limits note §8, SIG-238). Checkout stays a labelled stand-in until payments exist. First: Wolf rules what Free may curate. ▶ 28 Dec 2026, attended: Wolf: Free must not be limited compared with YouTube Free. Full review and a proposed new g…",
-      "description_chars": 9704,
+      "description_chars": 9810,
       "status": "s-doing",
       "priority": "p-p1",
       "segment": "Build",
@@ -16711,6 +16711,34 @@
       "title": "MAXX Oracle: sleep and activity next to what you watch, with suggestions",
       "description": "Created 31 Dec 2026 (Wolf, 15:46). Not for launch; within about six months after it, once there are iPhone and Android apps. With permission, read health data, combine it with watching, suggest videos, channels, playlists, later apps and partners. Brainstorm first. To settle: the name (Oracle is a large software company), a score against Decision 37, Apple’s ban on using health data for advertising or marketing (so partner offers cannot be picked from it), time in other apps (Apple normally keeps it from apps), the Privacy Policy. Doc: https://claude.ai/artifact/BTHai9yhKjhXZM1qCXUfxM. His wo…",
       "description_chars": 1128,
+      "status": "s-todo",
+      "priority": "p-p3",
+      "segment": "Product",
+      "venture": "v-signal",
+      "deadline": "3-0",
+      "deadline_label": "Phase Future",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude+Wolf",
+      "executor": "VULCAN",
+      "executor_list": [
+        "VULCAN"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Products",
+      "kind": "tasks",
+      "first_seen": "2026-12-31"
+    },
+    {
+      "id": "SIG-879",
+      "title": "MAXX online courses: creators package videos, playlists, notes and quizzes, private or for sale",
+      "description": "Created 31 Dec 2026 (Wolf, 20:44, notes on the prototype, picture 40). An idea for later, not for launch. His thought: with reports, study packs, quizzes, notes and playlists we have almost built a learning platform; creators could bring their courses here, package them and sell them. Look at Coursera and the Insight Timer app first. To settle: a video that plays through YouTube cannot be locked behind our payment, so a paid course sells what surrounds it, or videos kept elsewhere; who handles payments and refunds. His notes: https://claude.ai/artifact/8rStNG2uDHvFGvnNUsymLd",
+      "description_chars": 581,
       "status": "s-todo",
       "priority": "p-p3",
       "segment": "Product",
@@ -33874,6 +33902,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 31, 2026 · 8:03 PM CET",
-  "published_at_iso": "2026-12-31T20:03:09+0100"
+  "published_at": "December 31, 2026 · 8:48 PM CET",
+  "published_at_iso": "2026-12-31T20:48:48+0100"
 }
