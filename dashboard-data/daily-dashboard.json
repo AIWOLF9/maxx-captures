@@ -5589,8 +5589,8 @@
     {
       "id": "SIG-830",
       "title": "Visitor views: a shared link for people who aren't members, and someone else's Signal for members",
-      "description": "Created 30 Dec 2026 (Decision 346). Watching needs no account; adding asks them to join and remembers what they tapped. Compare with the public page already live before building.",
-      "description_chars": 178,
+      "description": "Created 30 Dec 2026 (Decision 346). Watching needs no account; adding asks them to join and remembers what they tapped. Compare with the public page already live before building.  ▶ 31 Dec 2026, 18:10: built and live in the prototype (code f86e343). The S18 page for visitors with tabs; on a shared video a strip on top with whose Signal it is; the thin bar at the bottom; the box for Save, More like this, Ask MAXX, Follow and Add this channel; the next video asks once per visit; Learn more. Tested end to end on a phone and a computer. Not in yet: the one-minute film (January), following a YouTu…",
+      "description_chars": 659,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -5897,8 +5897,8 @@
     {
       "id": "SIG-848",
       "title": "What a visitor sees from a shared link: a bar to look around, Explore, and a one-minute film",
-      "description": "Created 30 Dec 2026, 21:47 (Decision 353). The same frame for a video, a playlist, a channel and a whole Signal. Watching and looking are free; saving, following and adding ask them to join. Drawn in round 3, not built. ▶ 30 Dec 2026, 22:03 and 22:07 (Wolf, Decision 354 ①): back to the locked S18 and S33 pages with the bottom bar. The buttons on top and the Explore page are gone.",
-      "description_chars": 382,
+      "description": "Created 30 Dec 2026, 21:47 (Decision 353). The same frame for a video, a playlist, a channel and a whole Signal. Watching and looking are free; saving, following and adding ask them to join. Drawn in round 3, not built. ▶ 30 Dec 2026, 22:03 and 22:07 (Wolf, Decision 354 ①): back to the locked S18 and S33 pages with the bottom bar. The buttons on top and the Explore page are gone. ▶ 31 Dec 2026, 18:10: built and live in the prototype (code f86e343). The S18 page for visitors with tabs; on a shared video a strip on top with whose Signal it is; the thin bar at the bottom; the box for Save, More…",
+      "description_chars": 862,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -8658,39 +8658,6 @@
       "review_label": null,
       "kind": "tasks",
       "first_seen": "2026-09-03"
-    },
-    {
-      "id": "MOS-T-076",
-      "title": "Watchdog CHECK 22 was installed today but has never fired…",
-      "description": "Installed 2026-09-15 attended (D-MC-2026-09-15-32S8BCR06F-02): check_column_domain_swap.py copied to _MAXX_OS/Capabilities/substrate-hygiene/scripts/ and wired into watchdog_local.sh as CHECK 22, advisory, matching checks 19-21. Verified here by bash -n, by exercising the live branch (reports the SIG-454 swap) and the missing-file branch (reports SKIP, not a silent pass), and by the detector's own 9/9 suite from its new home. NOT verified: that launchd actually runs it. Installed is not observed-running — three sibling lanes died in exactly that gap. TRIGGER: the 2026-09-16 08:05 local watchd…",
-      "description_chars": 689,
-      "status": "s-todo",
-      "priority": "p-p2",
-      "segment": "Substrate",
-      "venture": "v-mos",
-      "ventures": [
-        "v-mos"
-      ],
-      "deadline": null,
-      "deadline_label": null,
-      "deadline_class": "d-future",
-      "effort_mc": "XS",
-      "effort_wolf": null,
-      "source": "~/MAXX/_index/MOS_TASKS.md",
-      "created": null,
-      "zone": "open",
-      "owner": "Claude",
-      "executor": "MC",
-      "executor_list": [
-        "MC"
-      ],
-      "autonomy": "Auto",
-      "department": "Operations",
-      "prov": null,
-      "review": "r-none",
-      "review_label": null,
-      "kind": "tasks",
-      "first_seen": "2026-09-15"
     },
     {
       "id": "MOS-T-084",
@@ -16659,7 +16626,7 @@
       "id": "SIG-866",
       "title": "Six small ideas from FeedVault for the prototype",
       "description": "Created 31 Dec 2026 (Decision 362). Waits for his yes. ① \"Why did you save this?\" when saving. ② Your note stays when YouTube removes the video (only the person's own words; the 30-day rule). ③ How long a playlist takes, at your speed. ④ Add several channels at once. ⑤ Download your notes, playlists and creators. ⑥ Say what can still slip through. Claude: start with ① and ③, after the round 3 list. _Working/FEATURES-TO-BORROW_FEEDVAULT_2026-12-31.md. ▶ 31 Dec 2026, unattended review: a playlist’s total time is already live since the overnight build; only the time at the person’s speed is miss…",
-      "description_chars": 856,
+      "description_chars": 1121,
       "status": "s-todo",
       "priority": "p-p3",
       "segment": "Product",
@@ -32426,6 +32393,39 @@
       "first_seen": "2026-08-19"
     },
     {
+      "id": "MOS-T-076",
+      "title": "Watchdog CHECK 22 was installed today but has never fired…",
+      "description": "Installed 2026-09-15 attended (D-MC-2026-09-15-32S8BCR06F-02): check_column_domain_swap.py copied to _MAXX_OS/Capabilities/substrate-hygiene/scripts/ and wired into watchdog_local.sh as CHECK 22, advisory, matching checks 19-21. Verified here by bash -n, by exercising the live branch (reports the SIG-454 swap) and the missing-file branch (reports SKIP, not a silent pass), and by the detector's own 9/9 suite from its new home. NOT verified: that launchd actually runs it. Installed is not observed-running — three sibling lanes died in exactly that gap. TRIGGER: the 2026-09-16 08:05 local watchd…",
+      "description_chars": 886,
+      "status": "s-done",
+      "priority": "p-p2",
+      "segment": "Substrate",
+      "venture": "v-mos",
+      "ventures": [
+        "v-mos"
+      ],
+      "deadline": null,
+      "deadline_label": null,
+      "deadline_class": "d-future",
+      "effort_mc": "XS",
+      "effort_wolf": null,
+      "source": "~/MAXX/_index/MOS_TASKS.md",
+      "created": null,
+      "zone": "done",
+      "owner": "Claude",
+      "executor": "MC",
+      "executor_list": [
+        "MC"
+      ],
+      "autonomy": "Auto",
+      "department": "Operations",
+      "prov": null,
+      "review": "r-none",
+      "review_label": null,
+      "kind": "tasks",
+      "first_seen": "2026-09-15"
+    },
+    {
       "id": "MOS-T-081",
       "title": "Shared number allocator for Signal's parallel chats…",
       "description": "DONE 2026-11-16 (D-MC-2026-11-16-PCS6V7H5H2-08, attended): substrate-hygiene/scripts/claim_signal_numbers.py — lock-free append-only ledger SIGNAL/_index/NUMBER_CLAIMS.tsv (created on first claim), floor read from the Decisions Log and SIGNAL_TASKS.md (today 313 / 754). --selftest: 4 parallel claims → disjoint blocks, PASS twice. Signal adopts it (its instructions point at the script) — hand-off SIGNAL/_Inbox/FROM-MC_standup-rulings_2026-11-16.md. Approved by Wolf 2026-10-30 attended (D-MC-2026-10-29-3CD3DW8QPS-06). Why: Signal's parallel chats double-numbered decisions and tasks for nine wee…",
@@ -33874,6 +33874,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 31, 2026 · 6:01 PM CET",
-  "published_at_iso": "2026-12-31T18:01:14+0100"
+  "published_at": "December 31, 2026 · 6:16 PM CET",
+  "published_at_iso": "2026-12-31T18:16:31+0100"
 }
