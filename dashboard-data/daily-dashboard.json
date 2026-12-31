@@ -4442,7 +4442,7 @@
       "id": "SIG-605",
       "title": "Page analytics for Signal page owners (YouTube Studio-style), small version AT LAUNCH: visits, followers, channel adds,…",
       "description": "Created 2026-10-12 23:55, attended (Decision 225 ④). Wolf asked for Claude's view of a metrics dashboard for people who share Signal pages — visits, channels and videos watched, \"whatever metrics make sense\" — modelled on YouTube Studio, and whether it sits in Signal+ or needs another plan. Today: PRD v1.7 §17.1 defers \"public profile analytics (visitor count, etc., visible to curator)\" past launch, while the owner Signal-page spec has an Analytics button — a conflict to resolve. Distinct from the family dashboard (a parent sees a child's viewing, launch), the ambassador dashboard (clicks, si…",
-      "description_chars": 3759,
+      "description_chars": 3890,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Product",
@@ -6262,7 +6262,7 @@
       "id": "SIG-871",
       "title": "Parent confirms by email before a child’s history starts, and children’s information gets an end date",
       "description": "Created 31 Dec 2026, unattended stand-up, from the overnight finding on SIG-857 (no open task held it). After the tick: email the parent what we keep and why, the parent confirms from the email, then a second email says how to undo it. A child’s history does not start before that. Then delete what a child watched after a set time; 13 months proposed. The words are in part C of 08_Legal/Draft/SIG-812_TERMS-AND-PRIVACY_WORD-CHANGES_DRAFT_v0_1_2026-12-31.md. Decisions 247 and 356 (the parent is responsible, no lawyer) are not reopened. Needs the email key from the overnight build. Needed before…",
-      "description_chars": 990,
+      "description_chars": 1352,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -6457,8 +6457,8 @@
     {
       "id": "SIG-884",
       "title": "Business numbers in PostHog before launch: what people use, where they stop, what leads to Signal+, most followed creat…",
-      "description": "Created 31 Dec 2026 (Wolf, 21:31, on picture 61). The test counter is off the Settings screen. Start from 04_Build/Final/MSIG-PROD-ANALYTICS-0001_v1_1.md and the features now live; write the spec, then he approves. Counts, never who watched what; nothing from a child’s Signal. PostHog needs an account: his yes first.",
-      "description_chars": 318,
+      "description": "Created 31 Dec 2026 (Wolf, 21:31, on picture 61). The test counter is off the Settings screen. He named: how many users, affiliates, channels and views, the creators with the most followers and views, and which features and sections are used most. Start from 04_Build/Final/MSIG-PROD-ANALYTICS-0001_v1_1.md and the features now live; write the spec, then he approves. Counts, never who watched what; nothing from a child’s Signal. PostHog needs an account: his yes first.",
+      "description_chars": 471,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Product",
@@ -34070,6 +34070,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "December 31, 2026 · 10:50 PM CET",
-  "published_at_iso": "2026-12-31T22:50:20+0100"
+  "published_at": "December 31, 2026 · 11:05 PM CET",
+  "published_at_iso": "2026-12-31T23:05:35+0100"
 }
