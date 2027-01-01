@@ -2174,7 +2174,7 @@
       "id": "SIG-134",
       "title": "MAXX Signal Local (geo/contextual)",
       "description": "Spec the MAXX Signal Local premium geo/contextual surface. ▶ 30 Dec 2026, 17:44 (Wolf, comment on the round 3 screens): wants a Local channel: local news, weather and other parts of city life, from someone's state or ZIP code, drawing on his earlier city venture. Later, not January. Claude proposes: a normal channel called Local; the person types a city or ZIP, optional, never tracked by location; begin with the YouTube channels of local TV stations and the city; weather from the National Weather Service. Not ruled. ▶ 30 Dec 2026, 18:02 (Wolf): \"super important, easy for us to do\". To discuss…",
-      "description_chars": 6886,
+      "description_chars": 6981,
       "status": "s-doing",
       "priority": "p-p1",
       "segment": "Product",
@@ -6570,7 +6570,7 @@
       "id": "SIG-894",
       "title": "“What are you after?”: short questions inside a channel, and ideas while you type",
       "description": "Created 1 Jan 2027, 14:11 (Wolf, thoughts asked for, not ruled). People who open Travel want something more specific than travel but do not know the words. So a question or two with pills: plan a trip, a quick getaway, a staycation, airline tickets; for cars Ferrari, Porsche, muscle cars; softer subjects too. And ideas while typing in Search, like Google’s. Claude’s proposal: two short questions at most, skippable, at the top of a channel; the answer either counts for today or is kept in the channel; drawings 43 and 44 on https://claude.ai/artifact/M93N4g9Ji2Ue5vT8RQfmh2 (page “What are you a…",
-      "description_chars": 3080,
+      "description_chars": 3196,
       "status": "s-doing",
       "priority": "p-p1",
       "segment": "Product",
@@ -34496,6 +34496,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "January 1, 2027 · 5:18 PM CET",
-  "published_at_iso": "2027-01-01T17:18:26+0100"
+  "published_at": "January 1, 2027 · 5:33 PM CET",
+  "published_at_iso": "2027-01-01T17:33:42+0100"
 }
