@@ -2174,7 +2174,7 @@
       "id": "SIG-134",
       "title": "MAXX Signal Local (geo/contextual)",
       "description": "Spec the MAXX Signal Local premium geo/contextual surface. ▶ 30 Dec 2026, 17:44 (Wolf, comment on the round 3 screens): wants a Local channel: local news, weather and other parts of city life, from someone's state or ZIP code, drawing on his earlier city venture. Later, not January. Claude proposes: a normal channel called Local; the person types a city or ZIP, optional, never tracked by location; begin with the YouTube channels of local TV stations and the city; weather from the National Weather Service. Not ruled. ▶ 30 Dec 2026, 18:02 (Wolf): \"super important, easy for us to do\". To discuss…",
-      "description_chars": 1919,
+      "description_chars": 2847,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Product",
@@ -12788,6 +12788,34 @@
       "autonomy": "Batch",
       "autonomy_reason": "joint-owner",
       "department": "Design",
+      "kind": "tasks",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "id": "SIG-892",
+      "title": "A name for the people who use Signal: \"Maximizers\"?",
+      "description": "Created 1 Jan 2027, 13:23 (Wolf). His idea, like Swifties for Taylor Swift: people who maximize their life, their time and their mental health. Just an idea; not ruled. Claude: likes it, as a name for the community, not for a plan or a button. For it: \"maxxing\" is Dictionary.com’s word of the year for 2026. Against it: the platforms maximize engagement, which is the word we use for the problem, and psychologists use \"maximizer\" for people who are never satisfied. So always say what is maximized, as in: \"They maximize engagement. Maximizers maximize their lives.\" Proposed next step: ask the fi…",
+      "description_chars": 683,
+      "status": "s-todo",
+      "priority": "p-p2",
+      "segment": "Marketing",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude+Wolf",
+      "executor": "HERMES",
+      "executor_list": [
+        "HERMES"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "joint-owner",
+      "department": "Marketing",
       "kind": "tasks",
       "first_seen": "2027-01-01"
     },
@@ -34272,6 +34300,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "January 1, 2027 · 1:15 PM CET",
-  "published_at_iso": "2027-01-01T13:15:03+0100"
+  "published_at": "January 1, 2027 · 1:30 PM CET",
+  "published_at_iso": "2027-01-01T13:30:20+0100"
 }
