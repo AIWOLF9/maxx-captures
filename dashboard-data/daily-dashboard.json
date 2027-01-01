@@ -2174,7 +2174,7 @@
       "id": "SIG-134",
       "title": "MAXX Signal Local (geo/contextual)",
       "description": "Spec the MAXX Signal Local premium geo/contextual surface. ▶ 30 Dec 2026, 17:44 (Wolf, comment on the round 3 screens): wants a Local channel: local news, weather and other parts of city life, from someone's state or ZIP code, drawing on his earlier city venture. Later, not January. Claude proposes: a normal channel called Local; the person types a city or ZIP, optional, never tracked by location; begin with the YouTube channels of local TV stations and the city; weather from the National Weather Service. Not ruled. ▶ 30 Dec 2026, 18:02 (Wolf): \"super important, easy for us to do\". To discuss…",
-      "description_chars": 2847,
+      "description_chars": 4094,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Product",
@@ -12816,6 +12816,34 @@
       "autonomy": "Batch",
       "autonomy_reason": "joint-owner",
       "department": "Marketing",
+      "kind": "tasks",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "id": "SIG-893",
+      "title": "Spotify in the Music channel: a player, or a button?",
+      "description": "Created 1 Jan 2027, 13:58 (Wolf, thinking out loud, not ruled). His idea: millions use Spotify as their main music source, and Spotify playlists can be embedded on a website; so people add their Spotify playlist to Music, choose from categories, or find their own by username. Checked the same hour: it works technically, but Spotify’s rules for its player (https://developer.spotify.com/documentation/embeds/terms) bar commercial use of the Play Button (websites with ads are allowed), bar a product that combines it with streams from another service (ours is YouTube), and bar it for users known t…",
+      "description_chars": 1283,
+      "status": "s-todo",
+      "priority": "p-p2",
+      "segment": "Product",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude+Wolf",
+      "executor": "VULCAN",
+      "executor_list": [
+        "VULCAN"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "joint-owner",
+      "department": "Products",
       "kind": "tasks",
       "first_seen": "2027-01-01"
     },
@@ -34300,6 +34328,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "January 1, 2027 · 1:30 PM CET",
-  "published_at_iso": "2027-01-01T13:30:20+0100"
+  "published_at": "January 1, 2027 · 2:00 PM CET",
+  "published_at_iso": "2027-01-01T14:00:41+0100"
 }
