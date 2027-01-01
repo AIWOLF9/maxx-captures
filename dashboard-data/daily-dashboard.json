@@ -6707,6 +6707,34 @@
       "first_seen": "2027-01-01"
     },
     {
+      "id": "SIG-915",
+      "title": "The big categories of what Signal does for people: protection, time, transparency, control, and where a healthier life…",
+      "description": "Created 1 Jan 2027, 22:45 (Wolf: a note, to discuss, nothing final). His list and Claude’s proposal (four benefits, one result) are in _Working/NOTE_BENEFIT-CATEGORIES_SIG-915_2027-01-01.md. Talk about it first, before onboarding, website, tours and deck are updated, because all of them build on it. Would change the three pillars in Brand 1.7.",
+      "description_chars": 345,
+      "status": "s-todo",
+      "priority": "p-p1",
+      "segment": "Marketing",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude+Wolf",
+      "executor": "HERMES",
+      "executor_list": [
+        "HERMES"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "joint-owner",
+      "department": "Marketing",
+      "kind": "tasks",
+      "first_seen": "2027-01-01"
+    },
+    {
       "id": "CAP-0029",
       "title": "ATLAS…",
       "description": "ATLAS — Operations / Chief of Staff (Wave 3, v0.1 spec authored 2026-06-19 — NOT Built/Live). Daily ops coordination, status hygiene, work routing between agents. Full spec: §2.1. Phase 3 · MC L (7-9h) · Wolf ~45m · depends on CAP-0014 v0.2 + 4+ agents live. See §3.",
@@ -11703,8 +11731,8 @@
       "id": "SIG-561",
       "title": "Redirect-only Chrome extension: youtube.com opens MAXX Signal",
       "description": "Created 2026-10-06 ~02:45, attended. Authority: Decision 194 — unparks the REDIRECT only; the overlay that puts Signal's interface inside youtube.com stays parked under Decision 46 R6 (see SIG-262). Main-page visits to youtube.com go to maxxsignal.com; no extension login (the site's login decides). Install → welcome page (first-run tour for new visitors, one-screen confirmation for members). Visits → the 'what brings you here today?' screen, then the feed. Watch links → the same video on Signal's watch page. One 'Go to YouTube anyway' link, this tab only. Toolbar menu: on/off, pause 1 hour, o…",
-      "description_chars": 3624,
-      "status": "s-todo",
+      "description_chars": 4500,
+      "status": "s-doing",
       "priority": "p-p2",
       "segment": "Build",
       "venture": "v-signal",
@@ -34916,6 +34944,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "January 1, 2027 · 10:37 PM CET",
-  "published_at_iso": "2027-01-01T22:37:41+0100"
+  "published_at": "January 1, 2027 · 10:52 PM CET",
+  "published_at_iso": "2027-01-01T22:52:55+0100"
 }
