@@ -6567,6 +6567,34 @@
       "first_seen": "2027-01-01"
     },
     {
+      "id": "SIG-894",
+      "title": "“What are you after?”: short questions inside a channel, and ideas while you type",
+      "description": "Created 1 Jan 2027, 14:11 (Wolf, thoughts asked for, not ruled). People who open Travel want something more specific than travel but do not know the words. So a question or two with pills: plan a trip, a quick getaway, a staycation, airline tickets; for cars Ferrari, Porsche, muscle cars; softer subjects too. And ideas while typing in Search, like Google’s. Claude’s proposal: two short questions at most, skippable, at the top of a channel; the answer either counts for today or is kept in the channel; drawings 43 and 44 on https://claude.ai/artifact/M93N4g9Ji2Ue5vT8RQfmh2 (page “What are you a…",
+      "description_chars": 1165,
+      "status": "s-todo",
+      "priority": "p-p1",
+      "segment": "Product",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude+Wolf",
+      "executor": "VULCAN",
+      "executor_list": [
+        "VULCAN"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "joint-owner",
+      "department": "Products",
+      "kind": "tasks",
+      "first_seen": "2027-01-01"
+    },
+    {
       "id": "CAP-0029",
       "title": "ATLAS…",
       "description": "ATLAS — Operations / Chief of Staff (Wave 3, v0.1 spec authored 2026-06-19 — NOT Built/Live). Daily ops coordination, status hygiene, work routing between agents. Full spec: §2.1. Phase 3 · MC L (7-9h) · Wolf ~45m · depends on CAP-0014 v0.2 + 4+ agents live. See §3.",
@@ -12823,8 +12851,8 @@
       "id": "SIG-893",
       "title": "Spotify in the Music channel: a player, or a button?",
       "description": "Created 1 Jan 2027, 13:58 (Wolf, thinking out loud, not ruled). His idea: millions use Spotify as their main music source, and Spotify playlists can be embedded on a website; so people add their Spotify playlist to Music, choose from categories, or find their own by username. Checked the same hour: it works technically, but Spotify’s rules for its player (https://developer.spotify.com/documentation/embeds/terms) bar commercial use of the Play Button (websites with ads are allowed), bar a product that combines it with streams from another service (ours is YouTube), and bar it for users known t…",
-      "description_chars": 1283,
-      "status": "s-todo",
+      "description_chars": 1644,
+      "status": "s-doing",
       "priority": "p-p2",
       "segment": "Product",
       "venture": "v-signal",
@@ -34328,6 +34356,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "January 1, 2027 · 2:00 PM CET",
-  "published_at_iso": "2027-01-01T14:00:41+0100"
+  "published_at": "January 1, 2027 · 2:15 PM CET",
+  "published_at_iso": "2027-01-01T14:15:54+0100"
 }
