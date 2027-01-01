@@ -2174,7 +2174,7 @@
       "id": "SIG-134",
       "title": "MAXX Signal Local (geo/contextual)",
       "description": "Spec the MAXX Signal Local premium geo/contextual surface. ▶ 30 Dec 2026, 17:44 (Wolf, comment on the round 3 screens): wants a Local channel: local news, weather and other parts of city life, from someone's state or ZIP code, drawing on his earlier city venture. Later, not January. Claude proposes: a normal channel called Local; the person types a city or ZIP, optional, never tracked by location; begin with the YouTube channels of local TV stations and the city; weather from the National Weather Service. Not ruled. ▶ 30 Dec 2026, 18:02 (Wolf): \"super important, easy for us to do\". To discuss…",
-      "description_chars": 4094,
+      "description_chars": 4294,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Product",
@@ -12858,6 +12858,34 @@
       "venture": "v-signal",
       "deadline": null,
       "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude+Wolf",
+      "executor": "VULCAN",
+      "executor_list": [
+        "VULCAN"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "joint-owner",
+      "department": "Products",
+      "kind": "tasks",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "id": "SIG-895",
+      "title": "Which apps, and in what order: iPhone, iPad, Android, Mac, Windows",
+      "description": "Created 1 Jan 2027, 14:19 (Wolf, to discuss). He wonders about an iPad app at the same time, and whether a Mac app makes sense. Claude’s proposal: one app for iPhone and iPad together, and Android at the same time. No separate Mac or Windows app: by default Apple offers iPhone and iPad apps on Macs with an Apple chip, and on Windows the website can be installed from Chrome or Edge, which is how YouTube does it. Meta closed Messenger’s Mac and Windows app on 15 Dec 2025. In the phone apps, local sites open inside Signal with our bar. Related: the install prompt for the website (SIG-212), store…",
+      "description_chars": 664,
+      "status": "s-todo",
+      "priority": "p-p2",
+      "segment": "Product",
+      "venture": "v-signal",
+      "deadline": "3-0",
+      "deadline_label": "Phase Future",
       "deadline_class": "d-future",
       "effort_mc": null,
       "effort_wolf": null,
@@ -34356,6 +34384,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "January 1, 2027 · 2:15 PM CET",
-  "published_at_iso": "2027-01-01T14:15:54+0100"
+  "published_at": "January 1, 2027 · 2:31 PM CET",
+  "published_at_iso": "2027-01-01T14:31:08+0100"
 }
