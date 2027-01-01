@@ -8950,6 +8950,40 @@
       "first_seen": "2026-12-12"
     },
     {
+      "id": "MOS-T-087",
+      "title": "Talk through the iPhone and Android app plan with Wolf: which tools, whether to make a phone demo first, and when",
+      "description": "Wolf 2027-01-01 attended: have this talk in the next week or two, after the website, the go-to-market plan and other priorities; he would like a phone demo to show in the coming weeks, but not now. Trigger: raise it at the stand-up of Monday 11 January 2027; if the website is not finished, move it one week. Hold the talk in a Signal chat. Proposal and test results: SIGNAL/_Inbox/FROM-MC_phone-apps-plan-proposal_2027-01-01.md (Capacitor proposed, nothing decided). Solitaire may be able to use the same approach; its framework question is CF-CROSS-PLATFORM-FRAMEWORK-1. Done when: Wolf has chosen…",
+      "description_chars": 666,
+      "status": "s-todo",
+      "priority": "p-p2",
+      "segment": "Product",
+      "venture": "v-signal",
+      "ventures": [
+        "v-signal",
+        "v-solitaire"
+      ],
+      "deadline": null,
+      "deadline_label": null,
+      "deadline_class": "d-future",
+      "effort_mc": "S",
+      "effort_wolf": null,
+      "source": "~/MAXX/_index/MOS_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Wolf",
+      "executor": "Wolf",
+      "executor_list": [
+        "Wolf"
+      ],
+      "autonomy": "Wolf",
+      "department": "Products",
+      "prov": null,
+      "review": "r-none",
+      "review_label": null,
+      "kind": "tasks",
+      "first_seen": "2027-01-01"
+    },
+    {
       "id": "SIG-034",
       "title": "Pre-Build Checklist v1.0 → v1.1 re-eval",
       "description": "Paired with SIG-033: re-evaluate whether the planned operational-checklist v1.1 patch is required. RE-EVAL MEMO done 2026-06-26 (autonomous) → recommends v1.1 PATCH NEEDED (the gating decisions have since landed): OQ-OPS-01 (entity = Wolf Ventures LLC) + OQ-OPS-03 (Apple kept on critical path; web launch = no App Store review) both resolved 06-24; §9 timeline ~6 wks stale. One genuine content correction: §4 email topology — v1.0 specs Cloudflare Email Routing but Google Workspace email is now live; Wolf to confirm canonical for @maxxsignal.com before the patch. Memo: _Working/SIG-034_PreBuild…",
@@ -17205,9 +17239,9 @@
     },
     {
       "id": "CF-CROSS-PLATFORM-FRAMEWORK-1",
-      "title": "Cross-platform app framework decision…",
-      "description": "Cross-platform app framework decision — one codebase → iOS + Android + web → App Store / Play Store. Candidates: Expo / React Native, Flutter / FlutterFlow, alternatives. Automation / agent-controllability + app-store path are selection criteria. OUT of ATHENA (design surfaces ≠ app framework; v0 / Claude Design generate UI surfaces, not the framework); belongs to a build/engineering workstream. Time-sensitive — most urgent of the three. Scope clarification (Signal recon 2026-05-30): Signal is NOT affected — its web-first stack (Next.js/Vercel + Firebase + Cloudflare + Lemon Squeezy, monorepo…",
-      "description_chars": 868,
+      "title": "[2027-01-01…",
+      "description": "[2027-01-01 — Signal is now in scope too: a phone app plan for it is proposed, not decided. Talk tracked as MOS-T-087. The 2026-05-30 note below that Signal is not affected holds for the web build only.] Cross-platform app framework decision — one codebase → iOS + Android + web → App Store / Play Store. Candidates: Expo / React Native, Flutter / FlutterFlow, alternatives. Automation / agent-controllability + app-store path are selection criteria. OUT of ATHENA (design surfaces ≠ app framework; v0 / Claude Design generate UI surfaces, not the framework); belongs to a build/engineering workstre…",
+      "description_chars": 1072,
       "status": "s-waiting",
       "priority": "p-p1",
       "segment": "Agents",
@@ -34238,6 +34272,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "January 1, 2027 · 1:53 AM CET",
-  "published_at_iso": "2027-01-01T01:53:23+0100"
+  "published_at": "January 1, 2027 · 2:23 AM CET",
+  "published_at_iso": "2027-01-01T02:23:45+0100"
 }
