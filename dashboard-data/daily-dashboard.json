@@ -6511,6 +6511,34 @@
       "first_seen": "2027-01-01"
     },
     {
+      "id": "SIG-889",
+      "title": "Invite the first Curators: the list, and how we reach them",
+      "description": "Created 1 Jan 2027, 01:07 (Wolf). Plan: https://claude.ai/artifact/AkHfn4Hxi2yp99P1XUPggU. Uses the outreach database (SIG-654) for the big names; new is five experts in each of ten subjects. Claude: the list by 11 January. Wolf: marks it, and sends the messages himself from early February. Goal: 10 to 20 Curator pages at launch. Nobody contacted yet. One person, one request: compare with the advisor list (SIG-627) first. ▶ 1 Jan 2027, 01:13 (Wolf): yes to making the list; no contacting anyone. The first 50 are in the same Doc, tab “The list of 50”, five in each subject, with a yes/maybe/no c…",
+      "description_chars": 802,
+      "status": "s-doing",
+      "priority": "p-p1",
+      "segment": "Marketing",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude+Wolf",
+      "executor": "HERMES",
+      "executor_list": [
+        "HERMES"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "joint-owner",
+      "department": "Marketing",
+      "kind": "tasks",
+      "first_seen": "2027-01-01"
+    },
+    {
       "id": "CAP-0029",
       "title": "ATLAS…",
       "description": "ATLAS — Operations / Chief of Staff (Wave 3, v0.1 spec authored 2026-06-19 — NOT Built/Live). Daily ops coordination, status hygiene, work routing between agents. Full spec: §2.1. Phase 3 · MC L (7-9h) · Wolf ~45m · depends on CAP-0014 v0.2 + 4+ agents live. See §3.",
@@ -12565,7 +12593,7 @@
       "id": "SIG-870",
       "title": "Starter Signal pages for launch: made openly by MAXX, plus real people early",
       "description": "Created 31 Dec 2026 (Wolf, 04:28). His idea: seed Signal pages for different interests, jobs and segments, maybe a few hundred, because there are none on day one. To discuss separately; nothing ruled. Claude proposes: 12 pages marked \"by MAXX\", then 24; 10 to 20 real people before launch; known creators only with their yes; no invented people, followers or Signals; never counted as members. Needs one account that can hold many pages. Plan: https://claude.ai/artifact/EHBxU9cZsvkKcnNmGvg55s. ▶ 1 Jan 2027, 01:03 (Wolf): invite creators who are great at what they do to become Curators, from YouTu…",
-      "description_chars": 854,
+      "description_chars": 1027,
       "status": "s-todo",
       "priority": "p-p2",
       "segment": "Marketing",
@@ -34154,6 +34182,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "January 1, 2027 · 1:07 AM CET",
-  "published_at_iso": "2027-01-01T01:07:07+0100"
+  "published_at": "January 1, 2027 · 1:22 AM CET",
+  "published_at_iso": "2027-01-01T01:22:23+0100"
 }
