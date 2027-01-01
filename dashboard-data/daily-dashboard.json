@@ -60,7 +60,7 @@
       "id": "SIG-633",
       "title": "Go-to-market strategy chat…",
       "description": "Created 22 Oct 2026 21:52, attended — Wolf's request in the preview-review chat. First of the go-to-market chats, Fri 23 Oct. Reviews the research pack in 05_Marketing/Working/gtm/research_2026-10-23/ (positioning options, avatars ranked by opportunity, ranked ways to go viral with case studies, a master list of where to post, cadence per platform, scheduler re-check). Rulings land in the Launch Plan doc and feed SIG-626 (day-one profiles and first posts), SIG-442 (waitlist campaign), SIG-429 (content engine) and SIG-428 (acquisition model). ▶ 28 Oct 2026, SIG-644 (Wolf approved): Workstream…",
-      "description_chars": 1627,
+      "description_chars": 2174,
       "status": "s-todo",
       "priority": "p-p0",
       "segment": "Marketing",
@@ -2286,7 +2286,7 @@
       "id": "SIG-168",
       "title": "Concept + price test (PickFu + Prolific)",
       "description": "PRE-build demand + WTP validation of $29/$49/$99 with ~100 persona-matched respondents (~$450–700). The CareAngel-style concept test. Method (MC handoff 2026-07-01, SIG-168-finding): Van Westendorp cheap-first on PickFu → optional Prolific point-estimate later. Runnable in parallel NOW — spin up a separate Signal chat to build the PickFu questionnaire while onboarding/website work proceeds; MC supplied only the methodology, not the questionnaire. Full brief: nightly-batch/2026-07-01/SIG-168-finding.md. 2026-07-04 (Wolf input — feeds this test): wants an in-chat pricing GRID reconciling his la…",
-      "description_chars": 6081,
+      "description_chars": 6346,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Research",
@@ -2314,7 +2314,7 @@
       "id": "SIG-169",
       "title": "Early-tester private beta",
       "description": "~30-day beta (late-Jul–Aug), ~50–80 active (Wolf's groups + Reddit/BetaList + Lyssna ~$5/test). Gate: Sean Ellis PMF ≥40% \"very disappointed\". [CAPTURE-TRIAGE 2026-07-31 — MOS-T-053 merged, plus a date flag.] Capture: assemble the communities and chat groups Wolf participates in, for friends-&-family, early testers, launch and Kickstarter. The channel map already shipped at SIG-199 and the PR/pitch list at SIG-162, so the only uncovered piece is exporting Wolf's own groups. MC called that *\"a Wolf action, not a row\"*; recorded here as an explicit Wolf-owned input instead, because it gates a P…",
-      "description_chars": 965,
+      "description_chars": 1258,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "QA",
@@ -6535,6 +6535,34 @@
       "autonomy": "Batch",
       "autonomy_reason": "joint-owner",
       "department": "Marketing",
+      "kind": "tasks",
+      "first_seen": "2027-01-01"
+    },
+    {
+      "id": "SIG-891",
+      "title": "One up-to-date table of everything Signal can do: YouTube, Signal Free and Signal+ side by side",
+      "description": "Created 1 Jan 2027, 01:47 (Wolf). More than 20 features are new since the last table. He wants one table with everything, compared with YouTube and by plan, as on the pricing pages of ClickUp and others; then the paywall and every place that shows the comparison brought up to date. Group it by protection and by time saved and productivity, so a long list stays easy to read. Start from _Working/FREE-VS-SIGNALPLUS-VS-YOUTUBE_REVIEW_SIG-802_2026-12-28.md and _Working/IDEAS-AND-FEATURE-INVENTORY_SIG-803_2026-12-31.md; check every line against the live prototype. Onboarding has one of these tables…",
+      "description_chars": 659,
+      "status": "s-todo",
+      "priority": "p-p1",
+      "segment": "Product",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude+Wolf",
+      "executor": "VULCAN",
+      "executor_list": [
+        "VULCAN"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "joint-owner",
+      "department": "Products",
       "kind": "tasks",
       "first_seen": "2027-01-01"
     },
@@ -34210,6 +34238,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "January 1, 2027 · 1:37 AM CET",
-  "published_at_iso": "2027-01-01T01:37:47+0100"
+  "published_at": "January 1, 2027 · 1:53 AM CET",
+  "published_at_iso": "2027-01-01T01:53:23+0100"
 }
