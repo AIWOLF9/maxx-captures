@@ -5282,7 +5282,7 @@
       "id": "SIG-802",
       "title": "The whole Free experience in the prototype: real Free limits, every upgrade prompt, tested end to end with a Free accou…",
       "description": "Created 28 Dec 2026, attended. Wolf: *\"we need to have the full experience of free Signal as well, fully tested.\"* Today the prototype has a Free view with ad spaces, value cards and lower daily limits, but no upgrade screen and no limits on channels, creators or playlists. Build from the locked limits (Pricing §0.11.1) and the 17-point upgrade map (paywall limits note §8, SIG-238). Checkout stays a labelled stand-in until payments exist. First: Wolf rules what Free may curate. ▶ 28 Dec 2026, attended: Wolf: Free must not be limited compared with YouTube Free. Full review and a proposed new g…",
-      "description_chars": 10010,
+      "description_chars": 10128,
       "status": "s-doing",
       "priority": "p-p1",
       "segment": "Build",
@@ -5394,7 +5394,7 @@
       "id": "SIG-812",
       "title": "Put the updated Terms of Service on maxxsignal.com",
       "description": "Created 29 Dec 2026 (Decision 338). Two approved sentences: do not share your sign-in; what \"No limit\" means (final wording: normal use by one person, including your own work). Terms v1.1 is final on disk; the live page still shows 18 October. Must be live before the paywall says \"No limit\". Publishing needs Wolf's yes. Also repeat the \"No limit\" line under the paywall table. ▶ 30 Dec 2026, midday (Wolf, through Mission Control, _Inbox/FROM-MC_wolf-answers-from-MC-standup_2026-12-30.md): \"Yes, go ahead.\" Not published yet: the Signal chat asks him once before a public change. ▶ 30 Dec 2026: t…",
-      "description_chars": 3269,
+      "description_chars": 3439,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Legal",
@@ -6541,8 +6541,8 @@
     {
       "id": "SIG-906",
       "title": "News and Web inside Signal: switch on, then judge the quality",
-      "description": "Created 1 Jan 2027 (Wolf, 19:10, Decision 382). Built, tested with made-up stories, off. In the News channel (nine parts), in Local, and as tabs in Go further. Past the keep-outs, with a count. Nothing before a tap, nothing kept, not in a child’s Signal. 150 looks a day in all. Wolf: the key in Vercel, the cap at Brave. Then Claude checks real results and the search words of each part. ▶ 1 Jan 2027, 20:30, attended (Decision 383): On since 20:11. Wolf found headlines and videos on one page confusing, so the News channel has two sides now (SIG-912).",
-      "description_chars": 554,
+      "description": "Created 1 Jan 2027 (Wolf, 19:10, Decision 382). Built, tested with made-up stories, off. In the News channel (nine parts), in Local, and as tabs in Go further. Past the keep-outs, with a count. Nothing before a tap, nothing kept, not in a child’s Signal. 150 looks a day in all. Wolf: the key in Vercel, the cap at Brave. Then Claude checks real results and the search words of each part. ▶ 1 Jan 2027, 20:30, attended (Decision 383): On since 20:11. Wolf found headlines and videos on one page confusing, so the News channel has two sides now (SIG-912). ▶ 1 Jan 2027, 22:40, attended (Decision 384)…",
+      "description_chars": 775,
       "status": "s-doing",
       "priority": "p-p1",
       "segment": "Product",
@@ -34916,6 +34916,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "January 1, 2027 · 10:22 PM CET",
-  "published_at_iso": "2027-01-01T22:22:26+0100"
+  "published_at": "January 1, 2027 · 10:37 PM CET",
+  "published_at_iso": "2027-01-01T22:37:41+0100"
 }
