@@ -5142,7 +5142,7 @@
       "id": "SIG-794",
       "title": "Kickstarter marketing…",
       "description": "Created 18 Dec 2026, attended Kickstarter planning chat (Wolf: \"we have to have a chat to get the marketing ready as well- no? Research, planing, execution for marketing the kickstarter campaign- so it can be as successful as possible\"). Checked the board first (every task naming Kickstarter): SIG-216 is the campaign research and plan, SIG-205 the page storyboard, SIG-201 the June email set (done), SIG-633 the general go-to-market chat; none holds the marketing that drives people to the campaign. Own chat, three parts: ① research what drove traffic and pledges for comparable campaigns; ② plan…",
-      "description_chars": 5675,
+      "description_chars": 5998,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Marketing",
@@ -6626,7 +6626,7 @@
       "id": "SIG-902",
       "title": "Sign-up emails that sell the benefits, and help people keep us in their main inbox",
       "description": "Created 1 Jan 2027 (Wolf, Decision 379 addendum). Checked first: no open task held it. ① Rewrite the waitlist welcome email, the VIP email and the opening-day email: what people get, with excitement, not just “you’re in”. Only benefits that are live that day. ② Show how to move us to Primary in Gmail and iPhone Mail, in the first email and on the thank-you page. ③ A prompt on the first visit to MAXX Signal: check your email, move us if we landed in Promotions. ④ A second email with a new subject line for people who did not open the first. Model: mock-up v0.3 of SIG-794. Test the steps on real…",
-      "description_chars": 657,
+      "description_chars": 880,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Marketing",
@@ -34608,6 +34608,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "January 1, 2027 · 6:49 PM CET",
-  "published_at_iso": "2027-01-01T18:49:47+0100"
+  "published_at": "January 1, 2027 · 7:20 PM CET",
+  "published_at_iso": "2027-01-01T19:20:13+0100"
 }
