@@ -6486,8 +6486,8 @@
       "id": "SIG-888",
       "title": "The daily email at 8 in the morning, in each person’s own time zone",
       "description": "Created 1 Jan 2027 (Decision 370). Today it goes out once for everybody, about 7:20 in Zagreb. Needs an hourly run; our Vercel plan is Pro (checked 1 Jan 2027), which has room for it. Waits until the first new email has arrived well. Also: one line in the first email on why they get it, and weekly after two weeks unopened. ▶ 1 Jan 2027, unattended stand-up — the condition is met: the first new-style email arrived in Wolf’s inbox on 1 Jan at 06:20 UTC (07:20 Zagreb), with one thing to try, four picks from two channels, a Spark, and links to change or stop. Read as text in Gmail; how it looks o…",
-      "description_chars": 681,
-      "status": "s-todo",
+      "description_chars": 1466,
+      "status": "s-doing",
       "priority": "p-p1",
       "segment": "Build",
       "venture": "v-signal",
@@ -12739,7 +12739,7 @@
       "id": "SIG-887",
       "title": "Curators: the badge, their page, their numbers, \"The Curators\", thank-yous",
       "description": "Created 1 Jan 2027 (Decision 370). After the filming. Drawings 19 to 22 and 26 to 28. New to count: how many people watched something because of someone. A tag counts for others when three Curators agree. Invited by itself once 25 people added what someone made; Wolf picks the first ones. No ranking, no free text. Making a channel together is left out for now. ▶ 1 Jan 2027, 01:03 (Wolf): open: \"MAXX Signal Creator\" or \"MAXX Signal Curator\"? Claude suggests Curator, because Creator already means the people who make the videos, everywhere in the app. ▶ 1 Jan 2027, 01:04 (Wolf): idea: a \"MAXX Si…",
-      "description_chars": 1371,
+      "description_chars": 1481,
       "status": "s-todo",
       "priority": "p-p2",
       "segment": "Build",
@@ -12767,7 +12767,7 @@
       "id": "SIG-890",
       "title": "The Community page, and \"You’re the first to signal this\"",
       "description": "Created 1 Jan 2027, 01:23 (Wolf, Decision 371). One home for the community, with the Curators under it. Drawn, waiting for his look: https://claude.ai/artifact/M93N4g9Ji2Ue5vT8RQfmh2 numbers 29 to 31: at launch (a few channels \"by MAXX\", four things to do), once people are there (active this week, new channels, thank-yous), and the pulse with \"You’re the first / 7th / 15th to signal this\". Claude suggests one menu entry, \"Community\", in place of \"Join the movement\". The channels by MAXX belong with SIG-870. The number needs a count shared by all members (new database rules). Build after the f…",
-      "description_chars": 606,
+      "description_chars": 770,
       "status": "s-doing",
       "priority": "p-p2",
       "segment": "Design",
@@ -34272,6 +34272,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "January 1, 2027 · 9:27 AM CET",
-  "published_at_iso": "2027-01-01T09:27:51+0100"
+  "published_at": "January 1, 2027 · 1:15 PM CET",
+  "published_at_iso": "2027-01-01T13:15:03+0100"
 }
