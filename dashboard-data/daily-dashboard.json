@@ -5394,7 +5394,7 @@
       "id": "SIG-812",
       "title": "Put the updated Terms of Service on maxxsignal.com",
       "description": "Created 29 Dec 2026 (Decision 338). Two approved sentences: do not share your sign-in; what \"No limit\" means (final wording: normal use by one person, including your own work). Terms v1.1 is final on disk; the live page still shows 18 October. Must be live before the paywall says \"No limit\". Publishing needs Wolf's yes. Also repeat the \"No limit\" line under the paywall table. ▶ 30 Dec 2026, midday (Wolf, through Mission Control, _Inbox/FROM-MC_wolf-answers-from-MC-standup_2026-12-30.md): \"Yes, go ahead.\" Not published yet: the Signal chat asks him once before a public change. ▶ 30 Dec 2026: t…",
-      "description_chars": 2910,
+      "description_chars": 3269,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Legal",
@@ -31694,8 +31694,8 @@
     {
       "id": "SIG-912",
       "title": "News channel: two sides, Videos and Headlines, each by section",
-      "description": "Created 1 Jan 2027 (Wolf, 20:22, Decision 383). Videos play here; headlines open on the paper’s own site. All = every section with a few, then See all. Good news after top stories, then their city. Sections can be ordered, taken out and added. 19 national names with a star and a block; three of them (New York Times, USA Today, Wall Street Journal) let no search service list their stories and open their own site. The old Local topic in News is their city now.",
-      "description_chars": 462,
+      "description": "Created 1 Jan 2027 (Wolf, 20:22, Decision 383). Videos play here; headlines open on the paper’s own site. All = every section with a few, then See all. Good news after top stories, then their city. Sections can be ordered, taken out and added. 19 national names with a star and a block; three of them (New York Times, USA Today, Wall Street Journal) let no search service list their stories and open their own site. The old Local topic in News is their city now. ▶ 1 Jan 2027, 22:15, attended (Decision 384): Added after his look: the row of sections stays at the top; one subject from one source; t…",
+      "description_chars": 770,
       "status": "s-done",
       "priority": "p-p1",
       "segment": "Build",
@@ -34916,6 +34916,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "January 1, 2027 · 8:36 PM CET",
-  "published_at_iso": "2027-01-01T20:36:18+0100"
+  "published_at": "January 1, 2027 · 10:22 PM CET",
+  "published_at_iso": "2027-01-01T22:22:26+0100"
 }
