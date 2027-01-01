@@ -11731,7 +11731,7 @@
       "id": "SIG-561",
       "title": "Redirect-only Chrome extension: youtube.com opens MAXX Signal",
       "description": "Created 2026-10-06 ~02:45, attended. Authority: Decision 194 — unparks the REDIRECT only; the overlay that puts Signal's interface inside youtube.com stays parked under Decision 46 R6 (see SIG-262). Main-page visits to youtube.com go to maxxsignal.com; no extension login (the site's login decides). Install → welcome page (first-run tour for new visitors, one-screen confirmation for members). Visits → the 'what brings you here today?' screen, then the feed. Watch links → the same video on Signal's watch page. One 'Go to YouTube anyway' link, this tab only. Toolbar menu: on/off, pause 1 hour, o…",
-      "description_chars": 4848,
+      "description_chars": 5311,
       "status": "s-doing",
       "priority": "p-p2",
       "segment": "Build",
@@ -34944,6 +34944,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "January 1, 2027 · 11:08 PM CET",
-  "published_at_iso": "2027-01-01T23:08:10+0100"
+  "published_at": "January 1, 2027 · 11:23 PM CET",
+  "published_at_iso": "2027-01-01T23:23:28+0100"
 }
