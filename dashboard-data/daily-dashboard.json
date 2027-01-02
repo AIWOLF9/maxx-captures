@@ -5422,7 +5422,7 @@
       "id": "SIG-807",
       "title": "Setup for a second Signal: a child, work, or another page",
       "description": "Created 29 Dec 2026. Wolf, 29 Dec: what is asked, what is copied from the first Signal, what starts fresh. ▶ 29 Dec 2026, overnight: all three setups are drawn in round 3; what is copied and what starts fresh is in _Working/OVERNIGHT-REVIEW_SIG-802_2026-12-29.md. ▶ 30 Dec 2026, 21:40 (Wolf): after Settings, work on creating channels for a child: easy, with suggestions by age. ▶ 21:50 (Wolf): ready-made channels by age range so parents do little work, plus more child-specific blocks. Three sample sets drawn; the full lists per age are still to be written and reviewed. ▶ 30 Dec 2026, 22:10 (Wol…",
-      "description_chars": 2138,
+      "description_chars": 3132,
       "status": "s-doing",
       "priority": "p-p1",
       "segment": "Product",
@@ -6369,34 +6369,6 @@
       "department": "Products",
       "kind": "tasks",
       "first_seen": "2026-12-31"
-    },
-    {
-      "id": "SIG-888",
-      "title": "The daily email at 8 in the morning, in each person’s own time zone",
-      "description": "Created 1 Jan 2027 (Decision 370). Today it goes out once for everybody, about 7:20 in Zagreb. Needs an hourly run; our Vercel plan is Pro (checked 1 Jan 2027), which has room for it. Waits until the first new email has arrived well. Also: one line in the first email on why they get it, and weekly after two weeks unopened. ▶ 1 Jan 2027, unattended stand-up — the condition is met: the first new-style email arrived in Wolf’s inbox on 1 Jan at 06:20 UTC (07:20 Zagreb), with one thing to try, four picks from two channels, a Spark, and links to change or stop. Read as text in Gmail; how it looks o…",
-      "description_chars": 1831,
-      "status": "s-doing",
-      "priority": "p-p1",
-      "segment": "Build",
-      "venture": "v-signal",
-      "deadline": null,
-      "deadline_label": "Phase Pre-Launch",
-      "deadline_class": "d-future",
-      "effort_mc": null,
-      "effort_wolf": null,
-      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
-      "created": null,
-      "zone": "open",
-      "owner": "Claude",
-      "executor": "VULCAN",
-      "executor_list": [
-        "VULCAN"
-      ],
-      "autonomy": "Batch",
-      "autonomy_reason": "venture-declared",
-      "department": "Engineering",
-      "kind": "tasks",
-      "first_seen": "2027-01-01"
     },
     {
       "id": "SIG-889",
@@ -31664,6 +31636,34 @@
       "first_seen": "2027-01-01"
     },
     {
+      "id": "SIG-888",
+      "title": "The daily email at 8 in the morning, in each person’s own time zone",
+      "description": "Created 1 Jan 2027 (Decision 370). Today it goes out once for everybody, about 7:20 in Zagreb. Needs an hourly run; our Vercel plan is Pro (checked 1 Jan 2027), which has room for it. Waits until the first new email has arrived well. Also: one line in the first email on why they get it, and weekly after two weeks unopened. ▶ 1 Jan 2027, unattended stand-up — the condition is met: the first new-style email arrived in Wolf’s inbox on 1 Jan at 06:20 UTC (07:20 Zagreb), with one thing to try, four picks from two channels, a Spark, and links to change or stop. Read as text in Gmail; how it looks o…",
+      "description_chars": 1927,
+      "status": "s-done",
+      "priority": "p-p1",
+      "segment": "Build",
+      "venture": "v-signal",
+      "deadline": null,
+      "deadline_label": "Phase Pre-Launch",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "done",
+      "owner": "Claude",
+      "executor": "VULCAN",
+      "executor_list": [
+        "VULCAN"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "venture-declared",
+      "department": "Engineering",
+      "kind": "tasks",
+      "first_seen": "2027-01-01"
+    },
+    {
       "id": "SIG-896",
       "title": "Search: show where to get help when somebody searches about suicide or self-harm",
       "description": "Found by Claude 1 Jan 2027, while building ideas in Search. Not ruled. Signal’s Search shows nothing special for such a search today, and its Suggestions button offers general meanings for any word. Proposal: for these words, a calm card first with the help line for the person’s country and no Suggestions, also in a child’s Signal. Wording to be shown to Wolf before it goes live. ▶ 1 Jan 2027, 15:55 (Wolf asked for it, and for thoughts): a small library of hard words (suicide, self-harm, anxiety, depression), help first, useful for a parent or someone who loves the person. Built, tested, NOT…",
@@ -35140,6 +35140,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "January 2, 2027 · 9:15 AM CET",
-  "published_at_iso": "2027-01-02T09:15:02+0100"
+  "published_at": "January 2, 2027 · 12:16 PM CET",
+  "published_at_iso": "2027-01-02T12:16:56+0100"
 }
