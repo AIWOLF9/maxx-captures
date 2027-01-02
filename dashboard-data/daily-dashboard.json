@@ -6206,7 +6206,7 @@
       "id": "SIG-875",
       "title": "MAXX Block: an extra setting that makes it hard to keep watching, late at night or any time",
       "description": "Created 31 Dec 2026 (Wolf, 15:46). On by default, can be switched off. A wind-down offer, two \"5 more minutes\", then closed until a few cards and questions are done. Changes a locked rule: \"never a lockout\" (Settings spec §4F, Break spec §1.1, the Wellbeing page). Claude’s additions: \"I’m working or studying tonight\", music and calm audio do not count, the video finishes first, open for an hour after the gate, no health claim without a source. Works in the browser version. If yes: a Decision, then the Settings and Break specs, Wellbeing page and code the same day. AWAITING WOLF: yes or no to…",
-      "description_chars": 1144,
+      "description_chars": 2191,
       "status": "s-todo",
       "priority": "p-p1",
       "segment": "Build",
@@ -17439,6 +17439,34 @@
       "department": "Products",
       "kind": "tasks",
       "first_seen": "2027-01-01"
+    },
+    {
+      "id": "SIG-923",
+      "title": "Block other apps too (YouTube, Instagram, TikTok), once Signal has phone apps",
+      "description": "Created 2 Jan 2027 (Wolf, 12:31). To think about, not now: when the phone apps are built, Signal could also block or slow down other apps, as one sec and Opal do. Wolf: *“we will be competing direct with the app blocker which we don’t want to do at this time”*. To weigh then: it needs a phone app and Apple’s permission for its Screen Time tools (a website can’t do it); SIG-499 plans to partner with the same companies, so this would turn partners into competitors; and our line so far is that Signal is not an app blocker (SIG-490).",
+      "description_chars": 535,
+      "status": "s-todo",
+      "priority": "p-p3",
+      "segment": "Product",
+      "venture": "v-signal",
+      "deadline": "3-0",
+      "deadline_label": "Phase Future",
+      "deadline_class": "d-future",
+      "effort_mc": null,
+      "effort_wolf": null,
+      "source": "~/MAXX/SIGNAL/_index/SIGNAL_TASKS.md",
+      "created": null,
+      "zone": "open",
+      "owner": "Claude+Wolf",
+      "executor": "VULCAN",
+      "executor_list": [
+        "VULCAN"
+      ],
+      "autonomy": "Batch",
+      "autonomy_reason": "joint-owner",
+      "department": "Products",
+      "kind": "tasks",
+      "first_seen": "2027-01-02"
     },
     {
       "id": "CF-PM5h-3-H",
@@ -35140,6 +35168,6 @@
     }
   ],
   "portfolio_anchor": "Maintenance note (unchanged): This section renders the priority-ordered roadmap from CARRY_FORWARD_INBOX.md per D-PM4d-3 and D-PM4d-4. CFI is canonical; this is the rendered view. Updates flow CFI → portfolio status, never the reverse.",
-  "published_at": "January 2, 2027 · 12:16 PM CET",
-  "published_at_iso": "2027-01-02T12:16:56+0100"
+  "published_at": "January 2, 2027 · 12:47 PM CET",
+  "published_at_iso": "2027-01-02T12:47:21+0100"
 }
